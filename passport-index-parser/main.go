@@ -20,11 +20,9 @@ import (
 )
 
 const (
-	apiURL = "https://www.passportindex.org/core/visachecker.php"
-	// apiToken is a some salt or hash, idk. may be changed in the future, but now it works
-	apiToken = "1510b5a79a9413083d0342baf7086a5c"
-	workers  = 6
-	delay    = 50 * time.Millisecond
+	apiURL  = "https://www.passportindex.org/core/visachecker.php"
+	workers = 6
+	delay   = 50 * time.Millisecond
 )
 
 // visaInfo holds the normalized visa requirement for a country pair.
@@ -201,9 +199,8 @@ type visaResponse struct {
 
 func checkVisa(client *http.Client, from, to string) (*visaResponse, error) {
 	form := url.Values{
-		"s":  {from},
-		"d":  {to},
-		"cl": {apiToken},
+		"s": {from},
+		"d": {to},
 	}
 
 	req, err := http.NewRequest(http.MethodPost, apiURL, strings.NewReader(form.Encode()))
@@ -245,15 +242,33 @@ func checkVisa(client *http.Client, from, to string) (*visaResponse, error) {
 
 type pair struct{ from, to string }
 
+func truncateLog(s string, max int) string {
+	if len(s) <= max {
+		return s
+	}
+	return s[:max] + "... (truncated)"
+}
+
 func main() {
+	logFileName := fmt.Sprintf("passport-index-parser-%s.log", time.Now().Format("20060102-150405.000000000"))
+	logFile, err := os.OpenFile(logFileName, os.O_WRONLY|os.O_CREATE|os.O_EXCL, 0o644)
+	if err != nil {
+		log.Fatalf("Creating log file: %v", err)
+	}
+	defer logFile.Close()
+	log.SetOutput(io.MultiWriter(os.Stderr, logFile))
+	parseLog := log.New(logFile, "", log.LstdFlags)
+	log.Printf("Parsing log: %s", logFileName)
+
 	// Test mode: single request.
 	if len(os.Args) >= 3 {
 		client := &http.Client{Timeout: 10 * time.Second}
 		vr, err := checkVisa(client, os.Args[1], os.Args[2])
 		if err != nil {
-			log.Fatalf("Error: %v", err)
+			log.Fatalf("from=%s to=%s error=%q", os.Args[1], os.Args[2], truncateLog(err.Error(), 1000))
 		}
 		status, days := parseText(vr.Text)
+		parseLog.Printf("from=%s to=%s text=%q status=%q days=%d col=%q link=%d dest=%q pass=%q", os.Args[1], os.Args[2], vr.Text, status, days, vr.Col, vr.Link, vr.Dest, vr.Pass)
 		fmt.Printf("From=%s To=%s Status=%q Days=%d\n", os.Args[1], os.Args[2], status, days)
 		return
 	}
@@ -313,6 +328,7 @@ func main() {
 				bar.Add(1)
 				if err != nil {
 					errCount.Add(1)
+					parseLog.Printf("from=%s to=%s error=%q", p.from, p.to, truncateLog(err.Error(), 1000))
 					bar.Describe(fmt.Sprintf("Scraping (errors: %d)", errCount.Load()))
 					if errCount.Load() > 50 {
 						log.Printf("Too many errors, worker stopping")
@@ -322,6 +338,7 @@ func main() {
 					continue
 				}
 				status, days := parseText(vr.Text)
+				parseLog.Printf("from=%s to=%s text=%q status=%q days=%d col=%q link=%d dest=%q pass=%q", p.from, p.to, vr.Text, status, days, vr.Col, vr.Link, vr.Dest, vr.Pass)
 				results <- result{
 					from:   strings.ToUpper(p.from),
 					to:     strings.ToUpper(p.to),
@@ -348,6 +365,7 @@ func main() {
 	}
 	bar.Finish()
 	fmt.Fprintln(os.Stderr)
+	log.Printf("Scrape finished: %d of %d pairs collected, %d errors", written, total, errCount.Load())
 
 	// Archive existing output files to ../history/<date> if history dir exists.
 	outputFiles := []string{
