@@ -51,6 +51,7 @@ func TestPassportPagePreservesStatusAndDays(t *testing.T) {
 	rows := fixtureRule("cn", "visa-free (EASE)", "30") +
 		fixtureRule("th", "Arrival Card", "30") +
 		fixtureRule("kh", "eVisa · free <b>visa on arrival</b>", "14") +
+		fixtureRule("bh", "eVisa · visa on arrival", "30") +
 		fixtureRule("cd", "eVisa (fast track)", "7") +
 		fixtureRule("lr", "eVisa on arrival", "") +
 		fixtureRule("xk", "visa required", "") +
@@ -58,7 +59,7 @@ func TestPassportPagePreservesStatusAndDays(t *testing.T) {
 		fixtureRule("hk", "eTA", "90") +
 		fixtureRule("mo", "visa-free", "")
 	want := map[string]visaInfo{
-		"CN": {"visa free", 30}, "TH": {"visa free", 30}, "KH": {"visa on arrival", 14}, "CD": {"e-visa", 7},
+		"CN": {"visa free", 30}, "TH": {"visa free", 30}, "KH": {"visa on arrival", 14}, "BH": {"visa on arrival", 30}, "CD": {"e-visa", 7},
 		"XK": {"visa required", 0}, "PS": {"no admission", 0}, "HK": {"eta", 90}, "MO": {"visa free", 0}, "LR": {"e-visa", 0},
 	}
 	known := map[string]struct{}{"GB": {}}
@@ -89,6 +90,8 @@ func TestPassportRejectsBrokenPages(t *testing.T) {
 		{"unknown destination", fixturePage(slug, row+fixtureRule("zz", "visa-free", "")), `unexpected destination "ZZ"`},
 		{"self pair", fixturePage(slug, row+fixtureRule("gb", "visa-free", "")), `unexpected destination "GB"`},
 		{"unrecognized status", fixturePage(slug, row+fixtureRule("cn", "free admission", "")), `CN: unknown visa status "free admission"`},
+		{"unknown combined status", fixturePage(slug, row+fixtureRule("cn", "preapproval required · visa on arrival", "")), `CN: unknown visa status "preapproval required · visa on arrival"`},
+		{"unrecognized combination", fixturePage(slug, row+fixtureRule("cn", "eVisa · eTA · visa on arrival", "")), `CN: unknown visa status "eVisa · eTA · visa on arrival"`},
 		{"missing status", fixturePage(slug, row+fixtureRule("cn", " ", "")), `CN: unknown visa status ""`},
 		{"invalid days", fixturePage(slug, row+fixtureRule("cn", "visa-free", "30–90")), "CN: invalid stay duration"},
 	} {

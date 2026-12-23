@@ -50,13 +50,18 @@ var statusReplace = map[string]string{
 }
 
 func normalizeStatus(status string) string {
-	// "eVisa · visa on arrival" → take only the last part.
-	if i := strings.LastIndex(status, "·"); i >= 0 {
-		status = status[i+len("·"):]
-	}
 	status = strings.ToLower(strings.TrimSpace(status))
 	for _, suffix := range statusSuffixes {
 		status = strings.TrimSuffix(status, suffix)
+	}
+	if first, second, ok := strings.Cut(status, "·"); ok {
+		if strings.TrimSpace(first) == "evisa" {
+			switch strings.TrimSpace(second) {
+			case "visa on arrival", "free visa on arrival":
+				return "visa on arrival"
+			}
+		}
+		return status // Unknown combination; validate it as a whole.
 	}
 	if normalized, ok := statusReplace[status]; ok {
 		return normalized
@@ -97,6 +102,14 @@ func sortCountries(keyFunc func(string) string) []string {
 	return sorted
 }
 
+func destinationOrder() []string {
+	cols := sortCountries(colSortKey)
+	first := cols[0]
+	copy(cols, cols[1:])
+	cols[len(cols)-1] = first
+	return cols
+}
+
 // --- CSV output -------------------------------------------------------------
 
 // visaValue returns the CSV display value for a visaInfo.
@@ -108,18 +121,11 @@ func visaValue(vi visaInfo) string {
 	return vi.Status
 }
 
-func writeMatrixCSV(filename string, data map[string]map[string]visaInfo, codeFunc func(string) string) error {
+func writeMatrixCSV(out io.Writer, data map[string]map[string]visaInfo, codeFunc func(string) string) error {
 	rows := sortCountries(rowSortKey)
-	cols := append(sortCountries(colSortKey)[1:], sortCountries(colSortKey)[0])
+	cols := destinationOrder()
 
-	f, err := os.Create(filename)
-	if err != nil {
-		return err
-	}
-	defer f.Close()
-
-	w := csv.NewWriter(f)
-	w.UseCRLF = false
+	w := csv.NewWriter(out)
 
 	header := make([]string, len(cols)+1)
 	header[0] = "Passport"
@@ -148,18 +154,11 @@ func writeMatrixCSV(filename string, data map[string]map[string]visaInfo, codeFu
 	return w.Error()
 }
 
-func writeTidyCSV(filename string, data map[string]map[string]visaInfo, codeFunc func(string) string) error {
+func writeTidyCSV(out io.Writer, data map[string]map[string]visaInfo, codeFunc func(string) string) error {
 	rows := sortCountries(rowSortKey)
-	cols := append(sortCountries(colSortKey)[1:], sortCountries(colSortKey)[0])
+	cols := destinationOrder()
 
-	f, err := os.Create(filename)
-	if err != nil {
-		return err
-	}
-	defer f.Close()
-
-	w := csv.NewWriter(f)
-	w.UseCRLF = false
+	w := csv.NewWriter(out)
 
 	if err := w.Write([]string{"Passport", "Destination", "Requirement"}); err != nil {
 		return err
@@ -259,10 +258,21 @@ func scrape(ctx context.Context, source *passportSource, parseLog *log.Logger, c
 		return err
 	}
 	defer f.Close()
-	if err := restore(f, data, codes); err != nil {
+	if err := syscall.Flock(int(f.Fd()), syscall.LOCK_EX|syscall.LOCK_NB); err != nil {
+		return fmt.Errorf("locking %s (another scrape running?): %w", f.Name(), err)
+	}
+	if err := recoverPublication(); err != nil {
+		return err
+	}
+	started, err := restore(f, data, codes)
+	if err != nil {
 		return err
 	}
 	log.Printf("Starting HTML scrape: %d passports, %d restored", len(codes), len(data))
+	fresh := started.IsZero()
+	if fresh {
+		started = time.Now()
+	}
 
 	slugs, err := source.catalog(ctx, codes)
 	if err != nil {
@@ -309,6 +319,11 @@ func scrape(ctx context.Context, source *passportSource, parseLog *log.Logger, c
 	defer fmt.Fprintln(os.Stderr)
 
 	encoder := json.NewEncoder(f)
+	if fresh {
+		if err := encoder.Encode(journalHeader{StartedAt: started}); err != nil {
+			return fmt.Errorf("saving progress header: %w", err)
+		}
+	}
 	for _, code := range countryCodes {
 		from := strings.ToUpper(code)
 		if _, done := data[from]; done {
@@ -327,6 +342,9 @@ func scrape(ctx context.Context, source *passportSource, parseLog *log.Logger, c
 	if err := ctx.Err(); err != nil {
 		return err
 	}
+	if err := checkProgressAge(f.Name(), started, time.Now()); err != nil {
+		return err
+	}
 	bar.Finish()
 	if err := f.Sync(); err != nil {
 		return err
@@ -338,75 +356,5 @@ func scrape(ctx context.Context, source *passportSource, parseLog *log.Logger, c
 		return err
 	}
 	log.Printf("Done! %d passports, %d pairs written", len(data), len(data)*(len(data)-1))
-	return nil
-}
-
-func writeOutputs(data map[string]map[string]visaInfo) error {
-	// Archive existing output files to history/<date> if history dir exists.
-	outputFiles := []string{
-		"passport-index.json",
-		"passport-index-matrix.csv",
-		"passport-index-matrix-iso2.csv",
-		"passport-index-matrix-iso3.csv",
-		"passport-index-tidy.csv",
-		"passport-index-tidy-iso2.csv",
-		"passport-index-tidy-iso3.csv",
-	}
-	historyBase := "history"
-	if info, err := os.Stat(historyBase); err == nil && info.IsDir() {
-		dateDir := fmt.Sprintf("%s/%s", historyBase, time.Now().Format("2006-01-02"))
-		if err := os.MkdirAll(dateDir, 0o755); err != nil {
-			return fmt.Errorf("creating history dir: %w", err)
-		}
-		for _, src := range outputFiles {
-			if _, err := os.Stat(src); err != nil {
-				continue // file doesn't exist, skip
-			}
-			dst := fmt.Sprintf("%s/%s", dateDir, src)
-			if err := os.Rename(src, dst); err != nil {
-				return fmt.Errorf("moving %s to %s: %w", src, dst, err)
-			}
-			log.Printf("Moved %s → %s", src, dst)
-		}
-	}
-
-	// Write JSON.
-	jf, err := os.Create("passport-index.json")
-	if err != nil {
-		return fmt.Errorf("creating JSON file: %w", err)
-	}
-	enc := json.NewEncoder(jf)
-	enc.SetIndent("", "  ")
-	if err := enc.Encode(data); err != nil {
-		jf.Close()
-		return fmt.Errorf("writing JSON: %w", err)
-	}
-	if err := jf.Close(); err != nil {
-		return fmt.Errorf("closing JSON: %w", err)
-	}
-
-	// Write CSVs.
-	toName := func(iso2 string) string { return iso2ToName[iso2] }
-	toISO2 := func(iso2 string) string { return strings.ToUpper(iso2) }
-	toISO3 := func(iso2 string) string { return iso2ToISO3[iso2] }
-
-	csvFiles := []struct {
-		file    string
-		fn      func(string) string
-		writeFn func(string, map[string]map[string]visaInfo, func(string) string) error
-	}{
-		{"passport-index-matrix.csv", toName, writeMatrixCSV},
-		{"passport-index-matrix-iso2.csv", toISO2, writeMatrixCSV},
-		{"passport-index-matrix-iso3.csv", toISO3, writeMatrixCSV},
-		{"passport-index-tidy.csv", toName, writeTidyCSV},
-		{"passport-index-tidy-iso2.csv", toISO2, writeTidyCSV},
-		{"passport-index-tidy-iso3.csv", toISO3, writeTidyCSV},
-	}
-	for _, spec := range csvFiles {
-		if err := spec.writeFn(spec.file, data, spec.fn); err != nil {
-			return fmt.Errorf("writing %s: %w", spec.file, err)
-		}
-		log.Printf("Written %s", spec.file)
-	}
 	return nil
 }

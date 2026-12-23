@@ -47,20 +47,24 @@ CSV files show the number of days only for visa-free stays. For all other requir
 
 ## Updating the data
 
-Run `make -C passport-index-parser upgrade` locally with Docker. After a successful scrape, the parser
-moves the previous files to `history/YYYY-MM-DD/` and writes the new files to the repository root.
-It reads the public passport catalog and one HTML page per passport (200 requests before retries),
-instead of querying each route separately. It checks all
-198 destinations on each page and stops on missing or duplicate rows or unrecognized requirements.
+Run `make -C passport-index-parser upgrade` locally with Docker. The parser reads the public passport
+catalog and one HTML page per passport (200 requests before retries). It checks all 198 destinations
+on each page and stops on missing or duplicate rows or unrecognized requirements.
 It checks four reference routes before the bulk download. If one fails, verify the current entry rules before
 changing the expected values. A failed scrape leaves the previous dataset in place.
+
+After a successful scrape, the parser stages all seven files before replacing the files in the repository
+root. It archives the previous files in `history/YYYY-MM-DD/`, using `-02`, `-03`, and so on for additional
+runs on the same day. A failed replacement rolls back; if the process is killed mid-replacement, the next
+run restores the previous files first. Wait until the command exits successfully before consuming the new set.
 
 Requests are sequential, at least two seconds apart. Retries after HTTP 429 respect `Retry-After`.
 The parser does not retry HTTP 403; the machine running it must have access to the public HTML pages.
 After an interruption, rerun the same command to resume from `.passport-index-progress.jsonl`.
 The parser saves complete passport pages, reloads the three reference pages on every run, and removes the
-progress file after a successful export. Move the file aside while the parser is stopped to start over,
-including when it was written by the old pair-by-pair parser.
+progress file after a successful export. A run must finish within 24 hours of its recorded start time.
+If the file is older or has no start time, move it aside while the parser is stopped and run the command again
+to start a fresh snapshot.
 
 ## Source & License
 

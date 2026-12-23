@@ -1,2 +1,3 @@
 *.log
 .passport-index-progress.jsonl
+.passport-index-publish/
