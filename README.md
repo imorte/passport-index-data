@@ -68,6 +68,25 @@ the parser is stopped and run the command again to start a fresh snapshot.
 
 ## Source & License
 
-Data from [passportindex.org](https://www.passportindex.org).
+The [MIT License](LICENSE) applies only to this project's source code, not to the datasets.
 
-Licensed under [MIT](LICENSE).
+The datasets are generated from publicly accessible information on [Passport Index](https://www.passportindex.org/).
+This project claims no ownership of third-party data and grants no additional rights to third-party content.
+Users are responsible for ensuring that their use of the data complies with applicable laws and respects
+third-party rights.
+
+## Disclaimer
+
+This is an independent, unofficial project. It is not affiliated with, endorsed by, or sponsored by
+Passport Index or Arton Capital.
+
+The data is collected automatically and provided "as is", without warranties of accuracy, completeness,
+or timeliness. Entry requirements may change without notice. Always verify them with the relevant
+government authorities before travelling.
+
+## Content Removal
+
+If you believe that content in this repository infringes your rights, please
+[open an issue](https://github.com/imorte/passport-index-data/issues) identifying the material and
+explaining your concern. Issues are public, so please do not include sensitive information.
+The maintainer will review requests promptly.
