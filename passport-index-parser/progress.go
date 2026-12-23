@@ -10,11 +10,13 @@ import (
 )
 
 const (
-	progressPath   = ".passport-index-progress.jsonl"
-	maxProgressAge = 24 * time.Hour
+	progressPath    = ".passport-index-progress.jsonl"
+	progressVersion = 1 // Bump when normalization changes: checkpoints store normalized rules.
+	maxProgressAge  = 24 * time.Hour
 )
 
 type journalHeader struct {
+	Version   int       `json:"version"`
 	StartedAt time.Time `json:"started_at"`
 }
 
@@ -62,6 +64,9 @@ func restore(f *os.File, data map[string]map[string]visaInfo, known map[string]s
 			}
 			if err := checkProgressAge(f.Name(), header.StartedAt, time.Now()); err != nil {
 				return time.Time{}, err
+			}
+			if header.Version != progressVersion {
+				return time.Time{}, fmt.Errorf("%s is incompatible with this parser; move the checkpoint aside while the parser is stopped", f.Name())
 			}
 			continue
 		}

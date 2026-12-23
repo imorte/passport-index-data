@@ -153,7 +153,7 @@ AF,ST,e-visa
 AF,SA,visa required
 AF,SN,visa required
 AF,RS,e-visa
-AF,SC,90
+AF,SC,eta
 AF,SL,e-visa
 AF,SG,e-visa
 AF,SK,visa required
@@ -352,7 +352,7 @@ AL,ST,e-visa
 AL,SA,visa on arrival
 AL,SN,visa required
 AL,RS,90
-AL,SC,90
+AL,SC,eta
 AL,SL,e-visa
 AL,SG,30
 AL,SK,90
@@ -366,7 +366,7 @@ AL,ES,90
 AL,LK,eta
 AL,VC,90
 AL,SD,visa required
-AL,SR,eta
+AL,SR,90
 AL,SE,90
 AL,CH,90
 AL,SY,e-visa
@@ -551,7 +551,7 @@ DZ,ST,e-visa
 DZ,SA,e-visa
 DZ,SN,visa on arrival
 DZ,RS,e-visa
-DZ,SC,90
+DZ,SC,eta
 DZ,SL,visa on arrival
 DZ,SG,e-visa
 DZ,SK,visa required
@@ -565,7 +565,7 @@ DZ,ES,visa required
 DZ,LK,eta
 DZ,VC,90
 DZ,SD,visa required
-DZ,SR,eta
+DZ,SR,90
 DZ,SE,visa required
 DZ,CH,visa required
 DZ,SY,visa free
@@ -750,7 +750,7 @@ AD,ST,15
 AD,SA,visa on arrival
 AD,SN,visa on arrival
 AD,RS,90
-AD,SC,90
+AD,SC,eta
 AD,SL,e-visa
 AD,SG,30
 AD,SK,90
@@ -764,7 +764,7 @@ AD,ES,90
 AD,LK,eta
 AD,VC,90
 AD,SD,visa required
-AD,SR,eta
+AD,SR,90
 AD,SE,90
 AD,CH,90
 AD,SY,e-visa
@@ -949,7 +949,7 @@ AO,ST,visa free
 AO,SA,e-visa
 AO,SN,visa on arrival
 AO,RS,e-visa
-AO,SC,90
+AO,SC,eta
 AO,SL,visa on arrival
 AO,SG,30
 AO,SK,visa required
@@ -1148,7 +1148,7 @@ AG,ST,e-visa
 AG,SA,e-visa
 AG,SN,visa required
 AG,RS,90
-AG,SC,90
+AG,SC,eta
 AG,SL,visa on arrival
 AG,SG,30
 AG,SK,90
@@ -1347,7 +1347,7 @@ AR,ST,e-visa
 AR,SA,e-visa
 AR,SN,visa on arrival
 AR,RS,90
-AR,SC,90
+AR,SC,eta
 AR,SL,e-visa
 AR,SG,30
 AR,SK,90
@@ -1546,7 +1546,7 @@ AM,ST,e-visa
 AM,SA,e-visa
 AM,SN,visa on arrival
 AM,RS,90
-AM,SC,90
+AM,SC,eta
 AM,SL,e-visa
 AM,SG,e-visa
 AM,SK,visa required
@@ -1560,7 +1560,7 @@ AM,ES,visa required
 AM,LK,eta
 AM,VC,90
 AM,SD,visa required
-AM,SR,eta
+AM,SR,90
 AM,SE,visa required
 AM,CH,visa required
 AM,SY,e-visa
@@ -1745,7 +1745,7 @@ AU,ST,e-visa
 AU,SA,visa on arrival
 AU,SN,visa on arrival
 AU,RS,90
-AU,SC,90
+AU,SC,eta
 AU,SL,visa on arrival
 AU,SG,30
 AU,SK,90
@@ -1759,7 +1759,7 @@ AU,ES,90
 AU,LK,eta
 AU,VC,90
 AU,SD,visa required
-AU,SR,eta
+AU,SR,90
 AU,SE,90
 AU,CH,90
 AU,SY,e-visa
@@ -1944,7 +1944,7 @@ AT,ST,15
 AT,SA,visa on arrival
 AT,SN,90
 AT,RS,90
-AT,SC,90
+AT,SC,eta
 AT,SL,visa on arrival
 AT,SG,90
 AT,SK,visa free
@@ -1958,7 +1958,7 @@ AT,ES,visa free
 AT,LK,eta
 AT,VC,90
 AT,SD,visa required
-AT,SR,eta
+AT,SR,90
 AT,SE,visa free
 AT,CH,visa free
 AT,SY,visa on arrival
@@ -2143,7 +2143,7 @@ AZ,ST,e-visa
 AZ,SA,visa on arrival
 AZ,SN,visa required
 AZ,RS,90
-AZ,SC,90
+AZ,SC,eta
 AZ,SL,e-visa
 AZ,SG,e-visa
 AZ,SK,visa required
@@ -2157,7 +2157,7 @@ AZ,ES,visa required
 AZ,LK,eta
 AZ,VC,90
 AZ,SD,visa required
-AZ,SR,eta
+AZ,SR,90
 AZ,SE,visa required
 AZ,CH,visa required
 AZ,SY,visa on arrival
@@ -2342,7 +2342,7 @@ BS,ST,e-visa
 BS,SA,visa on arrival
 BS,SN,visa on arrival
 BS,RS,30
-BS,SC,90
+BS,SC,eta
 BS,SL,visa on arrival
 BS,SG,30
 BS,SK,90
@@ -2541,7 +2541,7 @@ BH,ST,e-visa
 BH,SA,visa free
 BH,SN,visa on arrival
 BH,RS,90
-BH,SC,90
+BH,SC,eta
 BH,SL,visa on arrival
 BH,SG,30
 BH,SK,visa required
@@ -2555,7 +2555,7 @@ BH,ES,visa required
 BH,LK,eta
 BH,VC,90
 BH,SD,visa required
-BH,SR,eta
+BH,SR,90
 BH,SE,visa required
 BH,CH,visa required
 BH,SY,e-visa
@@ -2740,7 +2740,7 @@ BD,ST,e-visa
 BD,SA,visa required
 BD,SN,visa required
 BD,RS,e-visa
-BD,SC,90
+BD,SC,eta
 BD,SL,visa on arrival
 BD,SG,e-visa
 BD,SK,visa required
@@ -2939,7 +2939,7 @@ BB,ST,e-visa
 BB,SA,visa on arrival
 BB,SN,visa on arrival
 BB,RS,30
-BB,SC,90
+BB,SC,eta
 BB,SL,visa on arrival
 BB,SG,30
 BB,SK,90
@@ -3138,7 +3138,7 @@ BY,ST,e-visa
 BY,SA,e-visa
 BY,SN,visa required
 BY,RS,30
-BY,SC,90
+BY,SC,eta
 BY,SL,e-visa
 BY,SG,e-visa
 BY,SK,visa required
@@ -3152,7 +3152,7 @@ BY,ES,visa required
 BY,LK,eta
 BY,VC,90
 BY,SD,visa required
-BY,SR,eta
+BY,SR,90
 BY,SE,visa required
 BY,CH,visa required
 BY,SY,visa on arrival
@@ -3337,7 +3337,7 @@ BE,ST,15
 BE,SA,visa on arrival
 BE,SN,90
 BE,RS,90
-BE,SC,90
+BE,SC,eta
 BE,SL,visa on arrival
 BE,SG,90
 BE,SK,visa free
@@ -3351,7 +3351,7 @@ BE,ES,visa free
 BE,LK,eta
 BE,VC,90
 BE,SD,visa required
-BE,SR,eta
+BE,SR,90
 BE,SE,visa free
 BE,CH,visa free
 BE,SY,visa on arrival
@@ -3536,7 +3536,7 @@ BZ,ST,e-visa
 BZ,SA,e-visa
 BZ,SN,visa required
 BZ,RS,e-visa
-BZ,SC,90
+BZ,SC,eta
 BZ,SL,visa on arrival
 BZ,SG,30
 BZ,SK,visa required
@@ -3735,7 +3735,7 @@ BJ,ST,e-visa
 BJ,SA,e-visa
 BJ,SN,90
 BJ,RS,e-visa
-BJ,SC,90
+BJ,SC,eta
 BJ,SL,visa free
 BJ,SG,30
 BJ,SK,visa required
@@ -3749,7 +3749,7 @@ BJ,ES,visa required
 BJ,LK,eta
 BJ,VC,90
 BJ,SD,visa required
-BJ,SR,eta
+BJ,SR,90
 BJ,SE,visa required
 BJ,CH,visa required
 BJ,SY,e-visa
@@ -3934,7 +3934,7 @@ BT,ST,e-visa
 BT,SA,e-visa
 BT,SN,visa required
 BT,RS,e-visa
-BT,SC,90
+BT,SC,eta
 BT,SL,e-visa
 BT,SG,30
 BT,SK,visa required
@@ -3948,7 +3948,7 @@ BT,ES,visa required
 BT,LK,eta
 BT,VC,90
 BT,SD,visa required
-BT,SR,eta
+BT,SR,90
 BT,SE,visa required
 BT,CH,visa required
 BT,SY,e-visa
@@ -4133,7 +4133,7 @@ BO,ST,e-visa
 BO,SA,e-visa
 BO,SN,visa required
 BO,RS,e-visa
-BO,SC,90
+BO,SC,eta
 BO,SL,visa on arrival
 BO,SG,30
 BO,SK,visa required
@@ -4332,7 +4332,7 @@ BA,ST,e-visa
 BA,SA,visa on arrival
 BA,SN,visa required
 BA,RS,90
-BA,SC,90
+BA,SC,eta
 BA,SL,e-visa
 BA,SG,30
 BA,SK,90
@@ -4346,7 +4346,7 @@ BA,ES,90
 BA,LK,eta
 BA,VC,90
 BA,SD,visa required
-BA,SR,eta
+BA,SR,90
 BA,SE,90
 BA,CH,90
 BA,SY,e-visa
@@ -4531,7 +4531,7 @@ BW,ST,e-visa
 BW,SA,e-visa
 BW,SN,visa on arrival
 BW,RS,e-visa
-BW,SC,90
+BW,SC,eta
 BW,SL,visa on arrival
 BW,SG,30
 BW,SK,visa required
@@ -4545,7 +4545,7 @@ BW,ES,visa required
 BW,LK,eta
 BW,VC,90
 BW,SD,visa required
-BW,SR,eta
+BW,SR,90
 BW,SE,visa required
 BW,CH,visa required
 BW,SY,e-visa
@@ -4730,7 +4730,7 @@ BR,ST,visa free
 BR,SA,e-visa
 BR,SN,90
 BR,RS,90
-BR,SC,90
+BR,SC,eta
 BR,SL,visa on arrival
 BR,SG,30
 BR,SK,90
@@ -4929,7 +4929,7 @@ BN,ST,e-visa
 BN,SA,visa on arrival
 BN,SN,visa on arrival
 BN,RS,e-visa
-BN,SC,90
+BN,SC,eta
 BN,SL,visa on arrival
 BN,SG,30
 BN,SK,90
@@ -4943,7 +4943,7 @@ BN,ES,90
 BN,LK,eta
 BN,VC,90
 BN,SD,visa required
-BN,SR,eta
+BN,SR,90
 BN,SE,90
 BN,CH,90
 BN,SY,e-visa
@@ -5128,7 +5128,7 @@ BG,ST,15
 BG,SA,visa on arrival
 BG,SN,90
 BG,RS,90
-BG,SC,90
+BG,SC,eta
 BG,SL,visa on arrival
 BG,SG,90
 BG,SK,visa free
@@ -5142,7 +5142,7 @@ BG,ES,visa free
 BG,LK,eta
 BG,VC,90
 BG,SD,visa required
-BG,SR,eta
+BG,SR,90
 BG,SE,visa free
 BG,CH,visa free
 BG,SY,visa on arrival
@@ -5327,7 +5327,7 @@ BF,ST,e-visa
 BF,SA,e-visa
 BF,SN,90
 BF,RS,e-visa
-BF,SC,90
+BF,SC,eta
 BF,SL,visa free
 BF,SG,30
 BF,SK,visa required
@@ -5341,7 +5341,7 @@ BF,ES,visa required
 BF,LK,eta
 BF,VC,30
 BF,SD,visa required
-BF,SR,eta
+BF,SR,90
 BF,SE,visa required
 BF,CH,visa required
 BF,SY,e-visa
@@ -5526,7 +5526,7 @@ BI,ST,e-visa
 BI,SA,e-visa
 BI,SN,visa on arrival
 BI,RS,e-visa
-BI,SC,90
+BI,SC,eta
 BI,SL,visa on arrival
 BI,SG,30
 BI,SK,visa required
@@ -5540,7 +5540,7 @@ BI,ES,visa required
 BI,LK,eta
 BI,VC,90
 BI,SD,visa required
-BI,SR,eta
+BI,SR,90
 BI,SE,visa required
 BI,CH,visa required
 BI,SY,e-visa
@@ -5725,7 +5725,7 @@ KH,ST,e-visa
 KH,SA,e-visa
 KH,SN,visa required
 KH,RS,e-visa
-KH,SC,90
+KH,SC,eta
 KH,SL,visa on arrival
 KH,SG,30
 KH,SK,visa required
@@ -5739,7 +5739,7 @@ KH,ES,visa required
 KH,LK,eta
 KH,VC,90
 KH,SD,visa required
-KH,SR,eta
+KH,SR,90
 KH,SE,visa required
 KH,CH,visa required
 KH,SY,e-visa
@@ -5924,7 +5924,7 @@ CM,ST,e-visa
 CM,SA,e-visa
 CM,SN,visa on arrival
 CM,RS,e-visa
-CM,SC,90
+CM,SC,eta
 CM,SL,visa on arrival
 CM,SG,30
 CM,SK,visa required
@@ -6123,7 +6123,7 @@ CA,ST,15
 CA,SA,visa on arrival
 CA,SN,90
 CA,RS,90
-CA,SC,90
+CA,SC,eta
 CA,SL,visa on arrival
 CA,SG,30
 CA,SK,90
@@ -6137,7 +6137,7 @@ CA,ES,90
 CA,LK,eta
 CA,VC,180
 CA,SD,visa required
-CA,SR,eta
+CA,SR,90
 CA,SE,90
 CA,CH,90
 CA,SY,visa on arrival
@@ -6322,7 +6322,7 @@ CV,ST,visa free
 CV,SA,e-visa
 CV,SN,90
 CV,RS,e-visa
-CV,SC,90
+CV,SC,eta
 CV,SL,visa free
 CV,SG,30
 CV,SK,visa required
@@ -6336,7 +6336,7 @@ CV,ES,visa required
 CV,LK,eta
 CV,VC,90
 CV,SD,visa required
-CV,SR,eta
+CV,SR,90
 CV,SE,visa required
 CV,CH,visa required
 CV,SY,e-visa
@@ -6521,7 +6521,7 @@ CF,ST,e-visa
 CF,SA,e-visa
 CF,SN,90
 CF,RS,e-visa
-CF,SC,90
+CF,SC,eta
 CF,SL,visa on arrival
 CF,SG,30
 CF,SK,visa required
@@ -6535,7 +6535,7 @@ CF,ES,visa required
 CF,LK,eta
 CF,VC,90
 CF,SD,visa required
-CF,SR,eta
+CF,SR,90
 CF,SE,visa required
 CF,CH,visa required
 CF,SY,e-visa
@@ -6720,7 +6720,7 @@ TD,ST,e-visa
 TD,SA,e-visa
 TD,SN,visa on arrival
 TD,RS,e-visa
-TD,SC,90
+TD,SC,eta
 TD,SL,visa on arrival
 TD,SG,30
 TD,SK,visa required
@@ -6734,7 +6734,7 @@ TD,ES,visa required
 TD,LK,eta
 TD,VC,90
 TD,SD,visa required
-TD,SR,eta
+TD,SR,90
 TD,SE,visa required
 TD,CH,visa required
 TD,SY,e-visa
@@ -6919,7 +6919,7 @@ CL,ST,e-visa
 CL,SA,e-visa
 CL,SN,visa required
 CL,RS,90
-CL,SC,90
+CL,SC,eta
 CL,SL,e-visa
 CL,SG,30
 CL,SK,90
@@ -7118,7 +7118,7 @@ CN,ST,visa on arrival
 CN,SA,visa on arrival
 CN,SN,visa on arrival
 CN,RS,30
-CN,SC,90
+CN,SC,eta
 CN,SL,visa on arrival
 CN,SG,30
 CN,SK,visa required
@@ -7317,7 +7317,7 @@ CO,ST,e-visa
 CO,SA,e-visa
 CO,SN,visa required
 CO,RS,30
-CO,SC,90
+CO,SC,eta
 CO,SL,e-visa
 CO,SG,30
 CO,SK,90
@@ -7331,7 +7331,7 @@ CO,ES,90
 CO,LK,visa required
 CO,VC,90
 CO,SD,visa required
-CO,SR,eta
+CO,SR,90
 CO,SE,90
 CO,CH,90
 CO,SY,e-visa
@@ -7516,7 +7516,7 @@ KM,ST,e-visa
 KM,SA,e-visa
 KM,SN,visa on arrival
 KM,RS,e-visa
-KM,SC,90
+KM,SC,eta
 KM,SL,visa on arrival
 KM,SG,30
 KM,SK,visa required
@@ -7530,7 +7530,7 @@ KM,ES,visa required
 KM,LK,eta
 KM,VC,90
 KM,SD,visa required
-KM,SR,eta
+KM,SR,90
 KM,SE,visa required
 KM,CH,visa required
 KM,SY,e-visa
@@ -7715,7 +7715,7 @@ CG,ST,e-visa
 CG,SA,e-visa
 CG,SN,90
 CG,RS,e-visa
-CG,SC,90
+CG,SC,eta
 CG,SL,visa on arrival
 CG,SG,30
 CG,SK,visa required
@@ -7729,7 +7729,7 @@ CG,ES,visa required
 CG,LK,eta
 CG,VC,90
 CG,SD,visa required
-CG,SR,eta
+CG,SR,90
 CG,SE,visa required
 CG,CH,visa required
 CG,SY,e-visa
@@ -7914,7 +7914,7 @@ CD,ST,e-visa
 CD,SA,e-visa
 CD,SN,visa on arrival
 CD,RS,e-visa
-CD,SC,90
+CD,SC,eta
 CD,SL,visa on arrival
 CD,SG,30
 CD,SK,visa required
@@ -7928,7 +7928,7 @@ CD,ES,visa required
 CD,LK,eta
 CD,VC,90
 CD,SD,visa required
-CD,SR,eta
+CD,SR,90
 CD,SE,visa required
 CD,CH,visa required
 CD,SY,e-visa
@@ -8113,7 +8113,7 @@ CR,ST,e-visa
 CR,SA,e-visa
 CR,SN,visa on arrival
 CR,RS,90
-CR,SC,90
+CR,SC,eta
 CR,SL,e-visa
 CR,SG,30
 CR,SK,90
@@ -8127,7 +8127,7 @@ CR,ES,90
 CR,LK,eta
 CR,VC,90
 CR,SD,visa required
-CR,SR,eta
+CR,SR,90
 CR,SE,90
 CR,CH,90
 CR,SY,e-visa
@@ -8312,7 +8312,7 @@ CI,ST,e-visa
 CI,SA,e-visa
 CI,SN,90
 CI,RS,e-visa
-CI,SC,90
+CI,SC,eta
 CI,SL,visa free
 CI,SG,30
 CI,SK,visa required
@@ -8326,7 +8326,7 @@ CI,ES,visa required
 CI,LK,visa required
 CI,VC,90
 CI,SD,visa required
-CI,SR,eta
+CI,SR,90
 CI,SE,visa required
 CI,CH,visa required
 CI,SY,e-visa
@@ -8511,7 +8511,7 @@ HR,ST,15
 HR,SA,visa on arrival
 HR,SN,90
 HR,RS,90
-HR,SC,90
+HR,SC,eta
 HR,SL,visa on arrival
 HR,SG,90
 HR,SK,visa free
@@ -8525,7 +8525,7 @@ HR,ES,visa free
 HR,LK,eta
 HR,VC,90
 HR,SD,visa required
-HR,SR,eta
+HR,SR,90
 HR,SE,visa free
 HR,CH,visa free
 HR,SY,visa on arrival
@@ -8710,7 +8710,7 @@ CU,ST,e-visa
 CU,SA,e-visa
 CU,SN,visa required
 CU,RS,e-visa
-CU,SC,90
+CU,SC,eta
 CU,SL,e-visa
 CU,SG,30
 CU,SK,visa required
@@ -8909,7 +8909,7 @@ CY,ST,15
 CY,SA,visa on arrival
 CY,SN,90
 CY,RS,90
-CY,SC,90
+CY,SC,eta
 CY,SL,visa on arrival
 CY,SG,90
 CY,SK,visa free
@@ -8923,7 +8923,7 @@ CY,ES,visa free
 CY,LK,eta
 CY,VC,90
 CY,SD,visa required
-CY,SR,eta
+CY,SR,90
 CY,SE,visa free
 CY,CH,visa free
 CY,SY,visa on arrival
@@ -9108,7 +9108,7 @@ CZ,ST,15
 CZ,SA,visa on arrival
 CZ,SN,90
 CZ,RS,90
-CZ,SC,90
+CZ,SC,eta
 CZ,SL,visa on arrival
 CZ,SG,90
 CZ,SK,visa free
@@ -9122,7 +9122,7 @@ CZ,ES,visa free
 CZ,LK,eta
 CZ,VC,90
 CZ,SD,visa required
-CZ,SR,eta
+CZ,SR,90
 CZ,SE,visa free
 CZ,CH,visa free
 CZ,SY,visa on arrival
@@ -9307,7 +9307,7 @@ DK,ST,15
 DK,SA,visa on arrival
 DK,SN,90
 DK,RS,90
-DK,SC,90
+DK,SC,eta
 DK,SL,visa on arrival
 DK,SG,90
 DK,SK,visa free
@@ -9321,7 +9321,7 @@ DK,ES,visa free
 DK,LK,eta
 DK,VC,90
 DK,SD,visa required
-DK,SR,eta
+DK,SR,90
 DK,SE,visa free
 DK,CH,visa free
 DK,SY,visa on arrival
@@ -9506,7 +9506,7 @@ DJ,ST,e-visa
 DJ,SA,e-visa
 DJ,SN,90
 DJ,RS,e-visa
-DJ,SC,90
+DJ,SC,eta
 DJ,SL,e-visa
 DJ,SG,30
 DJ,SK,visa required
@@ -9520,7 +9520,7 @@ DJ,ES,visa required
 DJ,LK,eta
 DJ,VC,90
 DJ,SD,visa required
-DJ,SR,eta
+DJ,SR,90
 DJ,SE,visa required
 DJ,CH,visa required
 DJ,SY,e-visa
@@ -9705,7 +9705,7 @@ DM,ST,e-visa
 DM,SA,e-visa
 DM,SN,visa required
 DM,RS,90
-DM,SC,90
+DM,SC,eta
 DM,SL,visa on arrival
 DM,SG,30
 DM,SK,90
@@ -9904,7 +9904,7 @@ DO,ST,e-visa
 DO,SA,e-visa
 DO,SN,visa on arrival
 DO,RS,e-visa
-DO,SC,90
+DO,SC,eta
 DO,SL,e-visa
 DO,SG,30
 DO,SK,visa required
@@ -10103,7 +10103,7 @@ EC,ST,e-visa
 EC,SA,e-visa
 EC,SN,visa required
 EC,RS,e-visa
-EC,SC,90
+EC,SC,eta
 EC,SL,e-visa
 EC,SG,30
 EC,SK,visa required
@@ -10117,7 +10117,7 @@ EC,ES,visa required
 EC,LK,eta
 EC,VC,90
 EC,SD,visa required
-EC,SR,eta
+EC,SR,90
 EC,SE,visa required
 EC,CH,visa required
 EC,SY,e-visa
@@ -10302,7 +10302,7 @@ EG,ST,e-visa
 EG,SA,e-visa
 EG,SN,visa on arrival
 EG,RS,e-visa
-EG,SC,90
+EG,SC,eta
 EG,SL,visa on arrival
 EG,SG,e-visa
 EG,SK,visa required
@@ -10501,7 +10501,7 @@ SV,ST,e-visa
 SV,SA,e-visa
 SV,SN,visa on arrival
 SV,RS,e-visa
-SV,SC,90
+SV,SC,eta
 SV,SL,e-visa
 SV,SG,30
 SV,SK,90
@@ -10515,7 +10515,7 @@ SV,ES,90
 SV,LK,eta
 SV,VC,90
 SV,SD,visa required
-SV,SR,eta
+SV,SR,90
 SV,SE,90
 SV,CH,90
 SV,SY,e-visa
@@ -10700,7 +10700,7 @@ GQ,ST,15
 GQ,SA,visa required
 GQ,SN,visa on arrival
 GQ,RS,e-visa
-GQ,SC,90
+GQ,SC,eta
 GQ,SL,e-visa
 GQ,SG,30
 GQ,SK,visa required
@@ -10714,7 +10714,7 @@ GQ,ES,visa required
 GQ,LK,eta
 GQ,VC,90
 GQ,SD,visa required
-GQ,SR,eta
+GQ,SR,90
 GQ,SE,visa required
 GQ,CH,visa required
 GQ,SY,e-visa
@@ -10899,7 +10899,7 @@ ER,ST,e-visa
 ER,SA,e-visa
 ER,SN,visa required
 ER,RS,e-visa
-ER,SC,90
+ER,SC,eta
 ER,SL,visa on arrival
 ER,SG,30
 ER,SK,visa required
@@ -11098,7 +11098,7 @@ EE,ST,visa free
 EE,SA,visa on arrival
 EE,SN,90
 EE,RS,90
-EE,SC,90
+EE,SC,eta
 EE,SL,visa on arrival
 EE,SG,90
 EE,SK,visa free
@@ -11112,7 +11112,7 @@ EE,ES,visa free
 EE,LK,eta
 EE,VC,90
 EE,SD,visa required
-EE,SR,eta
+EE,SR,90
 EE,SE,visa free
 EE,CH,visa free
 EE,SY,visa on arrival
@@ -11297,7 +11297,7 @@ SZ,ST,e-visa
 SZ,SA,e-visa
 SZ,SN,visa on arrival
 SZ,RS,e-visa
-SZ,SC,90
+SZ,SC,eta
 SZ,SL,visa on arrival
 SZ,SG,30
 SZ,SK,visa required
@@ -11311,7 +11311,7 @@ SZ,ES,visa required
 SZ,LK,eta
 SZ,VC,90
 SZ,SD,visa required
-SZ,SR,eta
+SZ,SR,90
 SZ,SE,visa required
 SZ,CH,visa required
 SZ,SY,e-visa
@@ -11496,7 +11496,7 @@ ET,ST,e-visa
 ET,SA,e-visa
 ET,SN,visa on arrival
 ET,RS,e-visa
-ET,SC,90
+ET,SC,eta
 ET,SL,e-visa
 ET,SG,30
 ET,SK,visa required
@@ -11510,7 +11510,7 @@ ET,ES,visa required
 ET,LK,eta
 ET,VC,90
 ET,SD,visa required
-ET,SR,eta
+ET,SR,90
 ET,SE,visa required
 ET,CH,visa required
 ET,SY,e-visa
@@ -11695,7 +11695,7 @@ FJ,ST,e-visa
 FJ,SA,e-visa
 FJ,SN,visa on arrival
 FJ,RS,e-visa
-FJ,SC,90
+FJ,SC,eta
 FJ,SL,visa on arrival
 FJ,SG,30
 FJ,SK,visa required
@@ -11709,7 +11709,7 @@ FJ,ES,visa required
 FJ,LK,eta
 FJ,VC,90
 FJ,SD,visa required
-FJ,SR,eta
+FJ,SR,90
 FJ,SE,visa required
 FJ,CH,visa required
 FJ,SY,e-visa
@@ -11894,7 +11894,7 @@ FI,ST,15
 FI,SA,visa on arrival
 FI,SN,90
 FI,RS,90
-FI,SC,90
+FI,SC,eta
 FI,SL,visa on arrival
 FI,SG,90
 FI,SK,visa free
@@ -11908,7 +11908,7 @@ FI,ES,visa free
 FI,LK,eta
 FI,VC,90
 FI,SD,visa required
-FI,SR,eta
+FI,SR,90
 FI,SE,visa free
 FI,CH,visa free
 FI,SY,visa on arrival
@@ -12093,7 +12093,7 @@ FR,ST,15
 FR,SA,visa on arrival
 FR,SN,90
 FR,RS,90
-FR,SC,90
+FR,SC,eta
 FR,SL,visa on arrival
 FR,SG,90
 FR,SK,visa free
@@ -12107,7 +12107,7 @@ FR,ES,visa free
 FR,LK,eta
 FR,VC,90
 FR,SD,visa required
-FR,SR,eta
+FR,SR,90
 FR,SE,visa free
 FR,CH,visa free
 FR,SY,visa on arrival
@@ -12292,7 +12292,7 @@ GA,ST,15
 GA,SA,e-visa
 GA,SN,visa on arrival
 GA,RS,e-visa
-GA,SC,90
+GA,SC,eta
 GA,SL,visa on arrival
 GA,SG,30
 GA,SK,visa required
@@ -12306,7 +12306,7 @@ GA,ES,visa required
 GA,LK,eta
 GA,VC,90
 GA,SD,visa required
-GA,SR,eta
+GA,SR,90
 GA,SE,visa required
 GA,CH,visa required
 GA,SY,e-visa
@@ -12491,7 +12491,7 @@ GM,ST,e-visa
 GM,SA,e-visa
 GM,SN,90
 GM,RS,e-visa
-GM,SC,90
+GM,SC,eta
 GM,SL,visa free
 GM,SG,30
 GM,SK,visa required
@@ -12505,7 +12505,7 @@ GM,ES,visa required
 GM,LK,eta
 GM,VC,90
 GM,SD,visa required
-GM,SR,eta
+GM,SR,90
 GM,SE,visa required
 GM,CH,visa required
 GM,SY,e-visa
@@ -12690,7 +12690,7 @@ GE,ST,e-visa
 GE,SA,visa on arrival
 GE,SN,visa required
 GE,RS,30
-GE,SC,90
+GE,SC,eta
 GE,SL,e-visa
 GE,SG,e-visa
 GE,SK,90
@@ -12704,7 +12704,7 @@ GE,ES,90
 GE,LK,eta
 GE,VC,90
 GE,SD,visa required
-GE,SR,eta
+GE,SR,90
 GE,SE,90
 GE,CH,90
 GE,SY,visa on arrival
@@ -12889,7 +12889,7 @@ DE,ST,15
 DE,SA,visa on arrival
 DE,SN,90
 DE,RS,90
-DE,SC,90
+DE,SC,eta
 DE,SL,visa on arrival
 DE,SG,90
 DE,SK,visa free
@@ -12903,7 +12903,7 @@ DE,ES,visa free
 DE,LK,eta
 DE,VC,90
 DE,SD,visa required
-DE,SR,eta
+DE,SR,90
 DE,SE,visa free
 DE,CH,visa free
 DE,SY,visa on arrival
@@ -13088,7 +13088,7 @@ GH,ST,90
 GH,SA,e-visa
 GH,SN,90
 GH,RS,e-visa
-GH,SC,90
+GH,SC,eta
 GH,SL,visa free
 GH,SG,30
 GH,SK,visa required
@@ -13287,7 +13287,7 @@ GR,ST,15
 GR,SA,visa on arrival
 GR,SN,90
 GR,RS,90
-GR,SC,90
+GR,SC,eta
 GR,SL,visa on arrival
 GR,SG,90
 GR,SK,visa free
@@ -13301,7 +13301,7 @@ GR,ES,visa free
 GR,LK,eta
 GR,VC,90
 GR,SD,visa required
-GR,SR,eta
+GR,SR,90
 GR,SE,visa free
 GR,CH,visa free
 GR,SY,visa on arrival
@@ -13486,7 +13486,7 @@ GD,ST,e-visa
 GD,SA,visa on arrival
 GD,SN,visa on arrival
 GD,RS,90
-GD,SC,90
+GD,SC,eta
 GD,SL,visa on arrival
 GD,SG,30
 GD,SK,90
@@ -13685,7 +13685,7 @@ GT,ST,e-visa
 GT,SA,e-visa
 GT,SN,visa on arrival
 GT,RS,e-visa
-GT,SC,90
+GT,SC,eta
 GT,SL,e-visa
 GT,SG,30
 GT,SK,90
@@ -13699,7 +13699,7 @@ GT,ES,90
 GT,LK,eta
 GT,VC,90
 GT,SD,visa required
-GT,SR,eta
+GT,SR,90
 GT,SE,90
 GT,CH,90
 GT,SY,e-visa
@@ -13884,7 +13884,7 @@ GN,ST,e-visa
 GN,SA,e-visa
 GN,SN,90
 GN,RS,e-visa
-GN,SC,90
+GN,SC,eta
 GN,SL,visa free
 GN,SG,30
 GN,SK,visa required
@@ -13898,7 +13898,7 @@ GN,ES,visa required
 GN,LK,eta
 GN,VC,90
 GN,SD,visa required
-GN,SR,eta
+GN,SR,90
 GN,SE,visa required
 GN,CH,visa required
 GN,SY,e-visa
@@ -14083,7 +14083,7 @@ GW,ST,visa free
 GW,SA,e-visa
 GW,SN,90
 GW,RS,e-visa
-GW,SC,90
+GW,SC,eta
 GW,SL,visa free
 GW,SG,30
 GW,SK,visa required
@@ -14097,7 +14097,7 @@ GW,ES,visa required
 GW,LK,eta
 GW,VC,90
 GW,SD,visa required
-GW,SR,eta
+GW,SR,90
 GW,SE,visa required
 GW,CH,visa required
 GW,SY,e-visa
@@ -14282,7 +14282,7 @@ GY,ST,e-visa
 GY,SA,visa on arrival
 GY,SN,visa required
 GY,RS,e-visa
-GY,SC,90
+GY,SC,eta
 GY,SL,visa on arrival
 GY,SG,30
 GY,SK,visa required
@@ -14481,7 +14481,7 @@ HT,ST,e-visa
 HT,SA,e-visa
 HT,SN,visa on arrival
 HT,RS,e-visa
-HT,SC,90
+HT,SC,eta
 HT,SL,e-visa
 HT,SG,30
 HT,SK,visa required
@@ -14680,7 +14680,7 @@ HN,ST,e-visa
 HN,SA,e-visa
 HN,SN,visa on arrival
 HN,RS,e-visa
-HN,SC,90
+HN,SC,eta
 HN,SL,e-visa
 HN,SG,30
 HN,SK,90
@@ -14694,7 +14694,7 @@ HN,ES,90
 HN,LK,eta
 HN,VC,90
 HN,SD,visa required
-HN,SR,eta
+HN,SR,90
 HN,SE,90
 HN,CH,90
 HN,SY,e-visa
@@ -14879,7 +14879,7 @@ HK,ST,visa free
 HK,SA,visa on arrival
 HK,SN,visa required
 HK,RS,14
-HK,SC,90
+HK,SC,eta
 HK,SL,e-visa
 HK,SG,30
 HK,SK,90
@@ -15078,7 +15078,7 @@ HU,ST,15
 HU,SA,visa on arrival
 HU,SN,90
 HU,RS,90
-HU,SC,90
+HU,SC,eta
 HU,SL,visa on arrival
 HU,SG,90
 HU,SK,visa free
@@ -15092,7 +15092,7 @@ HU,ES,visa free
 HU,LK,eta
 HU,VC,90
 HU,SD,visa required
-HU,SR,eta
+HU,SR,90
 HU,SE,visa free
 HU,CH,visa free
 HU,SY,visa on arrival
@@ -15277,7 +15277,7 @@ IS,ST,15
 IS,SA,visa on arrival
 IS,SN,visa on arrival
 IS,RS,90
-IS,SC,90
+IS,SC,eta
 IS,SL,e-visa
 IS,SG,30
 IS,SK,visa free
@@ -15291,7 +15291,7 @@ IS,ES,visa free
 IS,LK,eta
 IS,VC,90
 IS,SD,visa required
-IS,SR,eta
+IS,SR,90
 IS,SE,visa free
 IS,CH,visa free
 IS,SY,visa on arrival
@@ -15476,7 +15476,7 @@ IN,ST,e-visa
 IN,SA,e-visa
 IN,SN,90
 IN,RS,e-visa
-IN,SC,90
+IN,SC,eta
 IN,SL,visa on arrival
 IN,SG,e-visa
 IN,SK,visa required
@@ -15675,7 +15675,7 @@ ID,ST,e-visa
 ID,SA,e-visa
 ID,SN,visa required
 ID,RS,30
-ID,SC,90
+ID,SC,eta
 ID,SL,visa on arrival
 ID,SG,30
 ID,SK,visa required
@@ -15689,7 +15689,7 @@ ID,ES,visa required
 ID,LK,eta
 ID,VC,90
 ID,SD,visa required
-ID,SR,eta
+ID,SR,90
 ID,SE,visa required
 ID,CH,visa required
 ID,SY,e-visa
@@ -15874,7 +15874,7 @@ IR,ST,e-visa
 IR,SA,e-visa
 IR,SN,visa required
 IR,RS,e-visa
-IR,SC,90
+IR,SC,eta
 IR,SL,visa on arrival
 IR,SG,e-visa
 IR,SK,visa required
@@ -15888,7 +15888,7 @@ IR,ES,visa required
 IR,LK,eta
 IR,VC,visa required
 IR,SD,visa required
-IR,SR,eta
+IR,SR,90
 IR,SE,visa required
 IR,CH,visa required
 IR,SY,no admission
@@ -16073,7 +16073,7 @@ IQ,ST,e-visa
 IQ,SA,e-visa
 IQ,SN,visa required
 IQ,RS,e-visa
-IQ,SC,90
+IQ,SC,eta
 IQ,SL,e-visa
 IQ,SG,e-visa
 IQ,SK,visa required
@@ -16087,7 +16087,7 @@ IQ,ES,visa required
 IQ,LK,eta
 IQ,VC,visa required
 IQ,SD,visa required
-IQ,SR,eta
+IQ,SR,90
 IQ,SE,visa required
 IQ,CH,visa required
 IQ,SY,e-visa
@@ -16272,7 +16272,7 @@ IE,ST,15
 IE,SA,visa on arrival
 IE,SN,90
 IE,RS,90
-IE,SC,90
+IE,SC,eta
 IE,SL,visa on arrival
 IE,SG,90
 IE,SK,visa free
@@ -16286,7 +16286,7 @@ IE,ES,visa free
 IE,LK,eta
 IE,VC,90
 IE,SD,visa required
-IE,SR,eta
+IE,SR,90
 IE,SE,visa free
 IE,CH,visa free
 IE,SY,visa on arrival
@@ -16471,7 +16471,7 @@ IL,ST,e-visa
 IL,SA,no admission
 IL,SN,visa on arrival
 IL,RS,90
-IL,SC,90
+IL,SC,eta
 IL,SL,visa on arrival
 IL,SG,30
 IL,SK,90
@@ -16670,7 +16670,7 @@ IT,ST,15
 IT,SA,visa on arrival
 IT,SN,90
 IT,RS,90
-IT,SC,90
+IT,SC,eta
 IT,SL,visa on arrival
 IT,SG,90
 IT,SK,visa free
@@ -16684,7 +16684,7 @@ IT,ES,visa free
 IT,LK,eta
 IT,VC,90
 IT,SD,visa required
-IT,SR,eta
+IT,SR,90
 IT,SE,visa free
 IT,CH,visa free
 IT,SY,visa on arrival
@@ -16869,7 +16869,7 @@ JM,ST,e-visa
 JM,SA,e-visa
 JM,SN,visa on arrival
 JM,RS,30
-JM,SC,90
+JM,SC,eta
 JM,SL,visa on arrival
 JM,SG,30
 JM,SK,visa required
@@ -17068,7 +17068,7 @@ JP,ST,15
 JP,SA,visa on arrival
 JP,SN,90
 JP,RS,90
-JP,SC,90
+JP,SC,eta
 JP,SL,visa on arrival
 JP,SG,30
 JP,SK,90
@@ -17082,7 +17082,7 @@ JP,ES,90
 JP,LK,eta
 JP,VC,90
 JP,SD,visa required
-JP,SR,eta
+JP,SR,90
 JP,SE,90
 JP,CH,90
 JP,SY,e-visa
@@ -17267,7 +17267,7 @@ JO,ST,e-visa
 JO,SA,e-visa
 JO,SN,visa required
 JO,RS,e-visa
-JO,SC,90
+JO,SC,eta
 JO,SL,e-visa
 JO,SG,e-visa
 JO,SK,visa required
@@ -17281,7 +17281,7 @@ JO,ES,visa required
 JO,LK,eta
 JO,VC,visa required
 JO,SD,visa required
-JO,SR,eta
+JO,SR,90
 JO,SE,visa required
 JO,CH,visa required
 JO,SY,visa free
@@ -17466,7 +17466,7 @@ KZ,ST,e-visa
 KZ,SA,visa on arrival
 KZ,SN,visa required
 KZ,RS,30
-KZ,SC,90
+KZ,SC,eta
 KZ,SL,e-visa
 KZ,SG,e-visa
 KZ,SK,visa required
@@ -17480,7 +17480,7 @@ KZ,ES,visa required
 KZ,LK,eta
 KZ,VC,90
 KZ,SD,visa required
-KZ,SR,eta
+KZ,SR,90
 KZ,SE,visa required
 KZ,CH,visa required
 KZ,SY,visa on arrival
@@ -17665,7 +17665,7 @@ KE,ST,e-visa
 KE,SA,e-visa
 KE,SN,visa on arrival
 KE,RS,e-visa
-KE,SC,90
+KE,SC,eta
 KE,SL,visa on arrival
 KE,SG,30
 KE,SK,visa required
@@ -17864,7 +17864,7 @@ KI,ST,e-visa
 KI,SA,e-visa
 KI,SN,visa on arrival
 KI,RS,e-visa
-KI,SC,90
+KI,SC,eta
 KI,SL,visa on arrival
 KI,SG,30
 KI,SK,90
@@ -17878,7 +17878,7 @@ KI,ES,90
 KI,LK,eta
 KI,VC,90
 KI,SD,visa required
-KI,SR,eta
+KI,SR,90
 KI,SE,90
 KI,CH,90
 KI,SY,e-visa
@@ -18063,7 +18063,7 @@ XK,ST,e-visa
 XK,SA,visa on arrival
 XK,SN,visa required
 XK,RS,visa free
-XK,SC,90
+XK,SC,eta
 XK,SL,e-visa
 XK,SG,e-visa
 XK,SK,90
@@ -18077,7 +18077,7 @@ XK,ES,90
 XK,LK,eta
 XK,VC,90
 XK,SD,visa required
-XK,SR,eta
+XK,SR,90
 XK,SE,90
 XK,CH,90
 XK,SY,e-visa
@@ -18262,7 +18262,7 @@ KW,ST,15
 KW,SA,visa free
 KW,SN,visa on arrival
 KW,RS,e-visa
-KW,SC,90
+KW,SC,eta
 KW,SL,visa on arrival
 KW,SG,30
 KW,SK,visa required
@@ -18276,7 +18276,7 @@ KW,ES,visa required
 KW,LK,eta
 KW,VC,90
 KW,SD,visa free
-KW,SR,eta
+KW,SR,90
 KW,SE,visa required
 KW,CH,visa required
 KW,SY,visa on arrival
@@ -18461,7 +18461,7 @@ KG,ST,e-visa
 KG,SA,visa on arrival
 KG,SN,visa required
 KG,RS,90
-KG,SC,90
+KG,SC,eta
 KG,SL,e-visa
 KG,SG,e-visa
 KG,SK,visa required
@@ -18475,7 +18475,7 @@ KG,ES,visa required
 KG,LK,eta
 KG,VC,90
 KG,SD,visa required
-KG,SR,eta
+KG,SR,90
 KG,SE,visa required
 KG,CH,visa required
 KG,SY,visa on arrival
@@ -18660,7 +18660,7 @@ LA,ST,e-visa
 LA,SA,e-visa
 LA,SN,visa required
 LA,RS,e-visa
-LA,SC,90
+LA,SC,eta
 LA,SL,e-visa
 LA,SG,30
 LA,SK,visa required
@@ -18674,7 +18674,7 @@ LA,ES,visa required
 LA,LK,eta
 LA,VC,90
 LA,SD,visa required
-LA,SR,eta
+LA,SR,90
 LA,SE,visa required
 LA,CH,visa required
 LA,SY,e-visa
@@ -18859,7 +18859,7 @@ LV,ST,15
 LV,SA,visa on arrival
 LV,SN,90
 LV,RS,90
-LV,SC,90
+LV,SC,eta
 LV,SL,visa on arrival
 LV,SG,90
 LV,SK,visa free
@@ -18873,7 +18873,7 @@ LV,ES,visa free
 LV,LK,eta
 LV,VC,90
 LV,SD,visa required
-LV,SR,eta
+LV,SR,90
 LV,SE,visa free
 LV,CH,visa free
 LV,SY,visa on arrival
@@ -19058,7 +19058,7 @@ LB,ST,e-visa
 LB,SA,e-visa
 LB,SN,visa required
 LB,RS,e-visa
-LB,SC,90
+LB,SC,eta
 LB,SL,visa on arrival
 LB,SG,e-visa
 LB,SK,visa required
@@ -19072,7 +19072,7 @@ LB,ES,visa required
 LB,LK,eta
 LB,VC,visa required
 LB,SD,visa required
-LB,SR,eta
+LB,SR,90
 LB,SE,visa required
 LB,CH,visa required
 LB,SY,visa free
@@ -19257,7 +19257,7 @@ LS,ST,e-visa
 LS,SA,e-visa
 LS,SN,visa on arrival
 LS,RS,e-visa
-LS,SC,90
+LS,SC,eta
 LS,SL,visa on arrival
 LS,SG,30
 LS,SK,visa required
@@ -19271,7 +19271,7 @@ LS,ES,visa required
 LS,LK,eta
 LS,VC,90
 LS,SD,visa required
-LS,SR,eta
+LS,SR,90
 LS,SE,visa required
 LS,CH,visa required
 LS,SY,e-visa
@@ -19456,7 +19456,7 @@ LR,ST,e-visa
 LR,SA,e-visa
 LR,SN,90
 LR,RS,e-visa
-LR,SC,90
+LR,SC,eta
 LR,SL,visa free
 LR,SG,30
 LR,SK,visa required
@@ -19470,7 +19470,7 @@ LR,ES,visa required
 LR,LK,eta
 LR,VC,90
 LR,SD,visa required
-LR,SR,eta
+LR,SR,90
 LR,SE,visa required
 LR,CH,visa required
 LR,SY,e-visa
@@ -19655,7 +19655,7 @@ LY,ST,e-visa
 LY,SA,visa required
 LY,SN,visa on arrival
 LY,RS,e-visa
-LY,SC,90
+LY,SC,eta
 LY,SL,visa on arrival
 LY,SG,e-visa
 LY,SK,visa required
@@ -19669,7 +19669,7 @@ LY,ES,visa required
 LY,LK,eta
 LY,VC,90
 LY,SD,visa required
-LY,SR,eta
+LY,SR,90
 LY,SE,visa required
 LY,CH,visa required
 LY,SY,e-visa
@@ -19854,7 +19854,7 @@ LI,ST,15
 LI,SA,visa on arrival
 LI,SN,visa on arrival
 LI,RS,90
-LI,SC,90
+LI,SC,eta
 LI,SL,visa on arrival
 LI,SG,30
 LI,SK,visa free
@@ -19868,7 +19868,7 @@ LI,ES,visa free
 LI,LK,eta
 LI,VC,90
 LI,SD,visa required
-LI,SR,eta
+LI,SR,90
 LI,SE,visa free
 LI,CH,visa free
 LI,SY,visa on arrival
@@ -20053,7 +20053,7 @@ LT,ST,15
 LT,SA,visa on arrival
 LT,SN,90
 LT,RS,90
-LT,SC,90
+LT,SC,eta
 LT,SL,visa on arrival
 LT,SG,90
 LT,SK,visa free
@@ -20067,7 +20067,7 @@ LT,ES,visa free
 LT,LK,eta
 LT,VC,90
 LT,SD,visa required
-LT,SR,eta
+LT,SR,90
 LT,SE,visa free
 LT,CH,visa free
 LT,SY,visa on arrival
@@ -20252,7 +20252,7 @@ LU,ST,15
 LU,SA,visa on arrival
 LU,SN,90
 LU,RS,90
-LU,SC,90
+LU,SC,eta
 LU,SL,visa on arrival
 LU,SG,90
 LU,SK,visa free
@@ -20266,7 +20266,7 @@ LU,ES,visa free
 LU,LK,eta
 LU,VC,90
 LU,SD,visa required
-LU,SR,eta
+LU,SR,90
 LU,SE,visa free
 LU,CH,visa free
 LU,SY,visa on arrival
@@ -20451,7 +20451,7 @@ MO,ST,visa free
 MO,SA,visa on arrival
 MO,SN,visa required
 MO,RS,90
-MO,SC,90
+MO,SC,eta
 MO,SL,visa on arrival
 MO,SG,30
 MO,SK,90
@@ -20465,7 +20465,7 @@ MO,ES,90
 MO,LK,eta
 MO,VC,90
 MO,SD,visa required
-MO,SR,eta
+MO,SR,90
 MO,SE,90
 MO,CH,90
 MO,SY,e-visa
@@ -20650,7 +20650,7 @@ MG,ST,e-visa
 MG,SA,e-visa
 MG,SN,visa on arrival
 MG,RS,e-visa
-MG,SC,90
+MG,SC,eta
 MG,SL,visa on arrival
 MG,SG,30
 MG,SK,visa required
@@ -20664,7 +20664,7 @@ MG,ES,visa required
 MG,LK,visa required
 MG,VC,90
 MG,SD,visa required
-MG,SR,eta
+MG,SR,90
 MG,SE,visa required
 MG,CH,visa required
 MG,SY,e-visa
@@ -20849,7 +20849,7 @@ MW,ST,e-visa
 MW,SA,e-visa
 MW,SN,visa on arrival
 MW,RS,e-visa
-MW,SC,90
+MW,SC,eta
 MW,SL,visa on arrival
 MW,SG,30
 MW,SK,visa required
@@ -20863,7 +20863,7 @@ MW,ES,visa required
 MW,LK,eta
 MW,VC,90
 MW,SD,visa required
-MW,SR,eta
+MW,SR,90
 MW,SE,visa required
 MW,CH,visa required
 MW,SY,e-visa
@@ -21048,7 +21048,7 @@ MY,ST,e-visa
 MY,SA,visa on arrival
 MY,SN,90
 MY,RS,e-visa
-MY,SC,90
+MY,SC,eta
 MY,SL,visa on arrival
 MY,SG,30
 MY,SK,90
@@ -21247,7 +21247,7 @@ MV,ST,e-visa
 MV,SA,visa on arrival
 MV,SN,visa required
 MV,RS,e-visa
-MV,SC,90
+MV,SC,eta
 MV,SL,e-visa
 MV,SG,30
 MV,SK,visa required
@@ -21261,7 +21261,7 @@ MV,ES,visa required
 MV,LK,eta
 MV,VC,90
 MV,SD,visa required
-MV,SR,eta
+MV,SR,90
 MV,SE,visa required
 MV,CH,visa required
 MV,SY,e-visa
@@ -21446,7 +21446,7 @@ ML,ST,e-visa
 ML,SA,e-visa
 ML,SN,90
 ML,RS,e-visa
-ML,SC,90
+ML,SC,eta
 ML,SL,visa free
 ML,SG,e-visa
 ML,SK,visa required
@@ -21460,7 +21460,7 @@ ML,ES,visa required
 ML,LK,eta
 ML,VC,90
 ML,SD,visa required
-ML,SR,eta
+ML,SR,90
 ML,SE,visa required
 ML,CH,visa required
 ML,SY,e-visa
@@ -21645,7 +21645,7 @@ MT,ST,15
 MT,SA,visa on arrival
 MT,SN,90
 MT,RS,90
-MT,SC,90
+MT,SC,eta
 MT,SL,visa on arrival
 MT,SG,90
 MT,SK,visa free
@@ -21659,7 +21659,7 @@ MT,ES,visa free
 MT,LK,eta
 MT,VC,90
 MT,SD,visa required
-MT,SR,eta
+MT,SR,90
 MT,SE,visa free
 MT,CH,visa free
 MT,SY,visa on arrival
@@ -21844,7 +21844,7 @@ MH,ST,e-visa
 MH,SA,e-visa
 MH,SN,visa on arrival
 MH,RS,e-visa
-MH,SC,90
+MH,SC,eta
 MH,SL,e-visa
 MH,SG,30
 MH,SK,90
@@ -21858,7 +21858,7 @@ MH,ES,90
 MH,LK,eta
 MH,VC,90
 MH,SD,visa required
-MH,SR,eta
+MH,SR,90
 MH,SE,90
 MH,CH,90
 MH,SY,e-visa
@@ -22043,7 +22043,7 @@ MR,ST,e-visa
 MR,SA,e-visa
 MR,SN,90
 MR,RS,e-visa
-MR,SC,90
+MR,SC,eta
 MR,SL,90
 MR,SG,30
 MR,SK,visa required
@@ -22057,7 +22057,7 @@ MR,ES,visa required
 MR,LK,eta
 MR,VC,90
 MR,SD,visa required
-MR,SR,eta
+MR,SR,90
 MR,SE,visa required
 MR,CH,visa required
 MR,SY,visa free
@@ -22242,7 +22242,7 @@ MU,ST,e-visa
 MU,SA,visa on arrival
 MU,SN,90
 MU,RS,e-visa
-MU,SC,90
+MU,SC,eta
 MU,SL,visa on arrival
 MU,SG,30
 MU,SK,90
@@ -22256,7 +22256,7 @@ MU,ES,90
 MU,LK,eta
 MU,VC,90
 MU,SD,visa required
-MU,SR,eta
+MU,SR,90
 MU,SE,90
 MU,CH,90
 MU,SY,e-visa
@@ -22441,7 +22441,7 @@ MX,ST,e-visa
 MX,SA,visa on arrival
 MX,SN,visa required
 MX,RS,90
-MX,SC,90
+MX,SC,eta
 MX,SL,e-visa
 MX,SG,30
 MX,SK,90
@@ -22640,7 +22640,7 @@ FM,ST,e-visa
 FM,SA,visa required
 FM,SN,visa on arrival
 FM,RS,e-visa
-FM,SC,90
+FM,SC,eta
 FM,SL,e-visa
 FM,SG,30
 FM,SK,90
@@ -22654,7 +22654,7 @@ FM,ES,90
 FM,LK,eta
 FM,VC,90
 FM,SD,visa required
-FM,SR,eta
+FM,SR,90
 FM,SE,90
 FM,CH,90
 FM,SY,e-visa
@@ -22839,7 +22839,7 @@ MD,ST,e-visa
 MD,SA,e-visa
 MD,SN,visa required
 MD,RS,90
-MD,SC,90
+MD,SC,eta
 MD,SL,visa on arrival
 MD,SG,e-visa
 MD,SK,90
@@ -22853,7 +22853,7 @@ MD,ES,90
 MD,LK,eta
 MD,VC,90
 MD,SD,visa required
-MD,SR,eta
+MD,SR,90
 MD,SE,90
 MD,CH,90
 MD,SY,visa on arrival
@@ -23038,7 +23038,7 @@ MC,ST,15
 MC,SA,visa on arrival
 MC,SN,visa on arrival
 MC,RS,90
-MC,SC,90
+MC,SC,eta
 MC,SL,e-visa
 MC,SG,30
 MC,SK,90
@@ -23052,7 +23052,7 @@ MC,ES,90
 MC,LK,eta
 MC,VC,90
 MC,SD,visa required
-MC,SR,eta
+MC,SR,90
 MC,SE,90
 MC,CH,90
 MC,SY,visa on arrival
@@ -23237,7 +23237,7 @@ MN,ST,e-visa
 MN,SA,e-visa
 MN,SN,visa required
 MN,RS,e-visa
-MN,SC,90
+MN,SC,eta
 MN,SL,e-visa
 MN,SG,30
 MN,SK,visa required
@@ -23251,7 +23251,7 @@ MN,ES,visa required
 MN,LK,eta
 MN,VC,90
 MN,SD,visa required
-MN,SR,eta
+MN,SR,90
 MN,SE,visa required
 MN,CH,visa required
 MN,SY,e-visa
@@ -23436,7 +23436,7 @@ ME,ST,e-visa
 ME,SA,visa on arrival
 ME,SN,visa required
 ME,RS,90
-ME,SC,90
+ME,SC,eta
 ME,SL,e-visa
 ME,SG,30
 ME,SK,90
@@ -23450,7 +23450,7 @@ ME,ES,90
 ME,LK,visa required
 ME,VC,90
 ME,SD,visa required
-ME,SR,eta
+ME,SR,90
 ME,SE,90
 ME,CH,90
 ME,SY,e-visa
@@ -23635,7 +23635,7 @@ MA,ST,15
 MA,SA,e-visa
 MA,SN,90
 MA,RS,e-visa
-MA,SC,90
+MA,SC,eta
 MA,SL,visa on arrival
 MA,SG,e-visa
 MA,SK,visa required
@@ -23649,7 +23649,7 @@ MA,ES,visa required
 MA,LK,eta
 MA,VC,90
 MA,SD,visa required
-MA,SR,eta
+MA,SR,90
 MA,SE,visa required
 MA,CH,visa required
 MA,SY,visa free
@@ -23834,7 +23834,7 @@ MZ,ST,visa free
 MZ,SA,e-visa
 MZ,SN,visa required
 MZ,RS,e-visa
-MZ,SC,90
+MZ,SC,eta
 MZ,SL,visa on arrival
 MZ,SG,30
 MZ,SK,visa required
@@ -23848,7 +23848,7 @@ MZ,ES,visa required
 MZ,LK,eta
 MZ,VC,90
 MZ,SD,visa required
-MZ,SR,eta
+MZ,SR,90
 MZ,SE,visa required
 MZ,CH,visa required
 MZ,SY,e-visa
@@ -24033,7 +24033,7 @@ MM,ST,e-visa
 MM,SA,e-visa
 MM,SN,visa required
 MM,RS,e-visa
-MM,SC,90
+MM,SC,eta
 MM,SL,e-visa
 MM,SG,30
 MM,SK,visa required
@@ -24047,7 +24047,7 @@ MM,ES,visa required
 MM,LK,visa required
 MM,VC,90
 MM,SD,visa required
-MM,SR,eta
+MM,SR,90
 MM,SE,visa required
 MM,CH,visa required
 MM,SY,e-visa
@@ -24232,7 +24232,7 @@ NA,ST,e-visa
 NA,SA,e-visa
 NA,SN,visa on arrival
 NA,RS,e-visa
-NA,SC,90
+NA,SC,eta
 NA,SL,visa on arrival
 NA,SG,30
 NA,SK,visa required
@@ -24246,7 +24246,7 @@ NA,ES,visa required
 NA,LK,eta
 NA,VC,90
 NA,SD,visa required
-NA,SR,eta
+NA,SR,90
 NA,SE,visa required
 NA,CH,visa required
 NA,SY,e-visa
@@ -24431,7 +24431,7 @@ NR,ST,e-visa
 NR,SA,e-visa
 NR,SN,visa required
 NR,RS,e-visa
-NR,SC,90
+NR,SC,eta
 NR,SL,visa on arrival
 NR,SG,30
 NR,SK,visa required
@@ -24445,7 +24445,7 @@ NR,ES,visa required
 NR,LK,eta
 NR,VC,90
 NR,SD,visa required
-NR,SR,eta
+NR,SR,90
 NR,SE,visa required
 NR,CH,visa required
 NR,SY,e-visa
@@ -24630,7 +24630,7 @@ NP,ST,e-visa
 NP,SA,e-visa
 NP,SN,visa on arrival
 NP,RS,e-visa
-NP,SC,90
+NP,SC,eta
 NP,SL,e-visa
 NP,SG,30
 NP,SK,visa required
@@ -24829,7 +24829,7 @@ NL,ST,15
 NL,SA,visa on arrival
 NL,SN,90
 NL,RS,90
-NL,SC,90
+NL,SC,eta
 NL,SL,visa on arrival
 NL,SG,90
 NL,SK,visa free
@@ -24843,7 +24843,7 @@ NL,ES,visa free
 NL,LK,eta
 NL,VC,90
 NL,SD,visa required
-NL,SR,eta
+NL,SR,90
 NL,SE,visa free
 NL,CH,visa free
 NL,SY,visa on arrival
@@ -25028,7 +25028,7 @@ NZ,ST,e-visa
 NZ,SA,visa on arrival
 NZ,SN,visa on arrival
 NZ,RS,90
-NZ,SC,90
+NZ,SC,eta
 NZ,SL,visa on arrival
 NZ,SG,90
 NZ,SK,90
@@ -25042,7 +25042,7 @@ NZ,ES,90
 NZ,LK,eta
 NZ,VC,90
 NZ,SD,visa required
-NZ,SR,eta
+NZ,SR,90
 NZ,SE,90
 NZ,CH,90
 NZ,SY,e-visa
@@ -25227,7 +25227,7 @@ NI,ST,e-visa
 NI,SA,e-visa
 NI,SN,visa required
 NI,RS,e-visa
-NI,SC,90
+NI,SC,eta
 NI,SL,e-visa
 NI,SG,30
 NI,SK,90
@@ -25241,7 +25241,7 @@ NI,ES,90
 NI,LK,eta
 NI,VC,90
 NI,SD,visa required
-NI,SR,eta
+NI,SR,90
 NI,SE,90
 NI,CH,90
 NI,SY,e-visa
@@ -25426,7 +25426,7 @@ NE,ST,e-visa
 NE,SA,visa required
 NE,SN,90
 NE,RS,e-visa
-NE,SC,90
+NE,SC,eta
 NE,SL,visa free
 NE,SG,30
 NE,SK,visa required
@@ -25440,7 +25440,7 @@ NE,ES,visa required
 NE,LK,eta
 NE,VC,90
 NE,SD,visa required
-NE,SR,eta
+NE,SR,90
 NE,SE,visa required
 NE,CH,visa required
 NE,SY,e-visa
@@ -25625,7 +25625,7 @@ NG,ST,e-visa
 NG,SA,visa required
 NG,SN,90
 NG,RS,e-visa
-NG,SC,90
+NG,SC,eta
 NG,SL,visa free
 NG,SG,e-visa
 NG,SK,visa required
@@ -25824,7 +25824,7 @@ KP,ST,e-visa
 KP,SA,visa required
 KP,SN,visa required
 KP,RS,e-visa
-KP,SC,90
+KP,SC,eta
 KP,SL,e-visa
 KP,SG,e-visa
 KP,SK,visa required
@@ -25838,7 +25838,7 @@ KP,ES,visa required
 KP,LK,no admission
 KP,VC,90
 KP,SD,visa required
-KP,SR,eta
+KP,SR,90
 KP,SE,visa required
 KP,CH,visa required
 KP,SY,e-visa
@@ -26023,7 +26023,7 @@ MK,ST,e-visa
 MK,SA,visa on arrival
 MK,SN,visa required
 MK,RS,90
-MK,SC,90
+MK,SC,eta
 MK,SL,e-visa
 MK,SG,30
 MK,SK,90
@@ -26037,7 +26037,7 @@ MK,ES,90
 MK,LK,eta
 MK,VC,90
 MK,SD,visa required
-MK,SR,eta
+MK,SR,90
 MK,SE,90
 MK,CH,90
 MK,SY,e-visa
@@ -26222,7 +26222,7 @@ NO,ST,15
 NO,SA,visa on arrival
 NO,SN,visa on arrival
 NO,RS,90
-NO,SC,90
+NO,SC,eta
 NO,SL,visa on arrival
 NO,SG,90
 NO,SK,visa free
@@ -26236,7 +26236,7 @@ NO,ES,visa free
 NO,LK,eta
 NO,VC,90
 NO,SD,visa required
-NO,SR,eta
+NO,SR,90
 NO,SE,visa free
 NO,CH,visa free
 NO,SY,visa on arrival
@@ -26421,7 +26421,7 @@ OM,ST,e-visa
 OM,SA,visa free
 OM,SN,visa on arrival
 OM,RS,e-visa
-OM,SC,90
+OM,SC,eta
 OM,SL,visa on arrival
 OM,SG,30
 OM,SK,visa required
@@ -26435,7 +26435,7 @@ OM,ES,visa required
 OM,LK,eta
 OM,VC,90
 OM,SD,visa required
-OM,SR,eta
+OM,SR,90
 OM,SE,visa required
 OM,CH,visa required
 OM,SY,visa on arrival
@@ -26620,7 +26620,7 @@ PK,ST,e-visa
 PK,SA,e-visa
 PK,SN,visa on arrival
 PK,RS,e-visa
-PK,SC,90
+PK,SC,eta
 PK,SL,visa on arrival
 PK,SG,e-visa
 PK,SK,visa required
@@ -26819,7 +26819,7 @@ PW,ST,e-visa
 PW,SA,e-visa
 PW,SN,visa on arrival
 PW,RS,90
-PW,SC,90
+PW,SC,eta
 PW,SL,e-visa
 PW,SG,30
 PW,SK,90
@@ -26833,7 +26833,7 @@ PW,ES,90
 PW,LK,eta
 PW,VC,90
 PW,SD,visa required
-PW,SR,eta
+PW,SR,90
 PW,SE,90
 PW,CH,90
 PW,SY,e-visa
@@ -27018,7 +27018,7 @@ PS,ST,e-visa
 PS,SA,visa required
 PS,SN,visa on arrival
 PS,RS,e-visa
-PS,SC,90
+PS,SC,eta
 PS,SL,e-visa
 PS,SG,e-visa
 PS,SK,visa required
@@ -27032,7 +27032,7 @@ PS,ES,visa required
 PS,LK,eta
 PS,VC,visa required
 PS,SD,visa required
-PS,SR,eta
+PS,SR,90
 PS,SE,visa required
 PS,CH,visa required
 PS,SY,e-visa
@@ -27217,7 +27217,7 @@ PA,ST,e-visa
 PA,SA,visa on arrival
 PA,SN,visa required
 PA,RS,90
-PA,SC,90
+PA,SC,eta
 PA,SL,e-visa
 PA,SG,30
 PA,SK,90
@@ -27231,7 +27231,7 @@ PA,ES,90
 PA,LK,eta
 PA,VC,90
 PA,SD,visa required
-PA,SR,eta
+PA,SR,90
 PA,SE,90
 PA,CH,90
 PA,SY,e-visa
@@ -27416,7 +27416,7 @@ PG,ST,e-visa
 PG,SA,e-visa
 PG,SN,visa on arrival
 PG,RS,e-visa
-PG,SC,90
+PG,SC,eta
 PG,SL,visa on arrival
 PG,SG,30
 PG,SK,visa required
@@ -27430,7 +27430,7 @@ PG,ES,visa required
 PG,LK,eta
 PG,VC,90
 PG,SD,visa required
-PG,SR,eta
+PG,SR,90
 PG,SE,visa required
 PG,CH,visa required
 PG,SY,e-visa
@@ -27615,7 +27615,7 @@ PY,ST,e-visa
 PY,SA,e-visa
 PY,SN,visa required
 PY,RS,30
-PY,SC,90
+PY,SC,eta
 PY,SL,e-visa
 PY,SG,30
 PY,SK,90
@@ -27629,7 +27629,7 @@ PY,ES,90
 PY,LK,eta
 PY,VC,90
 PY,SD,visa required
-PY,SR,eta
+PY,SR,90
 PY,SE,90
 PY,CH,90
 PY,SY,e-visa
@@ -27814,7 +27814,7 @@ PE,ST,e-visa
 PE,SA,e-visa
 PE,SN,visa required
 PE,RS,90
-PE,SC,90
+PE,SC,eta
 PE,SL,e-visa
 PE,SG,30
 PE,SK,90
@@ -27828,7 +27828,7 @@ PE,ES,90
 PE,LK,eta
 PE,VC,90
 PE,SD,visa required
-PE,SR,eta
+PE,SR,90
 PE,SE,90
 PE,CH,90
 PE,SY,e-visa
@@ -28013,7 +28013,7 @@ PH,ST,e-visa
 PH,SA,e-visa
 PH,SN,visa on arrival
 PH,RS,e-visa
-PH,SC,90
+PH,SC,eta
 PH,SL,e-visa
 PH,SG,30
 PH,SK,visa required
@@ -28212,7 +28212,7 @@ PL,ST,15
 PL,SA,visa on arrival
 PL,SN,90
 PL,RS,90
-PL,SC,90
+PL,SC,eta
 PL,SL,visa on arrival
 PL,SG,90
 PL,SK,visa free
@@ -28226,7 +28226,7 @@ PL,ES,visa free
 PL,LK,eta
 PL,VC,90
 PL,SD,visa required
-PL,SR,eta
+PL,SR,90
 PL,SE,visa free
 PL,CH,visa free
 PL,SY,visa on arrival
@@ -28411,7 +28411,7 @@ PT,ST,15
 PT,SA,visa on arrival
 PT,SN,90
 PT,RS,90
-PT,SC,90
+PT,SC,eta
 PT,SL,visa on arrival
 PT,SG,90
 PT,SK,visa free
@@ -28425,7 +28425,7 @@ PT,ES,visa free
 PT,LK,eta
 PT,VC,90
 PT,SD,visa required
-PT,SR,eta
+PT,SR,90
 PT,SE,visa free
 PT,CH,visa free
 PT,SY,visa on arrival
@@ -28610,7 +28610,7 @@ QA,ST,15
 QA,SA,visa free
 QA,SN,visa required
 QA,RS,e-visa
-QA,SC,90
+QA,SC,eta
 QA,SL,visa on arrival
 QA,SG,30
 QA,SK,visa required
@@ -28624,7 +28624,7 @@ QA,ES,visa required
 QA,LK,eta
 QA,VC,90
 QA,SD,30
-QA,SR,eta
+QA,SR,90
 QA,SE,visa required
 QA,CH,visa required
 QA,SY,visa on arrival
@@ -28809,7 +28809,7 @@ RO,ST,15
 RO,SA,visa on arrival
 RO,SN,90
 RO,RS,90
-RO,SC,90
+RO,SC,eta
 RO,SL,visa on arrival
 RO,SG,90
 RO,SK,visa free
@@ -28823,7 +28823,7 @@ RO,ES,visa free
 RO,LK,eta
 RO,VC,90
 RO,SD,visa required
-RO,SR,eta
+RO,SR,90
 RO,SE,visa free
 RO,CH,visa free
 RO,SY,visa on arrival
@@ -29008,7 +29008,7 @@ RU,ST,15
 RU,SA,90
 RU,SN,visa on arrival
 RU,RS,30
-RU,SC,90
+RU,SC,eta
 RU,SL,visa on arrival
 RU,SG,e-visa
 RU,SK,visa required
@@ -29022,7 +29022,7 @@ RU,ES,visa required
 RU,LK,eta
 RU,VC,90
 RU,SD,visa required
-RU,SR,eta
+RU,SR,90
 RU,SE,visa required
 RU,CH,visa required
 RU,SY,e-visa
@@ -29207,7 +29207,7 @@ RW,ST,15
 RW,SA,e-visa
 RW,SN,90
 RW,RS,e-visa
-RW,SC,90
+RW,SC,eta
 RW,SL,visa on arrival
 RW,SG,30
 RW,SK,visa required
@@ -29221,7 +29221,7 @@ RW,ES,visa required
 RW,LK,eta
 RW,VC,90
 RW,SD,visa required
-RW,SR,eta
+RW,SR,90
 RW,SE,visa required
 RW,CH,visa required
 RW,SY,e-visa
@@ -29406,7 +29406,7 @@ KN,ST,visa free
 KN,SA,visa on arrival
 KN,SN,visa on arrival
 KN,RS,90
-KN,SC,90
+KN,SC,eta
 KN,SL,visa on arrival
 KN,SG,30
 KN,SK,90
@@ -29605,7 +29605,7 @@ LC,ST,e-visa
 LC,SA,e-visa
 LC,SN,visa on arrival
 LC,RS,90
-LC,SC,90
+LC,SC,eta
 LC,SL,visa on arrival
 LC,SG,30
 LC,SK,90
@@ -29804,7 +29804,7 @@ WS,ST,e-visa
 WS,SA,e-visa
 WS,SN,visa on arrival
 WS,RS,e-visa
-WS,SC,90
+WS,SC,eta
 WS,SL,visa on arrival
 WS,SG,30
 WS,SK,90
@@ -29818,7 +29818,7 @@ WS,ES,90
 WS,LK,eta
 WS,VC,90
 WS,SD,visa required
-WS,SR,eta
+WS,SR,90
 WS,SE,90
 WS,CH,90
 WS,SY,e-visa
@@ -30003,7 +30003,7 @@ SM,ST,15
 SM,SA,visa on arrival
 SM,SN,visa on arrival
 SM,RS,90
-SM,SC,90
+SM,SC,eta
 SM,SL,e-visa
 SM,SG,30
 SM,SK,90
@@ -30017,7 +30017,7 @@ SM,ES,90
 SM,LK,eta
 SM,VC,90
 SM,SD,visa required
-SM,SR,eta
+SM,SR,90
 SM,SE,90
 SM,CH,90
 SM,SY,e-visa
@@ -30202,7 +30202,7 @@ ST,ST,-1
 ST,SA,e-visa
 ST,SN,visa required
 ST,RS,e-visa
-ST,SC,90
+ST,SC,eta
 ST,SL,visa on arrival
 ST,SG,30
 ST,SK,visa required
@@ -30216,7 +30216,7 @@ ST,ES,visa required
 ST,LK,eta
 ST,VC,90
 ST,SD,visa required
-ST,SR,eta
+ST,SR,90
 ST,SE,visa required
 ST,CH,visa required
 ST,SY,e-visa
@@ -30401,7 +30401,7 @@ SA,ST,e-visa
 SA,SA,-1
 SA,SN,visa required
 SA,RS,e-visa
-SA,SC,90
+SA,SC,eta
 SA,SL,visa on arrival
 SA,SG,visa free
 SA,SK,visa required
@@ -30415,7 +30415,7 @@ SA,ES,visa required
 SA,LK,eta
 SA,VC,90
 SA,SD,visa required
-SA,SR,eta
+SA,SR,90
 SA,SE,visa required
 SA,CH,visa required
 SA,SY,visa on arrival
@@ -30600,7 +30600,7 @@ SN,ST,e-visa
 SN,SA,e-visa
 SN,SN,-1
 SN,RS,e-visa
-SN,SC,90
+SN,SC,eta
 SN,SL,visa free
 SN,SG,30
 SN,SK,visa required
@@ -30614,7 +30614,7 @@ SN,ES,visa required
 SN,LK,eta
 SN,VC,90
 SN,SD,visa required
-SN,SR,eta
+SN,SR,90
 SN,SE,visa required
 SN,CH,visa required
 SN,SY,e-visa
@@ -30799,7 +30799,7 @@ RS,ST,e-visa
 RS,SA,visa on arrival
 RS,SN,visa required
 RS,RS,-1
-RS,SC,90
+RS,SC,eta
 RS,SL,e-visa
 RS,SG,30
 RS,SK,90
@@ -31012,7 +31012,7 @@ SC,ES,90
 SC,LK,eta
 SC,VC,90
 SC,SD,visa required
-SC,SR,eta
+SC,SR,90
 SC,SE,90
 SC,CH,90
 SC,SY,e-visa
@@ -31197,7 +31197,7 @@ SL,ST,e-visa
 SL,SA,e-visa
 SL,SN,90
 SL,RS,e-visa
-SL,SC,90
+SL,SC,eta
 SL,SL,-1
 SL,SG,30
 SL,SK,visa required
@@ -31211,7 +31211,7 @@ SL,ES,visa required
 SL,LK,eta
 SL,VC,90
 SL,SD,visa required
-SL,SR,eta
+SL,SR,90
 SL,SE,visa required
 SL,CH,visa required
 SL,SY,e-visa
@@ -31396,7 +31396,7 @@ SG,ST,e-visa
 SG,SA,visa on arrival
 SG,SN,90
 SG,RS,90
-SG,SC,90
+SG,SC,eta
 SG,SL,visa on arrival
 SG,SG,-1
 SG,SK,90
@@ -31410,7 +31410,7 @@ SG,ES,90
 SG,LK,eta
 SG,VC,90
 SG,SD,visa required
-SG,SR,eta
+SG,SR,90
 SG,SE,90
 SG,CH,90
 SG,SY,e-visa
@@ -31595,7 +31595,7 @@ SK,ST,15
 SK,SA,visa on arrival
 SK,SN,90
 SK,RS,90
-SK,SC,90
+SK,SC,eta
 SK,SL,visa on arrival
 SK,SG,90
 SK,SK,-1
@@ -31609,7 +31609,7 @@ SK,ES,visa free
 SK,LK,eta
 SK,VC,90
 SK,SD,visa required
-SK,SR,eta
+SK,SR,90
 SK,SE,visa free
 SK,CH,visa free
 SK,SY,visa on arrival
@@ -31794,7 +31794,7 @@ SI,ST,15
 SI,SA,visa on arrival
 SI,SN,90
 SI,RS,90
-SI,SC,90
+SI,SC,eta
 SI,SL,visa on arrival
 SI,SG,90
 SI,SK,visa free
@@ -31808,7 +31808,7 @@ SI,ES,visa free
 SI,LK,eta
 SI,VC,90
 SI,SD,visa required
-SI,SR,eta
+SI,SR,90
 SI,SE,visa free
 SI,CH,visa free
 SI,SY,visa on arrival
@@ -31993,7 +31993,7 @@ SB,ST,e-visa
 SB,SA,e-visa
 SB,SN,visa on arrival
 SB,RS,e-visa
-SB,SC,90
+SB,SC,eta
 SB,SL,visa on arrival
 SB,SG,30
 SB,SK,90
@@ -32007,7 +32007,7 @@ SB,ES,90
 SB,LK,eta
 SB,VC,90
 SB,SD,visa required
-SB,SR,eta
+SB,SR,90
 SB,SE,90
 SB,CH,90
 SB,SY,e-visa
@@ -32192,7 +32192,7 @@ SO,ST,e-visa
 SO,SA,visa required
 SO,SN,visa required
 SO,RS,e-visa
-SO,SC,90
+SO,SC,eta
 SO,SL,visa on arrival
 SO,SG,e-visa
 SO,SK,visa required
@@ -32391,7 +32391,7 @@ ZA,ST,e-visa
 ZA,SA,visa on arrival
 ZA,SN,visa on arrival
 ZA,RS,e-visa
-ZA,SC,90
+ZA,SC,eta
 ZA,SL,visa on arrival
 ZA,SG,30
 ZA,SK,visa required
@@ -32590,7 +32590,7 @@ KR,ST,15
 KR,SA,visa on arrival
 KR,SN,90
 KR,RS,90
-KR,SC,90
+KR,SC,eta
 KR,SL,visa on arrival
 KR,SG,90
 KR,SK,90
@@ -32604,7 +32604,7 @@ KR,ES,90
 KR,LK,eta
 KR,VC,90
 KR,SD,visa required
-KR,SR,eta
+KR,SR,90
 KR,SE,90
 KR,CH,90
 KR,SY,e-visa
@@ -32789,7 +32789,7 @@ SS,ST,e-visa
 SS,SA,e-visa
 SS,SN,visa required
 SS,RS,e-visa
-SS,SC,90
+SS,SC,eta
 SS,SL,visa on arrival
 SS,SG,e-visa
 SS,SK,visa required
@@ -32803,7 +32803,7 @@ SS,ES,visa required
 SS,LK,eta
 SS,VC,90
 SS,SD,visa required
-SS,SR,eta
+SS,SR,90
 SS,SE,visa required
 SS,CH,visa required
 SS,SY,e-visa
@@ -32988,7 +32988,7 @@ ES,ST,15
 ES,SA,visa on arrival
 ES,SN,90
 ES,RS,90
-ES,SC,90
+ES,SC,eta
 ES,SL,visa on arrival
 ES,SG,90
 ES,SK,visa free
@@ -33002,7 +33002,7 @@ ES,ES,-1
 ES,LK,eta
 ES,VC,90
 ES,SD,visa required
-ES,SR,eta
+ES,SR,90
 ES,SE,visa free
 ES,CH,visa free
 ES,SY,visa on arrival
@@ -33187,7 +33187,7 @@ LK,ST,e-visa
 LK,SA,e-visa
 LK,SN,visa required
 LK,RS,e-visa
-LK,SC,90
+LK,SC,eta
 LK,SL,visa on arrival
 LK,SG,30
 LK,SK,visa required
@@ -33386,7 +33386,7 @@ VC,ST,e-visa
 VC,SA,e-visa
 VC,SN,visa on arrival
 VC,RS,30
-VC,SC,90
+VC,SC,eta
 VC,SL,visa on arrival
 VC,SG,30
 VC,SK,90
@@ -33585,7 +33585,7 @@ SD,ST,e-visa
 SD,SA,visa required
 SD,SN,visa required
 SD,RS,e-visa
-SD,SC,90
+SD,SC,eta
 SD,SL,visa on arrival
 SD,SG,e-visa
 SD,SK,visa required
@@ -33599,7 +33599,7 @@ SD,ES,visa required
 SD,LK,eta
 SD,VC,90
 SD,SD,-1
-SD,SR,eta
+SD,SR,90
 SD,SE,visa required
 SD,CH,visa required
 SD,SY,visa free
@@ -33784,7 +33784,7 @@ SR,ST,e-visa
 SR,SA,e-visa
 SR,SN,visa on arrival
 SR,RS,30
-SR,SC,90
+SR,SC,eta
 SR,SL,e-visa
 SR,SG,30
 SR,SK,visa required
@@ -33983,7 +33983,7 @@ SE,ST,15
 SE,SA,visa on arrival
 SE,SN,90
 SE,RS,90
-SE,SC,90
+SE,SC,eta
 SE,SL,visa on arrival
 SE,SG,90
 SE,SK,visa free
@@ -33997,7 +33997,7 @@ SE,ES,visa free
 SE,LK,eta
 SE,VC,90
 SE,SD,visa required
-SE,SR,eta
+SE,SR,90
 SE,SE,-1
 SE,CH,visa free
 SE,SY,visa on arrival
@@ -34182,7 +34182,7 @@ CH,ST,15
 CH,SA,visa on arrival
 CH,SN,90
 CH,RS,90
-CH,SC,90
+CH,SC,eta
 CH,SL,visa on arrival
 CH,SG,90
 CH,SK,visa free
@@ -34196,7 +34196,7 @@ CH,ES,visa free
 CH,LK,eta
 CH,VC,90
 CH,SD,visa required
-CH,SR,eta
+CH,SR,90
 CH,SE,visa free
 CH,CH,-1
 CH,SY,visa on arrival
@@ -34381,7 +34381,7 @@ SY,ST,e-visa
 SY,SA,visa required
 SY,SN,visa required
 SY,RS,e-visa
-SY,SC,90
+SY,SC,eta
 SY,SL,e-visa
 SY,SG,e-visa
 SY,SK,visa required
@@ -34580,7 +34580,7 @@ TW,ST,visa free
 TW,SA,visa on arrival
 TW,SN,visa required
 TW,RS,visa required
-TW,SC,90
+TW,SC,eta
 TW,SL,e-visa
 TW,SG,30
 TW,SK,90
@@ -34594,7 +34594,7 @@ TW,ES,90
 TW,LK,eta
 TW,VC,90
 TW,SD,visa required
-TW,SR,eta
+TW,SR,90
 TW,SE,90
 TW,CH,90
 TW,SY,e-visa
@@ -34779,7 +34779,7 @@ TJ,ST,e-visa
 TJ,SA,visa on arrival
 TJ,SN,visa required
 TJ,RS,e-visa
-TJ,SC,90
+TJ,SC,eta
 TJ,SL,e-visa
 TJ,SG,e-visa
 TJ,SK,visa required
@@ -34793,7 +34793,7 @@ TJ,ES,visa required
 TJ,LK,eta
 TJ,VC,90
 TJ,SD,visa required
-TJ,SR,eta
+TJ,SR,90
 TJ,SE,visa required
 TJ,CH,visa required
 TJ,SY,visa on arrival
@@ -34978,7 +34978,7 @@ TZ,ST,e-visa
 TZ,SA,e-visa
 TZ,SN,visa on arrival
 TZ,RS,e-visa
-TZ,SC,90
+TZ,SC,eta
 TZ,SL,visa on arrival
 TZ,SG,30
 TZ,SK,visa required
@@ -34992,7 +34992,7 @@ TZ,ES,visa required
 TZ,LK,visa required
 TZ,VC,90
 TZ,SD,visa required
-TZ,SR,eta
+TZ,SR,90
 TZ,SE,visa required
 TZ,CH,visa required
 TZ,SY,e-visa
@@ -35177,7 +35177,7 @@ TH,ST,e-visa
 TH,SA,visa on arrival
 TH,SN,visa on arrival
 TH,RS,e-visa
-TH,SC,90
+TH,SC,eta
 TH,SL,visa on arrival
 TH,SG,30
 TH,SK,visa required
@@ -35191,7 +35191,7 @@ TH,ES,visa required
 TH,LK,eta
 TH,VC,90
 TH,SD,visa required
-TH,SR,eta
+TH,SR,90
 TH,SE,visa required
 TH,CH,visa required
 TH,SY,e-visa
@@ -35376,7 +35376,7 @@ TL,ST,visa free
 TL,SA,visa required
 TL,SN,visa required
 TL,RS,e-visa
-TL,SC,90
+TL,SC,eta
 TL,SL,visa on arrival
 TL,SG,30
 TL,SK,90
@@ -35390,7 +35390,7 @@ TL,ES,90
 TL,LK,eta
 TL,VC,90
 TL,SD,visa required
-TL,SR,eta
+TL,SR,90
 TL,SE,90
 TL,CH,90
 TL,SY,e-visa
@@ -35575,7 +35575,7 @@ TG,ST,90
 TG,SA,e-visa
 TG,SN,90
 TG,RS,e-visa
-TG,SC,90
+TG,SC,eta
 TG,SL,visa free
 TG,SG,30
 TG,SK,visa required
@@ -35589,7 +35589,7 @@ TG,ES,visa required
 TG,LK,eta
 TG,VC,90
 TG,SD,visa required
-TG,SR,eta
+TG,SR,90
 TG,SE,visa required
 TG,CH,visa required
 TG,SY,e-visa
@@ -35774,7 +35774,7 @@ TO,ST,e-visa
 TO,SA,e-visa
 TO,SN,visa required
 TO,RS,e-visa
-TO,SC,90
+TO,SC,eta
 TO,SL,visa on arrival
 TO,SG,30
 TO,SK,90
@@ -35788,7 +35788,7 @@ TO,ES,90
 TO,LK,visa required
 TO,VC,90
 TO,SD,visa required
-TO,SR,eta
+TO,SR,90
 TO,SE,90
 TO,CH,90
 TO,SY,e-visa
@@ -35973,7 +35973,7 @@ TT,ST,e-visa
 TT,SA,e-visa
 TT,SN,visa on arrival
 TT,RS,90
-TT,SC,90
+TT,SC,eta
 TT,SL,visa on arrival
 TT,SG,30
 TT,SK,90
@@ -36172,7 +36172,7 @@ TN,ST,e-visa
 TN,SA,visa required
 TN,SN,90
 TN,RS,e-visa
-TN,SC,90
+TN,SC,eta
 TN,SL,visa on arrival
 TN,SG,e-visa
 TN,SK,visa required
@@ -36371,7 +36371,7 @@ TR,ST,15
 TR,SA,visa on arrival
 TR,SN,visa on arrival
 TR,RS,90
-TR,SC,90
+TR,SC,eta
 TR,SL,visa on arrival
 TR,SG,30
 TR,SK,visa required
@@ -36385,7 +36385,7 @@ TR,ES,visa required
 TR,LK,eta
 TR,VC,90
 TR,SD,visa on arrival
-TR,SR,eta
+TR,SR,90
 TR,SE,visa required
 TR,CH,visa required
 TR,SY,90
@@ -36570,7 +36570,7 @@ TM,ST,e-visa
 TM,SA,e-visa
 TM,SN,visa required
 TM,RS,e-visa
-TM,SC,90
+TM,SC,eta
 TM,SL,e-visa
 TM,SG,e-visa
 TM,SK,visa required
@@ -36584,7 +36584,7 @@ TM,ES,visa required
 TM,LK,eta
 TM,VC,90
 TM,SD,visa required
-TM,SR,eta
+TM,SR,90
 TM,SE,visa required
 TM,CH,visa required
 TM,SY,visa on arrival
@@ -36769,7 +36769,7 @@ TV,ST,e-visa
 TV,SA,e-visa
 TV,SN,visa on arrival
 TV,RS,90
-TV,SC,90
+TV,SC,eta
 TV,SL,visa on arrival
 TV,SG,30
 TV,SK,90
@@ -36783,7 +36783,7 @@ TV,ES,90
 TV,LK,eta
 TV,VC,90
 TV,SD,visa required
-TV,SR,eta
+TV,SR,90
 TV,SE,90
 TV,CH,90
 TV,SY,e-visa
@@ -36968,7 +36968,7 @@ UG,ST,e-visa
 UG,SA,e-visa
 UG,SN,visa on arrival
 UG,RS,e-visa
-UG,SC,90
+UG,SC,eta
 UG,SL,visa on arrival
 UG,SG,30
 UG,SK,visa required
@@ -36982,7 +36982,7 @@ UG,ES,visa required
 UG,LK,eta
 UG,VC,90
 UG,SD,visa required
-UG,SR,eta
+UG,SR,90
 UG,SE,visa required
 UG,CH,visa required
 UG,SY,e-visa
@@ -37167,7 +37167,7 @@ UA,ST,e-visa
 UA,SA,visa on arrival
 UA,SN,visa on arrival
 UA,RS,90
-UA,SC,90
+UA,SC,eta
 UA,SL,visa on arrival
 UA,SG,e-visa
 UA,SK,90
@@ -37181,7 +37181,7 @@ UA,ES,90
 UA,LK,eta
 UA,VC,90
 UA,SD,visa required
-UA,SR,eta
+UA,SR,90
 UA,SE,90
 UA,CH,90
 UA,SY,e-visa
@@ -37366,7 +37366,7 @@ AE,ST,15
 AE,SA,visa free
 AE,SN,90
 AE,RS,90
-AE,SC,90
+AE,SC,eta
 AE,SL,visa on arrival
 AE,SG,30
 AE,SK,90
@@ -37380,7 +37380,7 @@ AE,ES,90
 AE,LK,eta
 AE,VC,90
 AE,SD,visa free
-AE,SR,eta
+AE,SR,90
 AE,SE,90
 AE,CH,90
 AE,SY,visa on arrival
@@ -37565,7 +37565,7 @@ GB,ST,15
 GB,SA,eta
 GB,SN,90
 GB,RS,90
-GB,SC,90
+GB,SC,eta
 GB,SL,visa on arrival
 GB,SG,30
 GB,SK,90
@@ -37579,7 +37579,7 @@ GB,ES,90
 GB,LK,eta
 GB,VC,180
 GB,SD,visa required
-GB,SR,eta
+GB,SR,90
 GB,SE,90
 GB,CH,90
 GB,SY,visa on arrival
@@ -37764,7 +37764,7 @@ US,ST,15
 US,SA,visa on arrival
 US,SN,90
 US,RS,90
-US,SC,90
+US,SC,eta
 US,SL,visa on arrival
 US,SG,30
 US,SK,90
@@ -37778,7 +37778,7 @@ US,ES,90
 US,LK,eta
 US,VC,180
 US,SD,visa required
-US,SR,eta
+US,SR,90
 US,SE,90
 US,CH,90
 US,SY,visa on arrival
@@ -37963,7 +37963,7 @@ UY,ST,e-visa
 UY,SA,e-visa
 UY,SN,visa required
 UY,RS,90
-UY,SC,90
+UY,SC,eta
 UY,SL,e-visa
 UY,SG,30
 UY,SK,90
@@ -37977,7 +37977,7 @@ UY,ES,90
 UY,LK,eta
 UY,VC,90
 UY,SD,visa required
-UY,SR,eta
+UY,SR,90
 UY,SE,90
 UY,CH,90
 UY,SY,e-visa
@@ -38162,7 +38162,7 @@ UZ,ST,e-visa
 UZ,SA,visa on arrival
 UZ,SN,visa required
 UZ,RS,e-visa
-UZ,SC,90
+UZ,SC,eta
 UZ,SL,e-visa
 UZ,SG,e-visa
 UZ,SK,visa required
@@ -38176,7 +38176,7 @@ UZ,ES,visa required
 UZ,LK,visa required
 UZ,VC,90
 UZ,SD,visa required
-UZ,SR,eta
+UZ,SR,90
 UZ,SE,visa required
 UZ,CH,visa required
 UZ,SY,visa on arrival
@@ -38361,7 +38361,7 @@ VU,ST,e-visa
 VU,SA,e-visa
 VU,SN,visa on arrival
 VU,RS,e-visa
-VU,SC,90
+VU,SC,eta
 VU,SL,visa on arrival
 VU,SG,30
 VU,SK,visa required
@@ -38375,7 +38375,7 @@ VU,ES,visa required
 VU,LK,eta
 VU,VC,90
 VU,SD,visa required
-VU,SR,eta
+VU,SR,90
 VU,SE,visa required
 VU,CH,visa required
 VU,SY,e-visa
@@ -38560,7 +38560,7 @@ VA,ST,15
 VA,SA,visa required
 VA,SN,visa on arrival
 VA,RS,90
-VA,SC,90
+VA,SC,eta
 VA,SL,e-visa
 VA,SG,30
 VA,SK,90
@@ -38574,7 +38574,7 @@ VA,ES,90
 VA,LK,eta
 VA,VC,90
 VA,SD,visa required
-VA,SR,eta
+VA,SR,90
 VA,SE,90
 VA,CH,90
 VA,SY,e-visa
@@ -38759,7 +38759,7 @@ VE,ST,e-visa
 VE,SA,e-visa
 VE,SN,visa required
 VE,RS,90
-VE,SC,90
+VE,SC,eta
 VE,SL,e-visa
 VE,SG,30
 VE,SK,90
@@ -38958,7 +38958,7 @@ VN,ST,e-visa
 VN,SA,e-visa
 VN,SN,visa required
 VN,RS,e-visa
-VN,SC,90
+VN,SC,eta
 VN,SL,visa on arrival
 VN,SG,30
 VN,SK,visa required
@@ -38972,7 +38972,7 @@ VN,ES,visa required
 VN,LK,eta
 VN,VC,90
 VN,SD,visa required
-VN,SR,eta
+VN,SR,90
 VN,SE,visa required
 VN,CH,visa required
 VN,SY,e-visa
@@ -39157,7 +39157,7 @@ YE,ST,e-visa
 YE,SA,visa required
 YE,SN,visa required
 YE,RS,e-visa
-YE,SC,90
+YE,SC,eta
 YE,SL,e-visa
 YE,SG,e-visa
 YE,SK,visa required
@@ -39171,7 +39171,7 @@ YE,ES,visa required
 YE,LK,visa required
 YE,VC,90
 YE,SD,30
-YE,SR,eta
+YE,SR,90
 YE,SE,visa required
 YE,CH,visa required
 YE,SY,visa free
@@ -39356,7 +39356,7 @@ ZM,ST,e-visa
 ZM,SA,e-visa
 ZM,SN,visa on arrival
 ZM,RS,e-visa
-ZM,SC,90
+ZM,SC,eta
 ZM,SL,visa on arrival
 ZM,SG,30
 ZM,SK,visa required
@@ -39555,7 +39555,7 @@ ZW,ST,e-visa
 ZW,SA,e-visa
 ZW,SN,visa on arrival
 ZW,RS,e-visa
-ZW,SC,90
+ZW,SC,eta
 ZW,SL,e-visa
 ZW,SG,30
 ZW,SK,visa required
@@ -39569,7 +39569,7 @@ ZW,ES,visa required
 ZW,LK,eta
 ZW,VC,90
 ZW,SD,visa required
-ZW,SR,eta
+ZW,SR,90
 ZW,SE,visa required
 ZW,CH,visa required
 ZW,SY,e-visa

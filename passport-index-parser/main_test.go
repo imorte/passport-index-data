@@ -50,6 +50,8 @@ func TestPassportPagePreservesStatusAndDays(t *testing.T) {
 	const slug = "united-kingdom"
 	rows := fixtureRule("cn", "visa-free (EASE)", "30") +
 		fixtureRule("th", "Arrival Card", "30") +
+		fixtureRule("sc", "tourist registration", "90") +
+		fixtureRule("sr", "tourist card", "90") +
 		fixtureRule("kh", "eVisa · free <b>visa on arrival</b>", "14") +
 		fixtureRule("bh", "eVisa · visa on arrival", "30") +
 		fixtureRule("cd", "eVisa (fast track)", "7") +
@@ -59,7 +61,8 @@ func TestPassportPagePreservesStatusAndDays(t *testing.T) {
 		fixtureRule("hk", "eTA", "90") +
 		fixtureRule("mo", "visa-free", "")
 	want := map[string]visaInfo{
-		"CN": {"visa free", 30}, "TH": {"visa free", 30}, "KH": {"visa on arrival", 14}, "BH": {"visa on arrival", 30}, "CD": {"e-visa", 7},
+		"CN": {"visa free", 30}, "TH": {"visa free", 30}, "SC": {"eta", 90}, "SR": {"visa free", 90},
+		"KH": {"visa on arrival", 14}, "BH": {"visa on arrival", 30}, "CD": {"e-visa", 7},
 		"XK": {"visa required", 0}, "PS": {"no admission", 0}, "HK": {"eta", 90}, "MO": {"visa free", 0}, "LR": {"e-visa", 0},
 	}
 	known := map[string]struct{}{"GB": {}}

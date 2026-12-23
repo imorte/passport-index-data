@@ -579,7 +579,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -616,7 +616,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -1339,7 +1339,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -1377,7 +1377,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -1997,7 +1997,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -2704,7 +2704,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -3421,7 +3421,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -3457,7 +3457,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -4097,7 +4097,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -4129,7 +4129,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -4747,7 +4747,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -5483,7 +5483,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -6212,7 +6212,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -6246,7 +6246,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -6964,7 +6964,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -7002,7 +7002,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -7653,7 +7653,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -7684,7 +7684,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -8357,7 +8357,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -8393,7 +8393,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -9092,7 +9092,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -9751,7 +9751,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -10460,7 +10460,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -10494,7 +10494,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -11127,7 +11127,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -11160,7 +11160,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -11837,7 +11837,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -11871,7 +11871,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -12528,7 +12528,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -12562,7 +12562,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -13184,7 +13184,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -13219,7 +13219,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -13836,7 +13836,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -13869,7 +13869,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -14560,7 +14560,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -14598,7 +14598,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -15252,7 +15252,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -15990,7 +15990,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -16732,7 +16732,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -17401,7 +17401,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -17433,7 +17433,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -18065,7 +18065,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -18099,7 +18099,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -18745,7 +18745,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -18776,7 +18776,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -19428,7 +19428,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -20175,7 +20175,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -20213,7 +20213,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -20840,7 +20840,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -20874,7 +20874,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -21492,7 +21492,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -21526,7 +21526,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -22139,7 +22139,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -22173,7 +22173,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -22851,7 +22851,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -22885,7 +22885,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -23514,7 +23514,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -23547,7 +23547,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -24247,7 +24247,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -24914,7 +24914,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -25591,7 +25591,7 @@
       "days": 30
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -26312,7 +26312,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -26348,7 +26348,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -27042,7 +27042,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -27079,7 +27079,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -27714,7 +27714,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -28369,7 +28369,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -28402,7 +28402,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -29079,7 +29079,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -29113,7 +29113,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -29807,7 +29807,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -29841,7 +29841,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -30537,7 +30537,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -30571,7 +30571,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -31206,7 +31206,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -31240,7 +31240,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -31917,7 +31917,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -31951,7 +31951,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -32640,7 +32640,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -33323,7 +33323,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -33977,7 +33977,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -34011,7 +34011,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -34663,7 +34663,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -34695,7 +34695,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -35381,7 +35381,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -35415,7 +35415,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -36048,7 +36048,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -36693,7 +36693,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -37403,7 +37403,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -37437,7 +37437,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -38065,7 +38065,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -38099,7 +38099,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -38775,7 +38775,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -38809,7 +38809,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -39469,7 +39469,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -39503,7 +39503,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -40176,7 +40176,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -40213,7 +40213,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -40895,7 +40895,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -40929,7 +40929,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -41570,7 +41570,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -41604,7 +41604,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -42309,7 +42309,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -42347,7 +42347,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -43039,7 +43039,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -43764,7 +43764,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -43799,7 +43799,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -44419,7 +44419,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -45076,7 +45076,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -45109,7 +45109,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -45724,7 +45724,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -45757,7 +45757,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -46376,7 +46376,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -46409,7 +46409,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -47089,7 +47089,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -47123,7 +47123,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -47816,7 +47816,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -47853,7 +47853,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -48470,7 +48470,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -48503,7 +48503,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -49145,7 +49145,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -49885,7 +49885,7 @@
       "days": 30
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -50610,7 +50610,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -50647,7 +50647,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -51332,7 +51332,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -51366,7 +51366,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -52002,7 +52002,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -52710,7 +52710,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -52744,7 +52744,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -53404,7 +53404,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -53437,7 +53437,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -54119,7 +54119,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -54153,7 +54153,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -54863,7 +54863,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -55540,7 +55540,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -56180,7 +56180,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -56211,7 +56211,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -56819,7 +56819,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -56851,7 +56851,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -57528,7 +57528,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -57561,7 +57561,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -58255,7 +58255,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -58289,7 +58289,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -58950,7 +58950,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -59613,7 +59613,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -59644,7 +59644,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -60356,7 +60356,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -60394,7 +60394,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -61038,7 +61038,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -61702,7 +61702,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -61733,7 +61733,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -62358,7 +62358,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -62391,7 +62391,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -63061,7 +63061,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -63099,7 +63099,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -63724,7 +63724,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -63759,7 +63759,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -64440,7 +64440,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -65099,7 +65099,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -65130,7 +65130,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -65834,7 +65834,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -65872,7 +65872,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -66537,7 +66537,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -66571,7 +66571,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -67224,7 +67224,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -67255,7 +67255,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -67877,7 +67877,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -67909,7 +67909,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -68525,7 +68525,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -68557,7 +68557,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -69227,7 +69227,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -69950,7 +69950,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -69984,7 +69984,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -70612,7 +70612,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -71256,7 +71256,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -71289,7 +71289,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -71917,7 +71917,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -71951,7 +71951,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -72632,7 +72632,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -72666,7 +72666,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -73362,7 +73362,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -73396,7 +73396,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -74091,7 +74091,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -74125,7 +74125,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -74751,7 +74751,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -74785,7 +74785,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -75414,7 +75414,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -75447,7 +75447,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -76151,7 +76151,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -76188,7 +76188,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -76872,7 +76872,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -76907,7 +76907,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -77582,7 +77582,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -77618,7 +77618,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -78247,7 +78247,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -78281,7 +78281,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -78953,7 +78953,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -78990,7 +78990,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -79675,7 +79675,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -79711,7 +79711,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -80331,7 +80331,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -80363,7 +80363,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -80974,7 +80974,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -81006,7 +81006,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -81640,7 +81640,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -81672,7 +81672,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -82360,7 +82360,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -82397,7 +82397,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -83025,7 +83025,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -83060,7 +83060,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -83734,7 +83734,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -83768,7 +83768,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -84466,7 +84466,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -84504,7 +84504,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -85162,7 +85162,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -85194,7 +85194,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -85829,7 +85829,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -85863,7 +85863,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -86563,7 +86563,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -87314,7 +87314,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -87994,7 +87994,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -88027,7 +88027,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -88656,7 +88656,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -88690,7 +88690,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -89309,7 +89309,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -89342,7 +89342,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -89946,7 +89946,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -90645,7 +90645,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -90681,7 +90681,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -91366,7 +91366,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -91400,7 +91400,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -92096,7 +92096,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -92130,7 +92130,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -92757,7 +92757,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -93424,7 +93424,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -93457,7 +93457,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -94165,7 +94165,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -94203,7 +94203,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -94854,7 +94854,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -94888,7 +94888,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -95581,7 +95581,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -95617,7 +95617,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -96319,7 +96319,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -96355,7 +96355,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -97002,7 +97002,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -97036,7 +97036,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -97673,7 +97673,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -98312,7 +98312,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -99020,7 +99020,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -99054,7 +99054,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -99681,7 +99681,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -99713,7 +99713,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -100390,7 +100390,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -100424,7 +100424,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -101106,7 +101106,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -101143,7 +101143,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -101834,7 +101834,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -101870,7 +101870,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -102532,7 +102532,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -102566,7 +102566,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -103258,7 +103258,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -103292,7 +103292,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -103988,7 +103988,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -104700,7 +104700,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -104733,7 +104733,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -105366,7 +105366,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -105401,7 +105401,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -106046,7 +106046,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -106078,7 +106078,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -106764,7 +106764,7 @@
       "status": "e-visa"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -106802,7 +106802,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -107536,7 +107536,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -108161,7 +108161,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SE": {
@@ -108190,7 +108190,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -108868,7 +108868,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -108899,7 +108899,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -109630,7 +109630,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -109664,7 +109664,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -110360,7 +110360,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -110391,7 +110391,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -111089,7 +111089,7 @@
       "days": 90
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -111120,7 +111120,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -111757,7 +111757,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -111787,7 +111787,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -112487,7 +112487,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -112520,7 +112520,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -113151,7 +113151,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -113180,7 +113180,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -113790,7 +113790,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -114459,7 +114459,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -115103,7 +115103,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -115135,7 +115135,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "ST": {
@@ -115757,7 +115757,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -115790,7 +115790,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -116470,7 +116470,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -116507,7 +116507,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -117111,7 +117111,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -117766,7 +117766,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -117800,7 +117800,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -118424,7 +118424,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -118458,7 +118458,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -119069,7 +119069,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -119102,7 +119102,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -119744,7 +119744,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -119778,7 +119778,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -120406,7 +120406,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -120437,7 +120437,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -121090,7 +121090,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -121127,7 +121127,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -121747,7 +121747,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -121778,7 +121778,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -122403,7 +122403,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -123109,7 +123109,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -123146,7 +123146,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -123813,7 +123813,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -123848,7 +123848,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -124543,7 +124543,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -125263,7 +125263,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -125301,7 +125301,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -125980,7 +125980,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -126016,7 +126016,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -126645,7 +126645,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -126680,7 +126680,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -127366,7 +127366,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -127403,7 +127403,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -128035,7 +128035,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -128070,7 +128070,7 @@
       "days": 30
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -128772,7 +128772,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -128810,7 +128810,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -129520,7 +129520,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -129556,7 +129556,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -130192,7 +130192,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -130223,7 +130223,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -130916,7 +130916,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -130953,7 +130953,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -131643,7 +131643,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -132366,7 +132366,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -133036,7 +133036,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -133069,7 +133069,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -133711,7 +133711,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -133745,7 +133745,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -134425,7 +134425,7 @@
       "days": 45
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -134463,7 +134463,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -135115,7 +135115,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -135150,7 +135150,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -135753,7 +135753,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -135785,7 +135785,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {
@@ -136435,7 +136435,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -137104,7 +137104,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -137763,7 +137763,7 @@
       "status": "visa required"
     },
     "SC": {
-      "status": "visa free",
+      "status": "eta",
       "days": 90
     },
     "SD": {
@@ -137796,7 +137796,7 @@
       "status": "e-visa"
     },
     "SR": {
-      "status": "eta",
+      "status": "visa free",
       "days": 90
     },
     "SS": {

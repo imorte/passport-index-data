@@ -35,7 +35,7 @@ var statusReplace = map[string]string{
 	"exit-entry permit":        "visa required",
 	"e-ticket":                 "visa free",
 	"visa-free":                "visa free",
-	"tourist registration":     "visa free",
+	"tourist card":             "visa free",
 	"digital arrival card":     "visa free",
 	"arrival card":             "visa free",
 	"free visa on arrival":     "visa on arrival",
@@ -43,7 +43,7 @@ var statusReplace = map[string]string{
 	"evisa on arrival":         "e-visa", // Online approval is required before travel.
 	"pre-enrollment":           "eta",
 	"evisitors":                "eta",
-	"tourist card":             "eta",
+	"tourist registration":     "eta",
 	"visa waiver registration": "eta",
 	"not admitted":             "no admission",
 	"trump ban":                "no admission",
@@ -320,7 +320,7 @@ func scrape(ctx context.Context, source *passportSource, parseLog *log.Logger, c
 
 	encoder := json.NewEncoder(f)
 	if fresh {
-		if err := encoder.Encode(journalHeader{StartedAt: started}); err != nil {
+		if err := encoder.Encode(journalHeader{Version: progressVersion, StartedAt: started}); err != nil {
 			return fmt.Errorf("saving progress header: %w", err)
 		}
 	}

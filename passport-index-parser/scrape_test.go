@@ -132,7 +132,7 @@ func TestScrapeResumeAfterInterruption(t *testing.T) {
 }
 
 func journalFixture(start time.Time, rows string) string {
-	return fmt.Sprintf("{\"started_at\":%q}\n%s", start.UTC().Format(time.RFC3339Nano), rows)
+	return fmt.Sprintf("{\"version\":%d,\"started_at\":%q}\n%s", progressVersion, start.UTC().Format(time.RFC3339Nano), rows)
 }
 
 func TestRejectsCorruptPassportProgress(t *testing.T) {
@@ -199,14 +199,20 @@ func TestScrapeRejectsUnusableCheckpointBeforeFetching(t *testing.T) {
 		age           time.Duration
 	}{
 		{"legacy", "no start time", 0},
+		{"unversioned", "incompatible with this parser", 0},
 		{"expired", "at least 24h0m0s old", maxProgressAge},
 		{"future", "start time in the future", -time.Minute},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			scrapeDir(t)
 			synctest.Test(t, func(t *testing.T) {
-				saved := rows
-				if tc.age != 0 {
+				var saved string
+				switch tc.name {
+				case "legacy":
+					saved = rows
+				case "unversioned":
+					saved = fmt.Sprintf("{\"started_at\":%q}\n%s", time.Now().Format(time.RFC3339Nano), rows)
+				default:
 					saved = journalFixture(time.Now().Add(-tc.age), rows)
 				}
 				if err := os.WriteFile(progressPath, []byte(saved), 0o644); err != nil {

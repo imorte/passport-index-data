@@ -37,9 +37,9 @@ CSV files show the number of days only for visa-free stays. For all other requir
 | CSV value         | Meaning |
 |-------------------|---------|
 | `7`–`360`         | Number of visa-free days. JSON stores `status: "visa free"` and the number in `days`. |
-| `visa free`       | No visa required; no duration specified. Visa-free entry may still require registration, an e-ticket, or an arrival card. |
+| `visa free`       | No visa required; no duration specified. Visa-free entry may still require a tourist card, an e-ticket, or an arrival card. |
 | `visa on arrival` | A visa can be obtained on arrival. This includes routes where an e-visa is also available. |
-| `eta`             | Electronic travel authorisation, such as ESTA (US), eTA (Canada or UK), or eVisitor (Australia). |
+| `eta`             | Electronic travel authorisation, such as ESTA (US), eTA (Canada or UK), eVisitor (Australia), or tourist registration (Seychelles). |
 | `e-visa`          | Electronic visa or online visa approval required before travel. |
 | `visa required`   | Visa required before travel. Also includes exit-entry permits for travel from China to Hong Kong or Macao. |
 | `no admission`    | Entry not permitted. |
@@ -63,8 +63,8 @@ The parser does not retry HTTP 403; the machine running it must have access to t
 After an interruption, rerun the same command to resume from `.passport-index-progress.jsonl`.
 The parser saves complete passport pages, reloads the three reference pages on every run, and removes the
 progress file after a successful export. A run must finish within 24 hours of its recorded start time.
-If the file is older or has no start time, move it aside while the parser is stopped and run the command again
-to start a fresh snapshot.
+If the file is older, has no start time, or is incompatible with the current parser, move it aside while
+the parser is stopped and run the command again to start a fresh snapshot.
 
 ## Source & License
 

@@ -153,7 +153,7 @@ Afghanistan,Sao Tome and Principe,e-visa
 Afghanistan,Saudi Arabia,visa required
 Afghanistan,Senegal,visa required
 Afghanistan,Serbia,e-visa
-Afghanistan,Seychelles,90
+Afghanistan,Seychelles,eta
 Afghanistan,Sierra Leone,e-visa
 Afghanistan,Singapore,e-visa
 Afghanistan,Slovakia,visa required
@@ -352,7 +352,7 @@ Albania,Sao Tome and Principe,e-visa
 Albania,Saudi Arabia,visa on arrival
 Albania,Senegal,visa required
 Albania,Serbia,90
-Albania,Seychelles,90
+Albania,Seychelles,eta
 Albania,Sierra Leone,e-visa
 Albania,Singapore,30
 Albania,Slovakia,90
@@ -366,7 +366,7 @@ Albania,Spain,90
 Albania,Sri Lanka,eta
 Albania,Saint Vincent and the Grenadines,90
 Albania,Sudan,visa required
-Albania,Suriname,eta
+Albania,Suriname,90
 Albania,Sweden,90
 Albania,Switzerland,90
 Albania,Syria,e-visa
@@ -551,7 +551,7 @@ Algeria,Sao Tome and Principe,e-visa
 Algeria,Saudi Arabia,e-visa
 Algeria,Senegal,visa on arrival
 Algeria,Serbia,e-visa
-Algeria,Seychelles,90
+Algeria,Seychelles,eta
 Algeria,Sierra Leone,visa on arrival
 Algeria,Singapore,e-visa
 Algeria,Slovakia,visa required
@@ -565,7 +565,7 @@ Algeria,Spain,visa required
 Algeria,Sri Lanka,eta
 Algeria,Saint Vincent and the Grenadines,90
 Algeria,Sudan,visa required
-Algeria,Suriname,eta
+Algeria,Suriname,90
 Algeria,Sweden,visa required
 Algeria,Switzerland,visa required
 Algeria,Syria,visa free
@@ -750,7 +750,7 @@ Andorra,Sao Tome and Principe,15
 Andorra,Saudi Arabia,visa on arrival
 Andorra,Senegal,visa on arrival
 Andorra,Serbia,90
-Andorra,Seychelles,90
+Andorra,Seychelles,eta
 Andorra,Sierra Leone,e-visa
 Andorra,Singapore,30
 Andorra,Slovakia,90
@@ -764,7 +764,7 @@ Andorra,Spain,90
 Andorra,Sri Lanka,eta
 Andorra,Saint Vincent and the Grenadines,90
 Andorra,Sudan,visa required
-Andorra,Suriname,eta
+Andorra,Suriname,90
 Andorra,Sweden,90
 Andorra,Switzerland,90
 Andorra,Syria,e-visa
@@ -949,7 +949,7 @@ Angola,Sao Tome and Principe,visa free
 Angola,Saudi Arabia,e-visa
 Angola,Senegal,visa on arrival
 Angola,Serbia,e-visa
-Angola,Seychelles,90
+Angola,Seychelles,eta
 Angola,Sierra Leone,visa on arrival
 Angola,Singapore,30
 Angola,Slovakia,visa required
@@ -1148,7 +1148,7 @@ Antigua and Barbuda,Sao Tome and Principe,e-visa
 Antigua and Barbuda,Saudi Arabia,e-visa
 Antigua and Barbuda,Senegal,visa required
 Antigua and Barbuda,Serbia,90
-Antigua and Barbuda,Seychelles,90
+Antigua and Barbuda,Seychelles,eta
 Antigua and Barbuda,Sierra Leone,visa on arrival
 Antigua and Barbuda,Singapore,30
 Antigua and Barbuda,Slovakia,90
@@ -1347,7 +1347,7 @@ Argentina,Sao Tome and Principe,e-visa
 Argentina,Saudi Arabia,e-visa
 Argentina,Senegal,visa on arrival
 Argentina,Serbia,90
-Argentina,Seychelles,90
+Argentina,Seychelles,eta
 Argentina,Sierra Leone,e-visa
 Argentina,Singapore,30
 Argentina,Slovakia,90
@@ -1546,7 +1546,7 @@ Armenia,Sao Tome and Principe,e-visa
 Armenia,Saudi Arabia,e-visa
 Armenia,Senegal,visa on arrival
 Armenia,Serbia,90
-Armenia,Seychelles,90
+Armenia,Seychelles,eta
 Armenia,Sierra Leone,e-visa
 Armenia,Singapore,e-visa
 Armenia,Slovakia,visa required
@@ -1560,7 +1560,7 @@ Armenia,Spain,visa required
 Armenia,Sri Lanka,eta
 Armenia,Saint Vincent and the Grenadines,90
 Armenia,Sudan,visa required
-Armenia,Suriname,eta
+Armenia,Suriname,90
 Armenia,Sweden,visa required
 Armenia,Switzerland,visa required
 Armenia,Syria,e-visa
@@ -1745,7 +1745,7 @@ Australia,Sao Tome and Principe,e-visa
 Australia,Saudi Arabia,visa on arrival
 Australia,Senegal,visa on arrival
 Australia,Serbia,90
-Australia,Seychelles,90
+Australia,Seychelles,eta
 Australia,Sierra Leone,visa on arrival
 Australia,Singapore,30
 Australia,Slovakia,90
@@ -1759,7 +1759,7 @@ Australia,Spain,90
 Australia,Sri Lanka,eta
 Australia,Saint Vincent and the Grenadines,90
 Australia,Sudan,visa required
-Australia,Suriname,eta
+Australia,Suriname,90
 Australia,Sweden,90
 Australia,Switzerland,90
 Australia,Syria,e-visa
@@ -1944,7 +1944,7 @@ Austria,Sao Tome and Principe,15
 Austria,Saudi Arabia,visa on arrival
 Austria,Senegal,90
 Austria,Serbia,90
-Austria,Seychelles,90
+Austria,Seychelles,eta
 Austria,Sierra Leone,visa on arrival
 Austria,Singapore,90
 Austria,Slovakia,visa free
@@ -1958,7 +1958,7 @@ Austria,Spain,visa free
 Austria,Sri Lanka,eta
 Austria,Saint Vincent and the Grenadines,90
 Austria,Sudan,visa required
-Austria,Suriname,eta
+Austria,Suriname,90
 Austria,Sweden,visa free
 Austria,Switzerland,visa free
 Austria,Syria,visa on arrival
@@ -2143,7 +2143,7 @@ Azerbaijan,Sao Tome and Principe,e-visa
 Azerbaijan,Saudi Arabia,visa on arrival
 Azerbaijan,Senegal,visa required
 Azerbaijan,Serbia,90
-Azerbaijan,Seychelles,90
+Azerbaijan,Seychelles,eta
 Azerbaijan,Sierra Leone,e-visa
 Azerbaijan,Singapore,e-visa
 Azerbaijan,Slovakia,visa required
@@ -2157,7 +2157,7 @@ Azerbaijan,Spain,visa required
 Azerbaijan,Sri Lanka,eta
 Azerbaijan,Saint Vincent and the Grenadines,90
 Azerbaijan,Sudan,visa required
-Azerbaijan,Suriname,eta
+Azerbaijan,Suriname,90
 Azerbaijan,Sweden,visa required
 Azerbaijan,Switzerland,visa required
 Azerbaijan,Syria,visa on arrival
@@ -2342,7 +2342,7 @@ Bahamas,Sao Tome and Principe,e-visa
 Bahamas,Saudi Arabia,visa on arrival
 Bahamas,Senegal,visa on arrival
 Bahamas,Serbia,30
-Bahamas,Seychelles,90
+Bahamas,Seychelles,eta
 Bahamas,Sierra Leone,visa on arrival
 Bahamas,Singapore,30
 Bahamas,Slovakia,90
@@ -2541,7 +2541,7 @@ Bahrain,Sao Tome and Principe,e-visa
 Bahrain,Saudi Arabia,visa free
 Bahrain,Senegal,visa on arrival
 Bahrain,Serbia,90
-Bahrain,Seychelles,90
+Bahrain,Seychelles,eta
 Bahrain,Sierra Leone,visa on arrival
 Bahrain,Singapore,30
 Bahrain,Slovakia,visa required
@@ -2555,7 +2555,7 @@ Bahrain,Spain,visa required
 Bahrain,Sri Lanka,eta
 Bahrain,Saint Vincent and the Grenadines,90
 Bahrain,Sudan,visa required
-Bahrain,Suriname,eta
+Bahrain,Suriname,90
 Bahrain,Sweden,visa required
 Bahrain,Switzerland,visa required
 Bahrain,Syria,e-visa
@@ -2740,7 +2740,7 @@ Bangladesh,Sao Tome and Principe,e-visa
 Bangladesh,Saudi Arabia,visa required
 Bangladesh,Senegal,visa required
 Bangladesh,Serbia,e-visa
-Bangladesh,Seychelles,90
+Bangladesh,Seychelles,eta
 Bangladesh,Sierra Leone,visa on arrival
 Bangladesh,Singapore,e-visa
 Bangladesh,Slovakia,visa required
@@ -2939,7 +2939,7 @@ Barbados,Sao Tome and Principe,e-visa
 Barbados,Saudi Arabia,visa on arrival
 Barbados,Senegal,visa on arrival
 Barbados,Serbia,30
-Barbados,Seychelles,90
+Barbados,Seychelles,eta
 Barbados,Sierra Leone,visa on arrival
 Barbados,Singapore,30
 Barbados,Slovakia,90
@@ -3138,7 +3138,7 @@ Belarus,Sao Tome and Principe,e-visa
 Belarus,Saudi Arabia,e-visa
 Belarus,Senegal,visa required
 Belarus,Serbia,30
-Belarus,Seychelles,90
+Belarus,Seychelles,eta
 Belarus,Sierra Leone,e-visa
 Belarus,Singapore,e-visa
 Belarus,Slovakia,visa required
@@ -3152,7 +3152,7 @@ Belarus,Spain,visa required
 Belarus,Sri Lanka,eta
 Belarus,Saint Vincent and the Grenadines,90
 Belarus,Sudan,visa required
-Belarus,Suriname,eta
+Belarus,Suriname,90
 Belarus,Sweden,visa required
 Belarus,Switzerland,visa required
 Belarus,Syria,visa on arrival
@@ -3337,7 +3337,7 @@ Belgium,Sao Tome and Principe,15
 Belgium,Saudi Arabia,visa on arrival
 Belgium,Senegal,90
 Belgium,Serbia,90
-Belgium,Seychelles,90
+Belgium,Seychelles,eta
 Belgium,Sierra Leone,visa on arrival
 Belgium,Singapore,90
 Belgium,Slovakia,visa free
@@ -3351,7 +3351,7 @@ Belgium,Spain,visa free
 Belgium,Sri Lanka,eta
 Belgium,Saint Vincent and the Grenadines,90
 Belgium,Sudan,visa required
-Belgium,Suriname,eta
+Belgium,Suriname,90
 Belgium,Sweden,visa free
 Belgium,Switzerland,visa free
 Belgium,Syria,visa on arrival
@@ -3536,7 +3536,7 @@ Belize,Sao Tome and Principe,e-visa
 Belize,Saudi Arabia,e-visa
 Belize,Senegal,visa required
 Belize,Serbia,e-visa
-Belize,Seychelles,90
+Belize,Seychelles,eta
 Belize,Sierra Leone,visa on arrival
 Belize,Singapore,30
 Belize,Slovakia,visa required
@@ -3735,7 +3735,7 @@ Benin,Sao Tome and Principe,e-visa
 Benin,Saudi Arabia,e-visa
 Benin,Senegal,90
 Benin,Serbia,e-visa
-Benin,Seychelles,90
+Benin,Seychelles,eta
 Benin,Sierra Leone,visa free
 Benin,Singapore,30
 Benin,Slovakia,visa required
@@ -3749,7 +3749,7 @@ Benin,Spain,visa required
 Benin,Sri Lanka,eta
 Benin,Saint Vincent and the Grenadines,90
 Benin,Sudan,visa required
-Benin,Suriname,eta
+Benin,Suriname,90
 Benin,Sweden,visa required
 Benin,Switzerland,visa required
 Benin,Syria,e-visa
@@ -3934,7 +3934,7 @@ Bhutan,Sao Tome and Principe,e-visa
 Bhutan,Saudi Arabia,e-visa
 Bhutan,Senegal,visa required
 Bhutan,Serbia,e-visa
-Bhutan,Seychelles,90
+Bhutan,Seychelles,eta
 Bhutan,Sierra Leone,e-visa
 Bhutan,Singapore,30
 Bhutan,Slovakia,visa required
@@ -3948,7 +3948,7 @@ Bhutan,Spain,visa required
 Bhutan,Sri Lanka,eta
 Bhutan,Saint Vincent and the Grenadines,90
 Bhutan,Sudan,visa required
-Bhutan,Suriname,eta
+Bhutan,Suriname,90
 Bhutan,Sweden,visa required
 Bhutan,Switzerland,visa required
 Bhutan,Syria,e-visa
@@ -4133,7 +4133,7 @@ Bolivia,Sao Tome and Principe,e-visa
 Bolivia,Saudi Arabia,e-visa
 Bolivia,Senegal,visa required
 Bolivia,Serbia,e-visa
-Bolivia,Seychelles,90
+Bolivia,Seychelles,eta
 Bolivia,Sierra Leone,visa on arrival
 Bolivia,Singapore,30
 Bolivia,Slovakia,visa required
@@ -4332,7 +4332,7 @@ Bosnia and Herzegovina,Sao Tome and Principe,e-visa
 Bosnia and Herzegovina,Saudi Arabia,visa on arrival
 Bosnia and Herzegovina,Senegal,visa required
 Bosnia and Herzegovina,Serbia,90
-Bosnia and Herzegovina,Seychelles,90
+Bosnia and Herzegovina,Seychelles,eta
 Bosnia and Herzegovina,Sierra Leone,e-visa
 Bosnia and Herzegovina,Singapore,30
 Bosnia and Herzegovina,Slovakia,90
@@ -4346,7 +4346,7 @@ Bosnia and Herzegovina,Spain,90
 Bosnia and Herzegovina,Sri Lanka,eta
 Bosnia and Herzegovina,Saint Vincent and the Grenadines,90
 Bosnia and Herzegovina,Sudan,visa required
-Bosnia and Herzegovina,Suriname,eta
+Bosnia and Herzegovina,Suriname,90
 Bosnia and Herzegovina,Sweden,90
 Bosnia and Herzegovina,Switzerland,90
 Bosnia and Herzegovina,Syria,e-visa
@@ -4531,7 +4531,7 @@ Botswana,Sao Tome and Principe,e-visa
 Botswana,Saudi Arabia,e-visa
 Botswana,Senegal,visa on arrival
 Botswana,Serbia,e-visa
-Botswana,Seychelles,90
+Botswana,Seychelles,eta
 Botswana,Sierra Leone,visa on arrival
 Botswana,Singapore,30
 Botswana,Slovakia,visa required
@@ -4545,7 +4545,7 @@ Botswana,Spain,visa required
 Botswana,Sri Lanka,eta
 Botswana,Saint Vincent and the Grenadines,90
 Botswana,Sudan,visa required
-Botswana,Suriname,eta
+Botswana,Suriname,90
 Botswana,Sweden,visa required
 Botswana,Switzerland,visa required
 Botswana,Syria,e-visa
@@ -4730,7 +4730,7 @@ Brazil,Sao Tome and Principe,visa free
 Brazil,Saudi Arabia,e-visa
 Brazil,Senegal,90
 Brazil,Serbia,90
-Brazil,Seychelles,90
+Brazil,Seychelles,eta
 Brazil,Sierra Leone,visa on arrival
 Brazil,Singapore,30
 Brazil,Slovakia,90
@@ -4929,7 +4929,7 @@ Brunei,Sao Tome and Principe,e-visa
 Brunei,Saudi Arabia,visa on arrival
 Brunei,Senegal,visa on arrival
 Brunei,Serbia,e-visa
-Brunei,Seychelles,90
+Brunei,Seychelles,eta
 Brunei,Sierra Leone,visa on arrival
 Brunei,Singapore,30
 Brunei,Slovakia,90
@@ -4943,7 +4943,7 @@ Brunei,Spain,90
 Brunei,Sri Lanka,eta
 Brunei,Saint Vincent and the Grenadines,90
 Brunei,Sudan,visa required
-Brunei,Suriname,eta
+Brunei,Suriname,90
 Brunei,Sweden,90
 Brunei,Switzerland,90
 Brunei,Syria,e-visa
@@ -5128,7 +5128,7 @@ Bulgaria,Sao Tome and Principe,15
 Bulgaria,Saudi Arabia,visa on arrival
 Bulgaria,Senegal,90
 Bulgaria,Serbia,90
-Bulgaria,Seychelles,90
+Bulgaria,Seychelles,eta
 Bulgaria,Sierra Leone,visa on arrival
 Bulgaria,Singapore,90
 Bulgaria,Slovakia,visa free
@@ -5142,7 +5142,7 @@ Bulgaria,Spain,visa free
 Bulgaria,Sri Lanka,eta
 Bulgaria,Saint Vincent and the Grenadines,90
 Bulgaria,Sudan,visa required
-Bulgaria,Suriname,eta
+Bulgaria,Suriname,90
 Bulgaria,Sweden,visa free
 Bulgaria,Switzerland,visa free
 Bulgaria,Syria,visa on arrival
@@ -5327,7 +5327,7 @@ Burkina Faso,Sao Tome and Principe,e-visa
 Burkina Faso,Saudi Arabia,e-visa
 Burkina Faso,Senegal,90
 Burkina Faso,Serbia,e-visa
-Burkina Faso,Seychelles,90
+Burkina Faso,Seychelles,eta
 Burkina Faso,Sierra Leone,visa free
 Burkina Faso,Singapore,30
 Burkina Faso,Slovakia,visa required
@@ -5341,7 +5341,7 @@ Burkina Faso,Spain,visa required
 Burkina Faso,Sri Lanka,eta
 Burkina Faso,Saint Vincent and the Grenadines,30
 Burkina Faso,Sudan,visa required
-Burkina Faso,Suriname,eta
+Burkina Faso,Suriname,90
 Burkina Faso,Sweden,visa required
 Burkina Faso,Switzerland,visa required
 Burkina Faso,Syria,e-visa
@@ -5526,7 +5526,7 @@ Burundi,Sao Tome and Principe,e-visa
 Burundi,Saudi Arabia,e-visa
 Burundi,Senegal,visa on arrival
 Burundi,Serbia,e-visa
-Burundi,Seychelles,90
+Burundi,Seychelles,eta
 Burundi,Sierra Leone,visa on arrival
 Burundi,Singapore,30
 Burundi,Slovakia,visa required
@@ -5540,7 +5540,7 @@ Burundi,Spain,visa required
 Burundi,Sri Lanka,eta
 Burundi,Saint Vincent and the Grenadines,90
 Burundi,Sudan,visa required
-Burundi,Suriname,eta
+Burundi,Suriname,90
 Burundi,Sweden,visa required
 Burundi,Switzerland,visa required
 Burundi,Syria,e-visa
@@ -5725,7 +5725,7 @@ Cambodia,Sao Tome and Principe,e-visa
 Cambodia,Saudi Arabia,e-visa
 Cambodia,Senegal,visa required
 Cambodia,Serbia,e-visa
-Cambodia,Seychelles,90
+Cambodia,Seychelles,eta
 Cambodia,Sierra Leone,visa on arrival
 Cambodia,Singapore,30
 Cambodia,Slovakia,visa required
@@ -5739,7 +5739,7 @@ Cambodia,Spain,visa required
 Cambodia,Sri Lanka,eta
 Cambodia,Saint Vincent and the Grenadines,90
 Cambodia,Sudan,visa required
-Cambodia,Suriname,eta
+Cambodia,Suriname,90
 Cambodia,Sweden,visa required
 Cambodia,Switzerland,visa required
 Cambodia,Syria,e-visa
@@ -5924,7 +5924,7 @@ Cameroon,Sao Tome and Principe,e-visa
 Cameroon,Saudi Arabia,e-visa
 Cameroon,Senegal,visa on arrival
 Cameroon,Serbia,e-visa
-Cameroon,Seychelles,90
+Cameroon,Seychelles,eta
 Cameroon,Sierra Leone,visa on arrival
 Cameroon,Singapore,30
 Cameroon,Slovakia,visa required
@@ -6123,7 +6123,7 @@ Canada,Sao Tome and Principe,15
 Canada,Saudi Arabia,visa on arrival
 Canada,Senegal,90
 Canada,Serbia,90
-Canada,Seychelles,90
+Canada,Seychelles,eta
 Canada,Sierra Leone,visa on arrival
 Canada,Singapore,30
 Canada,Slovakia,90
@@ -6137,7 +6137,7 @@ Canada,Spain,90
 Canada,Sri Lanka,eta
 Canada,Saint Vincent and the Grenadines,180
 Canada,Sudan,visa required
-Canada,Suriname,eta
+Canada,Suriname,90
 Canada,Sweden,90
 Canada,Switzerland,90
 Canada,Syria,visa on arrival
@@ -6322,7 +6322,7 @@ Cape Verde,Sao Tome and Principe,visa free
 Cape Verde,Saudi Arabia,e-visa
 Cape Verde,Senegal,90
 Cape Verde,Serbia,e-visa
-Cape Verde,Seychelles,90
+Cape Verde,Seychelles,eta
 Cape Verde,Sierra Leone,visa free
 Cape Verde,Singapore,30
 Cape Verde,Slovakia,visa required
@@ -6336,7 +6336,7 @@ Cape Verde,Spain,visa required
 Cape Verde,Sri Lanka,eta
 Cape Verde,Saint Vincent and the Grenadines,90
 Cape Verde,Sudan,visa required
-Cape Verde,Suriname,eta
+Cape Verde,Suriname,90
 Cape Verde,Sweden,visa required
 Cape Verde,Switzerland,visa required
 Cape Verde,Syria,e-visa
@@ -6521,7 +6521,7 @@ Central African Republic,Sao Tome and Principe,e-visa
 Central African Republic,Saudi Arabia,e-visa
 Central African Republic,Senegal,90
 Central African Republic,Serbia,e-visa
-Central African Republic,Seychelles,90
+Central African Republic,Seychelles,eta
 Central African Republic,Sierra Leone,visa on arrival
 Central African Republic,Singapore,30
 Central African Republic,Slovakia,visa required
@@ -6535,7 +6535,7 @@ Central African Republic,Spain,visa required
 Central African Republic,Sri Lanka,eta
 Central African Republic,Saint Vincent and the Grenadines,90
 Central African Republic,Sudan,visa required
-Central African Republic,Suriname,eta
+Central African Republic,Suriname,90
 Central African Republic,Sweden,visa required
 Central African Republic,Switzerland,visa required
 Central African Republic,Syria,e-visa
@@ -6720,7 +6720,7 @@ Chad,Sao Tome and Principe,e-visa
 Chad,Saudi Arabia,e-visa
 Chad,Senegal,visa on arrival
 Chad,Serbia,e-visa
-Chad,Seychelles,90
+Chad,Seychelles,eta
 Chad,Sierra Leone,visa on arrival
 Chad,Singapore,30
 Chad,Slovakia,visa required
@@ -6734,7 +6734,7 @@ Chad,Spain,visa required
 Chad,Sri Lanka,eta
 Chad,Saint Vincent and the Grenadines,90
 Chad,Sudan,visa required
-Chad,Suriname,eta
+Chad,Suriname,90
 Chad,Sweden,visa required
 Chad,Switzerland,visa required
 Chad,Syria,e-visa
@@ -6919,7 +6919,7 @@ Chile,Sao Tome and Principe,e-visa
 Chile,Saudi Arabia,e-visa
 Chile,Senegal,visa required
 Chile,Serbia,90
-Chile,Seychelles,90
+Chile,Seychelles,eta
 Chile,Sierra Leone,e-visa
 Chile,Singapore,30
 Chile,Slovakia,90
@@ -7118,7 +7118,7 @@ China,Sao Tome and Principe,visa on arrival
 China,Saudi Arabia,visa on arrival
 China,Senegal,visa on arrival
 China,Serbia,30
-China,Seychelles,90
+China,Seychelles,eta
 China,Sierra Leone,visa on arrival
 China,Singapore,30
 China,Slovakia,visa required
@@ -7317,7 +7317,7 @@ Colombia,Sao Tome and Principe,e-visa
 Colombia,Saudi Arabia,e-visa
 Colombia,Senegal,visa required
 Colombia,Serbia,30
-Colombia,Seychelles,90
+Colombia,Seychelles,eta
 Colombia,Sierra Leone,e-visa
 Colombia,Singapore,30
 Colombia,Slovakia,90
@@ -7331,7 +7331,7 @@ Colombia,Spain,90
 Colombia,Sri Lanka,visa required
 Colombia,Saint Vincent and the Grenadines,90
 Colombia,Sudan,visa required
-Colombia,Suriname,eta
+Colombia,Suriname,90
 Colombia,Sweden,90
 Colombia,Switzerland,90
 Colombia,Syria,e-visa
@@ -7516,7 +7516,7 @@ Comoros,Sao Tome and Principe,e-visa
 Comoros,Saudi Arabia,e-visa
 Comoros,Senegal,visa on arrival
 Comoros,Serbia,e-visa
-Comoros,Seychelles,90
+Comoros,Seychelles,eta
 Comoros,Sierra Leone,visa on arrival
 Comoros,Singapore,30
 Comoros,Slovakia,visa required
@@ -7530,7 +7530,7 @@ Comoros,Spain,visa required
 Comoros,Sri Lanka,eta
 Comoros,Saint Vincent and the Grenadines,90
 Comoros,Sudan,visa required
-Comoros,Suriname,eta
+Comoros,Suriname,90
 Comoros,Sweden,visa required
 Comoros,Switzerland,visa required
 Comoros,Syria,e-visa
@@ -7715,7 +7715,7 @@ Congo,Sao Tome and Principe,e-visa
 Congo,Saudi Arabia,e-visa
 Congo,Senegal,90
 Congo,Serbia,e-visa
-Congo,Seychelles,90
+Congo,Seychelles,eta
 Congo,Sierra Leone,visa on arrival
 Congo,Singapore,30
 Congo,Slovakia,visa required
@@ -7729,7 +7729,7 @@ Congo,Spain,visa required
 Congo,Sri Lanka,eta
 Congo,Saint Vincent and the Grenadines,90
 Congo,Sudan,visa required
-Congo,Suriname,eta
+Congo,Suriname,90
 Congo,Sweden,visa required
 Congo,Switzerland,visa required
 Congo,Syria,e-visa
@@ -7914,7 +7914,7 @@ DR Congo,Sao Tome and Principe,e-visa
 DR Congo,Saudi Arabia,e-visa
 DR Congo,Senegal,visa on arrival
 DR Congo,Serbia,e-visa
-DR Congo,Seychelles,90
+DR Congo,Seychelles,eta
 DR Congo,Sierra Leone,visa on arrival
 DR Congo,Singapore,30
 DR Congo,Slovakia,visa required
@@ -7928,7 +7928,7 @@ DR Congo,Spain,visa required
 DR Congo,Sri Lanka,eta
 DR Congo,Saint Vincent and the Grenadines,90
 DR Congo,Sudan,visa required
-DR Congo,Suriname,eta
+DR Congo,Suriname,90
 DR Congo,Sweden,visa required
 DR Congo,Switzerland,visa required
 DR Congo,Syria,e-visa
@@ -8113,7 +8113,7 @@ Costa Rica,Sao Tome and Principe,e-visa
 Costa Rica,Saudi Arabia,e-visa
 Costa Rica,Senegal,visa on arrival
 Costa Rica,Serbia,90
-Costa Rica,Seychelles,90
+Costa Rica,Seychelles,eta
 Costa Rica,Sierra Leone,e-visa
 Costa Rica,Singapore,30
 Costa Rica,Slovakia,90
@@ -8127,7 +8127,7 @@ Costa Rica,Spain,90
 Costa Rica,Sri Lanka,eta
 Costa Rica,Saint Vincent and the Grenadines,90
 Costa Rica,Sudan,visa required
-Costa Rica,Suriname,eta
+Costa Rica,Suriname,90
 Costa Rica,Sweden,90
 Costa Rica,Switzerland,90
 Costa Rica,Syria,e-visa
@@ -8312,7 +8312,7 @@ Ivory Coast,Sao Tome and Principe,e-visa
 Ivory Coast,Saudi Arabia,e-visa
 Ivory Coast,Senegal,90
 Ivory Coast,Serbia,e-visa
-Ivory Coast,Seychelles,90
+Ivory Coast,Seychelles,eta
 Ivory Coast,Sierra Leone,visa free
 Ivory Coast,Singapore,30
 Ivory Coast,Slovakia,visa required
@@ -8326,7 +8326,7 @@ Ivory Coast,Spain,visa required
 Ivory Coast,Sri Lanka,visa required
 Ivory Coast,Saint Vincent and the Grenadines,90
 Ivory Coast,Sudan,visa required
-Ivory Coast,Suriname,eta
+Ivory Coast,Suriname,90
 Ivory Coast,Sweden,visa required
 Ivory Coast,Switzerland,visa required
 Ivory Coast,Syria,e-visa
@@ -8511,7 +8511,7 @@ Croatia,Sao Tome and Principe,15
 Croatia,Saudi Arabia,visa on arrival
 Croatia,Senegal,90
 Croatia,Serbia,90
-Croatia,Seychelles,90
+Croatia,Seychelles,eta
 Croatia,Sierra Leone,visa on arrival
 Croatia,Singapore,90
 Croatia,Slovakia,visa free
@@ -8525,7 +8525,7 @@ Croatia,Spain,visa free
 Croatia,Sri Lanka,eta
 Croatia,Saint Vincent and the Grenadines,90
 Croatia,Sudan,visa required
-Croatia,Suriname,eta
+Croatia,Suriname,90
 Croatia,Sweden,visa free
 Croatia,Switzerland,visa free
 Croatia,Syria,visa on arrival
@@ -8710,7 +8710,7 @@ Cuba,Sao Tome and Principe,e-visa
 Cuba,Saudi Arabia,e-visa
 Cuba,Senegal,visa required
 Cuba,Serbia,e-visa
-Cuba,Seychelles,90
+Cuba,Seychelles,eta
 Cuba,Sierra Leone,e-visa
 Cuba,Singapore,30
 Cuba,Slovakia,visa required
@@ -8909,7 +8909,7 @@ Cyprus,Sao Tome and Principe,15
 Cyprus,Saudi Arabia,visa on arrival
 Cyprus,Senegal,90
 Cyprus,Serbia,90
-Cyprus,Seychelles,90
+Cyprus,Seychelles,eta
 Cyprus,Sierra Leone,visa on arrival
 Cyprus,Singapore,90
 Cyprus,Slovakia,visa free
@@ -8923,7 +8923,7 @@ Cyprus,Spain,visa free
 Cyprus,Sri Lanka,eta
 Cyprus,Saint Vincent and the Grenadines,90
 Cyprus,Sudan,visa required
-Cyprus,Suriname,eta
+Cyprus,Suriname,90
 Cyprus,Sweden,visa free
 Cyprus,Switzerland,visa free
 Cyprus,Syria,visa on arrival
@@ -9108,7 +9108,7 @@ Czech Republic,Sao Tome and Principe,15
 Czech Republic,Saudi Arabia,visa on arrival
 Czech Republic,Senegal,90
 Czech Republic,Serbia,90
-Czech Republic,Seychelles,90
+Czech Republic,Seychelles,eta
 Czech Republic,Sierra Leone,visa on arrival
 Czech Republic,Singapore,90
 Czech Republic,Slovakia,visa free
@@ -9122,7 +9122,7 @@ Czech Republic,Spain,visa free
 Czech Republic,Sri Lanka,eta
 Czech Republic,Saint Vincent and the Grenadines,90
 Czech Republic,Sudan,visa required
-Czech Republic,Suriname,eta
+Czech Republic,Suriname,90
 Czech Republic,Sweden,visa free
 Czech Republic,Switzerland,visa free
 Czech Republic,Syria,visa on arrival
@@ -9307,7 +9307,7 @@ Denmark,Sao Tome and Principe,15
 Denmark,Saudi Arabia,visa on arrival
 Denmark,Senegal,90
 Denmark,Serbia,90
-Denmark,Seychelles,90
+Denmark,Seychelles,eta
 Denmark,Sierra Leone,visa on arrival
 Denmark,Singapore,90
 Denmark,Slovakia,visa free
@@ -9321,7 +9321,7 @@ Denmark,Spain,visa free
 Denmark,Sri Lanka,eta
 Denmark,Saint Vincent and the Grenadines,90
 Denmark,Sudan,visa required
-Denmark,Suriname,eta
+Denmark,Suriname,90
 Denmark,Sweden,visa free
 Denmark,Switzerland,visa free
 Denmark,Syria,visa on arrival
@@ -9506,7 +9506,7 @@ Djibouti,Sao Tome and Principe,e-visa
 Djibouti,Saudi Arabia,e-visa
 Djibouti,Senegal,90
 Djibouti,Serbia,e-visa
-Djibouti,Seychelles,90
+Djibouti,Seychelles,eta
 Djibouti,Sierra Leone,e-visa
 Djibouti,Singapore,30
 Djibouti,Slovakia,visa required
@@ -9520,7 +9520,7 @@ Djibouti,Spain,visa required
 Djibouti,Sri Lanka,eta
 Djibouti,Saint Vincent and the Grenadines,90
 Djibouti,Sudan,visa required
-Djibouti,Suriname,eta
+Djibouti,Suriname,90
 Djibouti,Sweden,visa required
 Djibouti,Switzerland,visa required
 Djibouti,Syria,e-visa
@@ -9705,7 +9705,7 @@ Dominica,Sao Tome and Principe,e-visa
 Dominica,Saudi Arabia,e-visa
 Dominica,Senegal,visa required
 Dominica,Serbia,90
-Dominica,Seychelles,90
+Dominica,Seychelles,eta
 Dominica,Sierra Leone,visa on arrival
 Dominica,Singapore,30
 Dominica,Slovakia,90
@@ -9904,7 +9904,7 @@ Dominican Republic,Sao Tome and Principe,e-visa
 Dominican Republic,Saudi Arabia,e-visa
 Dominican Republic,Senegal,visa on arrival
 Dominican Republic,Serbia,e-visa
-Dominican Republic,Seychelles,90
+Dominican Republic,Seychelles,eta
 Dominican Republic,Sierra Leone,e-visa
 Dominican Republic,Singapore,30
 Dominican Republic,Slovakia,visa required
@@ -10103,7 +10103,7 @@ Ecuador,Sao Tome and Principe,e-visa
 Ecuador,Saudi Arabia,e-visa
 Ecuador,Senegal,visa required
 Ecuador,Serbia,e-visa
-Ecuador,Seychelles,90
+Ecuador,Seychelles,eta
 Ecuador,Sierra Leone,e-visa
 Ecuador,Singapore,30
 Ecuador,Slovakia,visa required
@@ -10117,7 +10117,7 @@ Ecuador,Spain,visa required
 Ecuador,Sri Lanka,eta
 Ecuador,Saint Vincent and the Grenadines,90
 Ecuador,Sudan,visa required
-Ecuador,Suriname,eta
+Ecuador,Suriname,90
 Ecuador,Sweden,visa required
 Ecuador,Switzerland,visa required
 Ecuador,Syria,e-visa
@@ -10302,7 +10302,7 @@ Egypt,Sao Tome and Principe,e-visa
 Egypt,Saudi Arabia,e-visa
 Egypt,Senegal,visa on arrival
 Egypt,Serbia,e-visa
-Egypt,Seychelles,90
+Egypt,Seychelles,eta
 Egypt,Sierra Leone,visa on arrival
 Egypt,Singapore,e-visa
 Egypt,Slovakia,visa required
@@ -10501,7 +10501,7 @@ El Salvador,Sao Tome and Principe,e-visa
 El Salvador,Saudi Arabia,e-visa
 El Salvador,Senegal,visa on arrival
 El Salvador,Serbia,e-visa
-El Salvador,Seychelles,90
+El Salvador,Seychelles,eta
 El Salvador,Sierra Leone,e-visa
 El Salvador,Singapore,30
 El Salvador,Slovakia,90
@@ -10515,7 +10515,7 @@ El Salvador,Spain,90
 El Salvador,Sri Lanka,eta
 El Salvador,Saint Vincent and the Grenadines,90
 El Salvador,Sudan,visa required
-El Salvador,Suriname,eta
+El Salvador,Suriname,90
 El Salvador,Sweden,90
 El Salvador,Switzerland,90
 El Salvador,Syria,e-visa
@@ -10700,7 +10700,7 @@ Equatorial Guinea,Sao Tome and Principe,15
 Equatorial Guinea,Saudi Arabia,visa required
 Equatorial Guinea,Senegal,visa on arrival
 Equatorial Guinea,Serbia,e-visa
-Equatorial Guinea,Seychelles,90
+Equatorial Guinea,Seychelles,eta
 Equatorial Guinea,Sierra Leone,e-visa
 Equatorial Guinea,Singapore,30
 Equatorial Guinea,Slovakia,visa required
@@ -10714,7 +10714,7 @@ Equatorial Guinea,Spain,visa required
 Equatorial Guinea,Sri Lanka,eta
 Equatorial Guinea,Saint Vincent and the Grenadines,90
 Equatorial Guinea,Sudan,visa required
-Equatorial Guinea,Suriname,eta
+Equatorial Guinea,Suriname,90
 Equatorial Guinea,Sweden,visa required
 Equatorial Guinea,Switzerland,visa required
 Equatorial Guinea,Syria,e-visa
@@ -10899,7 +10899,7 @@ Eritrea,Sao Tome and Principe,e-visa
 Eritrea,Saudi Arabia,e-visa
 Eritrea,Senegal,visa required
 Eritrea,Serbia,e-visa
-Eritrea,Seychelles,90
+Eritrea,Seychelles,eta
 Eritrea,Sierra Leone,visa on arrival
 Eritrea,Singapore,30
 Eritrea,Slovakia,visa required
@@ -11098,7 +11098,7 @@ Estonia,Sao Tome and Principe,visa free
 Estonia,Saudi Arabia,visa on arrival
 Estonia,Senegal,90
 Estonia,Serbia,90
-Estonia,Seychelles,90
+Estonia,Seychelles,eta
 Estonia,Sierra Leone,visa on arrival
 Estonia,Singapore,90
 Estonia,Slovakia,visa free
@@ -11112,7 +11112,7 @@ Estonia,Spain,visa free
 Estonia,Sri Lanka,eta
 Estonia,Saint Vincent and the Grenadines,90
 Estonia,Sudan,visa required
-Estonia,Suriname,eta
+Estonia,Suriname,90
 Estonia,Sweden,visa free
 Estonia,Switzerland,visa free
 Estonia,Syria,visa on arrival
@@ -11297,7 +11297,7 @@ Swaziland,Sao Tome and Principe,e-visa
 Swaziland,Saudi Arabia,e-visa
 Swaziland,Senegal,visa on arrival
 Swaziland,Serbia,e-visa
-Swaziland,Seychelles,90
+Swaziland,Seychelles,eta
 Swaziland,Sierra Leone,visa on arrival
 Swaziland,Singapore,30
 Swaziland,Slovakia,visa required
@@ -11311,7 +11311,7 @@ Swaziland,Spain,visa required
 Swaziland,Sri Lanka,eta
 Swaziland,Saint Vincent and the Grenadines,90
 Swaziland,Sudan,visa required
-Swaziland,Suriname,eta
+Swaziland,Suriname,90
 Swaziland,Sweden,visa required
 Swaziland,Switzerland,visa required
 Swaziland,Syria,e-visa
@@ -11496,7 +11496,7 @@ Ethiopia,Sao Tome and Principe,e-visa
 Ethiopia,Saudi Arabia,e-visa
 Ethiopia,Senegal,visa on arrival
 Ethiopia,Serbia,e-visa
-Ethiopia,Seychelles,90
+Ethiopia,Seychelles,eta
 Ethiopia,Sierra Leone,e-visa
 Ethiopia,Singapore,30
 Ethiopia,Slovakia,visa required
@@ -11510,7 +11510,7 @@ Ethiopia,Spain,visa required
 Ethiopia,Sri Lanka,eta
 Ethiopia,Saint Vincent and the Grenadines,90
 Ethiopia,Sudan,visa required
-Ethiopia,Suriname,eta
+Ethiopia,Suriname,90
 Ethiopia,Sweden,visa required
 Ethiopia,Switzerland,visa required
 Ethiopia,Syria,e-visa
@@ -11695,7 +11695,7 @@ Fiji,Sao Tome and Principe,e-visa
 Fiji,Saudi Arabia,e-visa
 Fiji,Senegal,visa on arrival
 Fiji,Serbia,e-visa
-Fiji,Seychelles,90
+Fiji,Seychelles,eta
 Fiji,Sierra Leone,visa on arrival
 Fiji,Singapore,30
 Fiji,Slovakia,visa required
@@ -11709,7 +11709,7 @@ Fiji,Spain,visa required
 Fiji,Sri Lanka,eta
 Fiji,Saint Vincent and the Grenadines,90
 Fiji,Sudan,visa required
-Fiji,Suriname,eta
+Fiji,Suriname,90
 Fiji,Sweden,visa required
 Fiji,Switzerland,visa required
 Fiji,Syria,e-visa
@@ -11894,7 +11894,7 @@ Finland,Sao Tome and Principe,15
 Finland,Saudi Arabia,visa on arrival
 Finland,Senegal,90
 Finland,Serbia,90
-Finland,Seychelles,90
+Finland,Seychelles,eta
 Finland,Sierra Leone,visa on arrival
 Finland,Singapore,90
 Finland,Slovakia,visa free
@@ -11908,7 +11908,7 @@ Finland,Spain,visa free
 Finland,Sri Lanka,eta
 Finland,Saint Vincent and the Grenadines,90
 Finland,Sudan,visa required
-Finland,Suriname,eta
+Finland,Suriname,90
 Finland,Sweden,visa free
 Finland,Switzerland,visa free
 Finland,Syria,visa on arrival
@@ -12093,7 +12093,7 @@ France,Sao Tome and Principe,15
 France,Saudi Arabia,visa on arrival
 France,Senegal,90
 France,Serbia,90
-France,Seychelles,90
+France,Seychelles,eta
 France,Sierra Leone,visa on arrival
 France,Singapore,90
 France,Slovakia,visa free
@@ -12107,7 +12107,7 @@ France,Spain,visa free
 France,Sri Lanka,eta
 France,Saint Vincent and the Grenadines,90
 France,Sudan,visa required
-France,Suriname,eta
+France,Suriname,90
 France,Sweden,visa free
 France,Switzerland,visa free
 France,Syria,visa on arrival
@@ -12292,7 +12292,7 @@ Gabon,Sao Tome and Principe,15
 Gabon,Saudi Arabia,e-visa
 Gabon,Senegal,visa on arrival
 Gabon,Serbia,e-visa
-Gabon,Seychelles,90
+Gabon,Seychelles,eta
 Gabon,Sierra Leone,visa on arrival
 Gabon,Singapore,30
 Gabon,Slovakia,visa required
@@ -12306,7 +12306,7 @@ Gabon,Spain,visa required
 Gabon,Sri Lanka,eta
 Gabon,Saint Vincent and the Grenadines,90
 Gabon,Sudan,visa required
-Gabon,Suriname,eta
+Gabon,Suriname,90
 Gabon,Sweden,visa required
 Gabon,Switzerland,visa required
 Gabon,Syria,e-visa
@@ -12491,7 +12491,7 @@ Gambia,Sao Tome and Principe,e-visa
 Gambia,Saudi Arabia,e-visa
 Gambia,Senegal,90
 Gambia,Serbia,e-visa
-Gambia,Seychelles,90
+Gambia,Seychelles,eta
 Gambia,Sierra Leone,visa free
 Gambia,Singapore,30
 Gambia,Slovakia,visa required
@@ -12505,7 +12505,7 @@ Gambia,Spain,visa required
 Gambia,Sri Lanka,eta
 Gambia,Saint Vincent and the Grenadines,90
 Gambia,Sudan,visa required
-Gambia,Suriname,eta
+Gambia,Suriname,90
 Gambia,Sweden,visa required
 Gambia,Switzerland,visa required
 Gambia,Syria,e-visa
@@ -12690,7 +12690,7 @@ Georgia,Sao Tome and Principe,e-visa
 Georgia,Saudi Arabia,visa on arrival
 Georgia,Senegal,visa required
 Georgia,Serbia,30
-Georgia,Seychelles,90
+Georgia,Seychelles,eta
 Georgia,Sierra Leone,e-visa
 Georgia,Singapore,e-visa
 Georgia,Slovakia,90
@@ -12704,7 +12704,7 @@ Georgia,Spain,90
 Georgia,Sri Lanka,eta
 Georgia,Saint Vincent and the Grenadines,90
 Georgia,Sudan,visa required
-Georgia,Suriname,eta
+Georgia,Suriname,90
 Georgia,Sweden,90
 Georgia,Switzerland,90
 Georgia,Syria,visa on arrival
@@ -12889,7 +12889,7 @@ Germany,Sao Tome and Principe,15
 Germany,Saudi Arabia,visa on arrival
 Germany,Senegal,90
 Germany,Serbia,90
-Germany,Seychelles,90
+Germany,Seychelles,eta
 Germany,Sierra Leone,visa on arrival
 Germany,Singapore,90
 Germany,Slovakia,visa free
@@ -12903,7 +12903,7 @@ Germany,Spain,visa free
 Germany,Sri Lanka,eta
 Germany,Saint Vincent and the Grenadines,90
 Germany,Sudan,visa required
-Germany,Suriname,eta
+Germany,Suriname,90
 Germany,Sweden,visa free
 Germany,Switzerland,visa free
 Germany,Syria,visa on arrival
@@ -13088,7 +13088,7 @@ Ghana,Sao Tome and Principe,90
 Ghana,Saudi Arabia,e-visa
 Ghana,Senegal,90
 Ghana,Serbia,e-visa
-Ghana,Seychelles,90
+Ghana,Seychelles,eta
 Ghana,Sierra Leone,visa free
 Ghana,Singapore,30
 Ghana,Slovakia,visa required
@@ -13287,7 +13287,7 @@ Greece,Sao Tome and Principe,15
 Greece,Saudi Arabia,visa on arrival
 Greece,Senegal,90
 Greece,Serbia,90
-Greece,Seychelles,90
+Greece,Seychelles,eta
 Greece,Sierra Leone,visa on arrival
 Greece,Singapore,90
 Greece,Slovakia,visa free
@@ -13301,7 +13301,7 @@ Greece,Spain,visa free
 Greece,Sri Lanka,eta
 Greece,Saint Vincent and the Grenadines,90
 Greece,Sudan,visa required
-Greece,Suriname,eta
+Greece,Suriname,90
 Greece,Sweden,visa free
 Greece,Switzerland,visa free
 Greece,Syria,visa on arrival
@@ -13486,7 +13486,7 @@ Grenada,Sao Tome and Principe,e-visa
 Grenada,Saudi Arabia,visa on arrival
 Grenada,Senegal,visa on arrival
 Grenada,Serbia,90
-Grenada,Seychelles,90
+Grenada,Seychelles,eta
 Grenada,Sierra Leone,visa on arrival
 Grenada,Singapore,30
 Grenada,Slovakia,90
@@ -13685,7 +13685,7 @@ Guatemala,Sao Tome and Principe,e-visa
 Guatemala,Saudi Arabia,e-visa
 Guatemala,Senegal,visa on arrival
 Guatemala,Serbia,e-visa
-Guatemala,Seychelles,90
+Guatemala,Seychelles,eta
 Guatemala,Sierra Leone,e-visa
 Guatemala,Singapore,30
 Guatemala,Slovakia,90
@@ -13699,7 +13699,7 @@ Guatemala,Spain,90
 Guatemala,Sri Lanka,eta
 Guatemala,Saint Vincent and the Grenadines,90
 Guatemala,Sudan,visa required
-Guatemala,Suriname,eta
+Guatemala,Suriname,90
 Guatemala,Sweden,90
 Guatemala,Switzerland,90
 Guatemala,Syria,e-visa
@@ -13884,7 +13884,7 @@ Guinea,Sao Tome and Principe,e-visa
 Guinea,Saudi Arabia,e-visa
 Guinea,Senegal,90
 Guinea,Serbia,e-visa
-Guinea,Seychelles,90
+Guinea,Seychelles,eta
 Guinea,Sierra Leone,visa free
 Guinea,Singapore,30
 Guinea,Slovakia,visa required
@@ -13898,7 +13898,7 @@ Guinea,Spain,visa required
 Guinea,Sri Lanka,eta
 Guinea,Saint Vincent and the Grenadines,90
 Guinea,Sudan,visa required
-Guinea,Suriname,eta
+Guinea,Suriname,90
 Guinea,Sweden,visa required
 Guinea,Switzerland,visa required
 Guinea,Syria,e-visa
@@ -14083,7 +14083,7 @@ Guinea-Bissau,Sao Tome and Principe,visa free
 Guinea-Bissau,Saudi Arabia,e-visa
 Guinea-Bissau,Senegal,90
 Guinea-Bissau,Serbia,e-visa
-Guinea-Bissau,Seychelles,90
+Guinea-Bissau,Seychelles,eta
 Guinea-Bissau,Sierra Leone,visa free
 Guinea-Bissau,Singapore,30
 Guinea-Bissau,Slovakia,visa required
@@ -14097,7 +14097,7 @@ Guinea-Bissau,Spain,visa required
 Guinea-Bissau,Sri Lanka,eta
 Guinea-Bissau,Saint Vincent and the Grenadines,90
 Guinea-Bissau,Sudan,visa required
-Guinea-Bissau,Suriname,eta
+Guinea-Bissau,Suriname,90
 Guinea-Bissau,Sweden,visa required
 Guinea-Bissau,Switzerland,visa required
 Guinea-Bissau,Syria,e-visa
@@ -14282,7 +14282,7 @@ Guyana,Sao Tome and Principe,e-visa
 Guyana,Saudi Arabia,visa on arrival
 Guyana,Senegal,visa required
 Guyana,Serbia,e-visa
-Guyana,Seychelles,90
+Guyana,Seychelles,eta
 Guyana,Sierra Leone,visa on arrival
 Guyana,Singapore,30
 Guyana,Slovakia,visa required
@@ -14481,7 +14481,7 @@ Haiti,Sao Tome and Principe,e-visa
 Haiti,Saudi Arabia,e-visa
 Haiti,Senegal,visa on arrival
 Haiti,Serbia,e-visa
-Haiti,Seychelles,90
+Haiti,Seychelles,eta
 Haiti,Sierra Leone,e-visa
 Haiti,Singapore,30
 Haiti,Slovakia,visa required
@@ -14680,7 +14680,7 @@ Honduras,Sao Tome and Principe,e-visa
 Honduras,Saudi Arabia,e-visa
 Honduras,Senegal,visa on arrival
 Honduras,Serbia,e-visa
-Honduras,Seychelles,90
+Honduras,Seychelles,eta
 Honduras,Sierra Leone,e-visa
 Honduras,Singapore,30
 Honduras,Slovakia,90
@@ -14694,7 +14694,7 @@ Honduras,Spain,90
 Honduras,Sri Lanka,eta
 Honduras,Saint Vincent and the Grenadines,90
 Honduras,Sudan,visa required
-Honduras,Suriname,eta
+Honduras,Suriname,90
 Honduras,Sweden,90
 Honduras,Switzerland,90
 Honduras,Syria,e-visa
@@ -14879,7 +14879,7 @@ Hong Kong,Sao Tome and Principe,visa free
 Hong Kong,Saudi Arabia,visa on arrival
 Hong Kong,Senegal,visa required
 Hong Kong,Serbia,14
-Hong Kong,Seychelles,90
+Hong Kong,Seychelles,eta
 Hong Kong,Sierra Leone,e-visa
 Hong Kong,Singapore,30
 Hong Kong,Slovakia,90
@@ -15078,7 +15078,7 @@ Hungary,Sao Tome and Principe,15
 Hungary,Saudi Arabia,visa on arrival
 Hungary,Senegal,90
 Hungary,Serbia,90
-Hungary,Seychelles,90
+Hungary,Seychelles,eta
 Hungary,Sierra Leone,visa on arrival
 Hungary,Singapore,90
 Hungary,Slovakia,visa free
@@ -15092,7 +15092,7 @@ Hungary,Spain,visa free
 Hungary,Sri Lanka,eta
 Hungary,Saint Vincent and the Grenadines,90
 Hungary,Sudan,visa required
-Hungary,Suriname,eta
+Hungary,Suriname,90
 Hungary,Sweden,visa free
 Hungary,Switzerland,visa free
 Hungary,Syria,visa on arrival
@@ -15277,7 +15277,7 @@ Iceland,Sao Tome and Principe,15
 Iceland,Saudi Arabia,visa on arrival
 Iceland,Senegal,visa on arrival
 Iceland,Serbia,90
-Iceland,Seychelles,90
+Iceland,Seychelles,eta
 Iceland,Sierra Leone,e-visa
 Iceland,Singapore,30
 Iceland,Slovakia,visa free
@@ -15291,7 +15291,7 @@ Iceland,Spain,visa free
 Iceland,Sri Lanka,eta
 Iceland,Saint Vincent and the Grenadines,90
 Iceland,Sudan,visa required
-Iceland,Suriname,eta
+Iceland,Suriname,90
 Iceland,Sweden,visa free
 Iceland,Switzerland,visa free
 Iceland,Syria,visa on arrival
@@ -15476,7 +15476,7 @@ India,Sao Tome and Principe,e-visa
 India,Saudi Arabia,e-visa
 India,Senegal,90
 India,Serbia,e-visa
-India,Seychelles,90
+India,Seychelles,eta
 India,Sierra Leone,visa on arrival
 India,Singapore,e-visa
 India,Slovakia,visa required
@@ -15675,7 +15675,7 @@ Indonesia,Sao Tome and Principe,e-visa
 Indonesia,Saudi Arabia,e-visa
 Indonesia,Senegal,visa required
 Indonesia,Serbia,30
-Indonesia,Seychelles,90
+Indonesia,Seychelles,eta
 Indonesia,Sierra Leone,visa on arrival
 Indonesia,Singapore,30
 Indonesia,Slovakia,visa required
@@ -15689,7 +15689,7 @@ Indonesia,Spain,visa required
 Indonesia,Sri Lanka,eta
 Indonesia,Saint Vincent and the Grenadines,90
 Indonesia,Sudan,visa required
-Indonesia,Suriname,eta
+Indonesia,Suriname,90
 Indonesia,Sweden,visa required
 Indonesia,Switzerland,visa required
 Indonesia,Syria,e-visa
@@ -15874,7 +15874,7 @@ Iran,Sao Tome and Principe,e-visa
 Iran,Saudi Arabia,e-visa
 Iran,Senegal,visa required
 Iran,Serbia,e-visa
-Iran,Seychelles,90
+Iran,Seychelles,eta
 Iran,Sierra Leone,visa on arrival
 Iran,Singapore,e-visa
 Iran,Slovakia,visa required
@@ -15888,7 +15888,7 @@ Iran,Spain,visa required
 Iran,Sri Lanka,eta
 Iran,Saint Vincent and the Grenadines,visa required
 Iran,Sudan,visa required
-Iran,Suriname,eta
+Iran,Suriname,90
 Iran,Sweden,visa required
 Iran,Switzerland,visa required
 Iran,Syria,no admission
@@ -16073,7 +16073,7 @@ Iraq,Sao Tome and Principe,e-visa
 Iraq,Saudi Arabia,e-visa
 Iraq,Senegal,visa required
 Iraq,Serbia,e-visa
-Iraq,Seychelles,90
+Iraq,Seychelles,eta
 Iraq,Sierra Leone,e-visa
 Iraq,Singapore,e-visa
 Iraq,Slovakia,visa required
@@ -16087,7 +16087,7 @@ Iraq,Spain,visa required
 Iraq,Sri Lanka,eta
 Iraq,Saint Vincent and the Grenadines,visa required
 Iraq,Sudan,visa required
-Iraq,Suriname,eta
+Iraq,Suriname,90
 Iraq,Sweden,visa required
 Iraq,Switzerland,visa required
 Iraq,Syria,e-visa
@@ -16272,7 +16272,7 @@ Ireland,Sao Tome and Principe,15
 Ireland,Saudi Arabia,visa on arrival
 Ireland,Senegal,90
 Ireland,Serbia,90
-Ireland,Seychelles,90
+Ireland,Seychelles,eta
 Ireland,Sierra Leone,visa on arrival
 Ireland,Singapore,90
 Ireland,Slovakia,visa free
@@ -16286,7 +16286,7 @@ Ireland,Spain,visa free
 Ireland,Sri Lanka,eta
 Ireland,Saint Vincent and the Grenadines,90
 Ireland,Sudan,visa required
-Ireland,Suriname,eta
+Ireland,Suriname,90
 Ireland,Sweden,visa free
 Ireland,Switzerland,visa free
 Ireland,Syria,visa on arrival
@@ -16471,7 +16471,7 @@ Israel,Sao Tome and Principe,e-visa
 Israel,Saudi Arabia,no admission
 Israel,Senegal,visa on arrival
 Israel,Serbia,90
-Israel,Seychelles,90
+Israel,Seychelles,eta
 Israel,Sierra Leone,visa on arrival
 Israel,Singapore,30
 Israel,Slovakia,90
@@ -16670,7 +16670,7 @@ Italy,Sao Tome and Principe,15
 Italy,Saudi Arabia,visa on arrival
 Italy,Senegal,90
 Italy,Serbia,90
-Italy,Seychelles,90
+Italy,Seychelles,eta
 Italy,Sierra Leone,visa on arrival
 Italy,Singapore,90
 Italy,Slovakia,visa free
@@ -16684,7 +16684,7 @@ Italy,Spain,visa free
 Italy,Sri Lanka,eta
 Italy,Saint Vincent and the Grenadines,90
 Italy,Sudan,visa required
-Italy,Suriname,eta
+Italy,Suriname,90
 Italy,Sweden,visa free
 Italy,Switzerland,visa free
 Italy,Syria,visa on arrival
@@ -16869,7 +16869,7 @@ Jamaica,Sao Tome and Principe,e-visa
 Jamaica,Saudi Arabia,e-visa
 Jamaica,Senegal,visa on arrival
 Jamaica,Serbia,30
-Jamaica,Seychelles,90
+Jamaica,Seychelles,eta
 Jamaica,Sierra Leone,visa on arrival
 Jamaica,Singapore,30
 Jamaica,Slovakia,visa required
@@ -17068,7 +17068,7 @@ Japan,Sao Tome and Principe,15
 Japan,Saudi Arabia,visa on arrival
 Japan,Senegal,90
 Japan,Serbia,90
-Japan,Seychelles,90
+Japan,Seychelles,eta
 Japan,Sierra Leone,visa on arrival
 Japan,Singapore,30
 Japan,Slovakia,90
@@ -17082,7 +17082,7 @@ Japan,Spain,90
 Japan,Sri Lanka,eta
 Japan,Saint Vincent and the Grenadines,90
 Japan,Sudan,visa required
-Japan,Suriname,eta
+Japan,Suriname,90
 Japan,Sweden,90
 Japan,Switzerland,90
 Japan,Syria,e-visa
@@ -17267,7 +17267,7 @@ Jordan,Sao Tome and Principe,e-visa
 Jordan,Saudi Arabia,e-visa
 Jordan,Senegal,visa required
 Jordan,Serbia,e-visa
-Jordan,Seychelles,90
+Jordan,Seychelles,eta
 Jordan,Sierra Leone,e-visa
 Jordan,Singapore,e-visa
 Jordan,Slovakia,visa required
@@ -17281,7 +17281,7 @@ Jordan,Spain,visa required
 Jordan,Sri Lanka,eta
 Jordan,Saint Vincent and the Grenadines,visa required
 Jordan,Sudan,visa required
-Jordan,Suriname,eta
+Jordan,Suriname,90
 Jordan,Sweden,visa required
 Jordan,Switzerland,visa required
 Jordan,Syria,visa free
@@ -17466,7 +17466,7 @@ Kazakhstan,Sao Tome and Principe,e-visa
 Kazakhstan,Saudi Arabia,visa on arrival
 Kazakhstan,Senegal,visa required
 Kazakhstan,Serbia,30
-Kazakhstan,Seychelles,90
+Kazakhstan,Seychelles,eta
 Kazakhstan,Sierra Leone,e-visa
 Kazakhstan,Singapore,e-visa
 Kazakhstan,Slovakia,visa required
@@ -17480,7 +17480,7 @@ Kazakhstan,Spain,visa required
 Kazakhstan,Sri Lanka,eta
 Kazakhstan,Saint Vincent and the Grenadines,90
 Kazakhstan,Sudan,visa required
-Kazakhstan,Suriname,eta
+Kazakhstan,Suriname,90
 Kazakhstan,Sweden,visa required
 Kazakhstan,Switzerland,visa required
 Kazakhstan,Syria,visa on arrival
@@ -17665,7 +17665,7 @@ Kenya,Sao Tome and Principe,e-visa
 Kenya,Saudi Arabia,e-visa
 Kenya,Senegal,visa on arrival
 Kenya,Serbia,e-visa
-Kenya,Seychelles,90
+Kenya,Seychelles,eta
 Kenya,Sierra Leone,visa on arrival
 Kenya,Singapore,30
 Kenya,Slovakia,visa required
@@ -17864,7 +17864,7 @@ Kiribati,Sao Tome and Principe,e-visa
 Kiribati,Saudi Arabia,e-visa
 Kiribati,Senegal,visa on arrival
 Kiribati,Serbia,e-visa
-Kiribati,Seychelles,90
+Kiribati,Seychelles,eta
 Kiribati,Sierra Leone,visa on arrival
 Kiribati,Singapore,30
 Kiribati,Slovakia,90
@@ -17878,7 +17878,7 @@ Kiribati,Spain,90
 Kiribati,Sri Lanka,eta
 Kiribati,Saint Vincent and the Grenadines,90
 Kiribati,Sudan,visa required
-Kiribati,Suriname,eta
+Kiribati,Suriname,90
 Kiribati,Sweden,90
 Kiribati,Switzerland,90
 Kiribati,Syria,e-visa
@@ -18063,7 +18063,7 @@ Kosovo,Sao Tome and Principe,e-visa
 Kosovo,Saudi Arabia,visa on arrival
 Kosovo,Senegal,visa required
 Kosovo,Serbia,visa free
-Kosovo,Seychelles,90
+Kosovo,Seychelles,eta
 Kosovo,Sierra Leone,e-visa
 Kosovo,Singapore,e-visa
 Kosovo,Slovakia,90
@@ -18077,7 +18077,7 @@ Kosovo,Spain,90
 Kosovo,Sri Lanka,eta
 Kosovo,Saint Vincent and the Grenadines,90
 Kosovo,Sudan,visa required
-Kosovo,Suriname,eta
+Kosovo,Suriname,90
 Kosovo,Sweden,90
 Kosovo,Switzerland,90
 Kosovo,Syria,e-visa
@@ -18262,7 +18262,7 @@ Kuwait,Sao Tome and Principe,15
 Kuwait,Saudi Arabia,visa free
 Kuwait,Senegal,visa on arrival
 Kuwait,Serbia,e-visa
-Kuwait,Seychelles,90
+Kuwait,Seychelles,eta
 Kuwait,Sierra Leone,visa on arrival
 Kuwait,Singapore,30
 Kuwait,Slovakia,visa required
@@ -18276,7 +18276,7 @@ Kuwait,Spain,visa required
 Kuwait,Sri Lanka,eta
 Kuwait,Saint Vincent and the Grenadines,90
 Kuwait,Sudan,visa free
-Kuwait,Suriname,eta
+Kuwait,Suriname,90
 Kuwait,Sweden,visa required
 Kuwait,Switzerland,visa required
 Kuwait,Syria,visa on arrival
@@ -18461,7 +18461,7 @@ Kyrgyzstan,Sao Tome and Principe,e-visa
 Kyrgyzstan,Saudi Arabia,visa on arrival
 Kyrgyzstan,Senegal,visa required
 Kyrgyzstan,Serbia,90
-Kyrgyzstan,Seychelles,90
+Kyrgyzstan,Seychelles,eta
 Kyrgyzstan,Sierra Leone,e-visa
 Kyrgyzstan,Singapore,e-visa
 Kyrgyzstan,Slovakia,visa required
@@ -18475,7 +18475,7 @@ Kyrgyzstan,Spain,visa required
 Kyrgyzstan,Sri Lanka,eta
 Kyrgyzstan,Saint Vincent and the Grenadines,90
 Kyrgyzstan,Sudan,visa required
-Kyrgyzstan,Suriname,eta
+Kyrgyzstan,Suriname,90
 Kyrgyzstan,Sweden,visa required
 Kyrgyzstan,Switzerland,visa required
 Kyrgyzstan,Syria,visa on arrival
@@ -18660,7 +18660,7 @@ Laos,Sao Tome and Principe,e-visa
 Laos,Saudi Arabia,e-visa
 Laos,Senegal,visa required
 Laos,Serbia,e-visa
-Laos,Seychelles,90
+Laos,Seychelles,eta
 Laos,Sierra Leone,e-visa
 Laos,Singapore,30
 Laos,Slovakia,visa required
@@ -18674,7 +18674,7 @@ Laos,Spain,visa required
 Laos,Sri Lanka,eta
 Laos,Saint Vincent and the Grenadines,90
 Laos,Sudan,visa required
-Laos,Suriname,eta
+Laos,Suriname,90
 Laos,Sweden,visa required
 Laos,Switzerland,visa required
 Laos,Syria,e-visa
@@ -18859,7 +18859,7 @@ Latvia,Sao Tome and Principe,15
 Latvia,Saudi Arabia,visa on arrival
 Latvia,Senegal,90
 Latvia,Serbia,90
-Latvia,Seychelles,90
+Latvia,Seychelles,eta
 Latvia,Sierra Leone,visa on arrival
 Latvia,Singapore,90
 Latvia,Slovakia,visa free
@@ -18873,7 +18873,7 @@ Latvia,Spain,visa free
 Latvia,Sri Lanka,eta
 Latvia,Saint Vincent and the Grenadines,90
 Latvia,Sudan,visa required
-Latvia,Suriname,eta
+Latvia,Suriname,90
 Latvia,Sweden,visa free
 Latvia,Switzerland,visa free
 Latvia,Syria,visa on arrival
@@ -19058,7 +19058,7 @@ Lebanon,Sao Tome and Principe,e-visa
 Lebanon,Saudi Arabia,e-visa
 Lebanon,Senegal,visa required
 Lebanon,Serbia,e-visa
-Lebanon,Seychelles,90
+Lebanon,Seychelles,eta
 Lebanon,Sierra Leone,visa on arrival
 Lebanon,Singapore,e-visa
 Lebanon,Slovakia,visa required
@@ -19072,7 +19072,7 @@ Lebanon,Spain,visa required
 Lebanon,Sri Lanka,eta
 Lebanon,Saint Vincent and the Grenadines,visa required
 Lebanon,Sudan,visa required
-Lebanon,Suriname,eta
+Lebanon,Suriname,90
 Lebanon,Sweden,visa required
 Lebanon,Switzerland,visa required
 Lebanon,Syria,visa free
@@ -19257,7 +19257,7 @@ Lesotho,Sao Tome and Principe,e-visa
 Lesotho,Saudi Arabia,e-visa
 Lesotho,Senegal,visa on arrival
 Lesotho,Serbia,e-visa
-Lesotho,Seychelles,90
+Lesotho,Seychelles,eta
 Lesotho,Sierra Leone,visa on arrival
 Lesotho,Singapore,30
 Lesotho,Slovakia,visa required
@@ -19271,7 +19271,7 @@ Lesotho,Spain,visa required
 Lesotho,Sri Lanka,eta
 Lesotho,Saint Vincent and the Grenadines,90
 Lesotho,Sudan,visa required
-Lesotho,Suriname,eta
+Lesotho,Suriname,90
 Lesotho,Sweden,visa required
 Lesotho,Switzerland,visa required
 Lesotho,Syria,e-visa
@@ -19456,7 +19456,7 @@ Liberia,Sao Tome and Principe,e-visa
 Liberia,Saudi Arabia,e-visa
 Liberia,Senegal,90
 Liberia,Serbia,e-visa
-Liberia,Seychelles,90
+Liberia,Seychelles,eta
 Liberia,Sierra Leone,visa free
 Liberia,Singapore,30
 Liberia,Slovakia,visa required
@@ -19470,7 +19470,7 @@ Liberia,Spain,visa required
 Liberia,Sri Lanka,eta
 Liberia,Saint Vincent and the Grenadines,90
 Liberia,Sudan,visa required
-Liberia,Suriname,eta
+Liberia,Suriname,90
 Liberia,Sweden,visa required
 Liberia,Switzerland,visa required
 Liberia,Syria,e-visa
@@ -19655,7 +19655,7 @@ Libya,Sao Tome and Principe,e-visa
 Libya,Saudi Arabia,visa required
 Libya,Senegal,visa on arrival
 Libya,Serbia,e-visa
-Libya,Seychelles,90
+Libya,Seychelles,eta
 Libya,Sierra Leone,visa on arrival
 Libya,Singapore,e-visa
 Libya,Slovakia,visa required
@@ -19669,7 +19669,7 @@ Libya,Spain,visa required
 Libya,Sri Lanka,eta
 Libya,Saint Vincent and the Grenadines,90
 Libya,Sudan,visa required
-Libya,Suriname,eta
+Libya,Suriname,90
 Libya,Sweden,visa required
 Libya,Switzerland,visa required
 Libya,Syria,e-visa
@@ -19854,7 +19854,7 @@ Liechtenstein,Sao Tome and Principe,15
 Liechtenstein,Saudi Arabia,visa on arrival
 Liechtenstein,Senegal,visa on arrival
 Liechtenstein,Serbia,90
-Liechtenstein,Seychelles,90
+Liechtenstein,Seychelles,eta
 Liechtenstein,Sierra Leone,visa on arrival
 Liechtenstein,Singapore,30
 Liechtenstein,Slovakia,visa free
@@ -19868,7 +19868,7 @@ Liechtenstein,Spain,visa free
 Liechtenstein,Sri Lanka,eta
 Liechtenstein,Saint Vincent and the Grenadines,90
 Liechtenstein,Sudan,visa required
-Liechtenstein,Suriname,eta
+Liechtenstein,Suriname,90
 Liechtenstein,Sweden,visa free
 Liechtenstein,Switzerland,visa free
 Liechtenstein,Syria,visa on arrival
@@ -20053,7 +20053,7 @@ Lithuania,Sao Tome and Principe,15
 Lithuania,Saudi Arabia,visa on arrival
 Lithuania,Senegal,90
 Lithuania,Serbia,90
-Lithuania,Seychelles,90
+Lithuania,Seychelles,eta
 Lithuania,Sierra Leone,visa on arrival
 Lithuania,Singapore,90
 Lithuania,Slovakia,visa free
@@ -20067,7 +20067,7 @@ Lithuania,Spain,visa free
 Lithuania,Sri Lanka,eta
 Lithuania,Saint Vincent and the Grenadines,90
 Lithuania,Sudan,visa required
-Lithuania,Suriname,eta
+Lithuania,Suriname,90
 Lithuania,Sweden,visa free
 Lithuania,Switzerland,visa free
 Lithuania,Syria,visa on arrival
@@ -20252,7 +20252,7 @@ Luxembourg,Sao Tome and Principe,15
 Luxembourg,Saudi Arabia,visa on arrival
 Luxembourg,Senegal,90
 Luxembourg,Serbia,90
-Luxembourg,Seychelles,90
+Luxembourg,Seychelles,eta
 Luxembourg,Sierra Leone,visa on arrival
 Luxembourg,Singapore,90
 Luxembourg,Slovakia,visa free
@@ -20266,7 +20266,7 @@ Luxembourg,Spain,visa free
 Luxembourg,Sri Lanka,eta
 Luxembourg,Saint Vincent and the Grenadines,90
 Luxembourg,Sudan,visa required
-Luxembourg,Suriname,eta
+Luxembourg,Suriname,90
 Luxembourg,Sweden,visa free
 Luxembourg,Switzerland,visa free
 Luxembourg,Syria,visa on arrival
@@ -20451,7 +20451,7 @@ Macao,Sao Tome and Principe,visa free
 Macao,Saudi Arabia,visa on arrival
 Macao,Senegal,visa required
 Macao,Serbia,90
-Macao,Seychelles,90
+Macao,Seychelles,eta
 Macao,Sierra Leone,visa on arrival
 Macao,Singapore,30
 Macao,Slovakia,90
@@ -20465,7 +20465,7 @@ Macao,Spain,90
 Macao,Sri Lanka,eta
 Macao,Saint Vincent and the Grenadines,90
 Macao,Sudan,visa required
-Macao,Suriname,eta
+Macao,Suriname,90
 Macao,Sweden,90
 Macao,Switzerland,90
 Macao,Syria,e-visa
@@ -20650,7 +20650,7 @@ Madagascar,Sao Tome and Principe,e-visa
 Madagascar,Saudi Arabia,e-visa
 Madagascar,Senegal,visa on arrival
 Madagascar,Serbia,e-visa
-Madagascar,Seychelles,90
+Madagascar,Seychelles,eta
 Madagascar,Sierra Leone,visa on arrival
 Madagascar,Singapore,30
 Madagascar,Slovakia,visa required
@@ -20664,7 +20664,7 @@ Madagascar,Spain,visa required
 Madagascar,Sri Lanka,visa required
 Madagascar,Saint Vincent and the Grenadines,90
 Madagascar,Sudan,visa required
-Madagascar,Suriname,eta
+Madagascar,Suriname,90
 Madagascar,Sweden,visa required
 Madagascar,Switzerland,visa required
 Madagascar,Syria,e-visa
@@ -20849,7 +20849,7 @@ Malawi,Sao Tome and Principe,e-visa
 Malawi,Saudi Arabia,e-visa
 Malawi,Senegal,visa on arrival
 Malawi,Serbia,e-visa
-Malawi,Seychelles,90
+Malawi,Seychelles,eta
 Malawi,Sierra Leone,visa on arrival
 Malawi,Singapore,30
 Malawi,Slovakia,visa required
@@ -20863,7 +20863,7 @@ Malawi,Spain,visa required
 Malawi,Sri Lanka,eta
 Malawi,Saint Vincent and the Grenadines,90
 Malawi,Sudan,visa required
-Malawi,Suriname,eta
+Malawi,Suriname,90
 Malawi,Sweden,visa required
 Malawi,Switzerland,visa required
 Malawi,Syria,e-visa
@@ -21048,7 +21048,7 @@ Malaysia,Sao Tome and Principe,e-visa
 Malaysia,Saudi Arabia,visa on arrival
 Malaysia,Senegal,90
 Malaysia,Serbia,e-visa
-Malaysia,Seychelles,90
+Malaysia,Seychelles,eta
 Malaysia,Sierra Leone,visa on arrival
 Malaysia,Singapore,30
 Malaysia,Slovakia,90
@@ -21247,7 +21247,7 @@ Maldives,Sao Tome and Principe,e-visa
 Maldives,Saudi Arabia,visa on arrival
 Maldives,Senegal,visa required
 Maldives,Serbia,e-visa
-Maldives,Seychelles,90
+Maldives,Seychelles,eta
 Maldives,Sierra Leone,e-visa
 Maldives,Singapore,30
 Maldives,Slovakia,visa required
@@ -21261,7 +21261,7 @@ Maldives,Spain,visa required
 Maldives,Sri Lanka,eta
 Maldives,Saint Vincent and the Grenadines,90
 Maldives,Sudan,visa required
-Maldives,Suriname,eta
+Maldives,Suriname,90
 Maldives,Sweden,visa required
 Maldives,Switzerland,visa required
 Maldives,Syria,e-visa
@@ -21446,7 +21446,7 @@ Mali,Sao Tome and Principe,e-visa
 Mali,Saudi Arabia,e-visa
 Mali,Senegal,90
 Mali,Serbia,e-visa
-Mali,Seychelles,90
+Mali,Seychelles,eta
 Mali,Sierra Leone,visa free
 Mali,Singapore,e-visa
 Mali,Slovakia,visa required
@@ -21460,7 +21460,7 @@ Mali,Spain,visa required
 Mali,Sri Lanka,eta
 Mali,Saint Vincent and the Grenadines,90
 Mali,Sudan,visa required
-Mali,Suriname,eta
+Mali,Suriname,90
 Mali,Sweden,visa required
 Mali,Switzerland,visa required
 Mali,Syria,e-visa
@@ -21645,7 +21645,7 @@ Malta,Sao Tome and Principe,15
 Malta,Saudi Arabia,visa on arrival
 Malta,Senegal,90
 Malta,Serbia,90
-Malta,Seychelles,90
+Malta,Seychelles,eta
 Malta,Sierra Leone,visa on arrival
 Malta,Singapore,90
 Malta,Slovakia,visa free
@@ -21659,7 +21659,7 @@ Malta,Spain,visa free
 Malta,Sri Lanka,eta
 Malta,Saint Vincent and the Grenadines,90
 Malta,Sudan,visa required
-Malta,Suriname,eta
+Malta,Suriname,90
 Malta,Sweden,visa free
 Malta,Switzerland,visa free
 Malta,Syria,visa on arrival
@@ -21844,7 +21844,7 @@ Marshall Islands,Sao Tome and Principe,e-visa
 Marshall Islands,Saudi Arabia,e-visa
 Marshall Islands,Senegal,visa on arrival
 Marshall Islands,Serbia,e-visa
-Marshall Islands,Seychelles,90
+Marshall Islands,Seychelles,eta
 Marshall Islands,Sierra Leone,e-visa
 Marshall Islands,Singapore,30
 Marshall Islands,Slovakia,90
@@ -21858,7 +21858,7 @@ Marshall Islands,Spain,90
 Marshall Islands,Sri Lanka,eta
 Marshall Islands,Saint Vincent and the Grenadines,90
 Marshall Islands,Sudan,visa required
-Marshall Islands,Suriname,eta
+Marshall Islands,Suriname,90
 Marshall Islands,Sweden,90
 Marshall Islands,Switzerland,90
 Marshall Islands,Syria,e-visa
@@ -22043,7 +22043,7 @@ Mauritania,Sao Tome and Principe,e-visa
 Mauritania,Saudi Arabia,e-visa
 Mauritania,Senegal,90
 Mauritania,Serbia,e-visa
-Mauritania,Seychelles,90
+Mauritania,Seychelles,eta
 Mauritania,Sierra Leone,90
 Mauritania,Singapore,30
 Mauritania,Slovakia,visa required
@@ -22057,7 +22057,7 @@ Mauritania,Spain,visa required
 Mauritania,Sri Lanka,eta
 Mauritania,Saint Vincent and the Grenadines,90
 Mauritania,Sudan,visa required
-Mauritania,Suriname,eta
+Mauritania,Suriname,90
 Mauritania,Sweden,visa required
 Mauritania,Switzerland,visa required
 Mauritania,Syria,visa free
@@ -22242,7 +22242,7 @@ Mauritius,Sao Tome and Principe,e-visa
 Mauritius,Saudi Arabia,visa on arrival
 Mauritius,Senegal,90
 Mauritius,Serbia,e-visa
-Mauritius,Seychelles,90
+Mauritius,Seychelles,eta
 Mauritius,Sierra Leone,visa on arrival
 Mauritius,Singapore,30
 Mauritius,Slovakia,90
@@ -22256,7 +22256,7 @@ Mauritius,Spain,90
 Mauritius,Sri Lanka,eta
 Mauritius,Saint Vincent and the Grenadines,90
 Mauritius,Sudan,visa required
-Mauritius,Suriname,eta
+Mauritius,Suriname,90
 Mauritius,Sweden,90
 Mauritius,Switzerland,90
 Mauritius,Syria,e-visa
@@ -22441,7 +22441,7 @@ Mexico,Sao Tome and Principe,e-visa
 Mexico,Saudi Arabia,visa on arrival
 Mexico,Senegal,visa required
 Mexico,Serbia,90
-Mexico,Seychelles,90
+Mexico,Seychelles,eta
 Mexico,Sierra Leone,e-visa
 Mexico,Singapore,30
 Mexico,Slovakia,90
@@ -22640,7 +22640,7 @@ Micronesia,Sao Tome and Principe,e-visa
 Micronesia,Saudi Arabia,visa required
 Micronesia,Senegal,visa on arrival
 Micronesia,Serbia,e-visa
-Micronesia,Seychelles,90
+Micronesia,Seychelles,eta
 Micronesia,Sierra Leone,e-visa
 Micronesia,Singapore,30
 Micronesia,Slovakia,90
@@ -22654,7 +22654,7 @@ Micronesia,Spain,90
 Micronesia,Sri Lanka,eta
 Micronesia,Saint Vincent and the Grenadines,90
 Micronesia,Sudan,visa required
-Micronesia,Suriname,eta
+Micronesia,Suriname,90
 Micronesia,Sweden,90
 Micronesia,Switzerland,90
 Micronesia,Syria,e-visa
@@ -22839,7 +22839,7 @@ Moldova,Sao Tome and Principe,e-visa
 Moldova,Saudi Arabia,e-visa
 Moldova,Senegal,visa required
 Moldova,Serbia,90
-Moldova,Seychelles,90
+Moldova,Seychelles,eta
 Moldova,Sierra Leone,visa on arrival
 Moldova,Singapore,e-visa
 Moldova,Slovakia,90
@@ -22853,7 +22853,7 @@ Moldova,Spain,90
 Moldova,Sri Lanka,eta
 Moldova,Saint Vincent and the Grenadines,90
 Moldova,Sudan,visa required
-Moldova,Suriname,eta
+Moldova,Suriname,90
 Moldova,Sweden,90
 Moldova,Switzerland,90
 Moldova,Syria,visa on arrival
@@ -23038,7 +23038,7 @@ Monaco,Sao Tome and Principe,15
 Monaco,Saudi Arabia,visa on arrival
 Monaco,Senegal,visa on arrival
 Monaco,Serbia,90
-Monaco,Seychelles,90
+Monaco,Seychelles,eta
 Monaco,Sierra Leone,e-visa
 Monaco,Singapore,30
 Monaco,Slovakia,90
@@ -23052,7 +23052,7 @@ Monaco,Spain,90
 Monaco,Sri Lanka,eta
 Monaco,Saint Vincent and the Grenadines,90
 Monaco,Sudan,visa required
-Monaco,Suriname,eta
+Monaco,Suriname,90
 Monaco,Sweden,90
 Monaco,Switzerland,90
 Monaco,Syria,visa on arrival
@@ -23237,7 +23237,7 @@ Mongolia,Sao Tome and Principe,e-visa
 Mongolia,Saudi Arabia,e-visa
 Mongolia,Senegal,visa required
 Mongolia,Serbia,e-visa
-Mongolia,Seychelles,90
+Mongolia,Seychelles,eta
 Mongolia,Sierra Leone,e-visa
 Mongolia,Singapore,30
 Mongolia,Slovakia,visa required
@@ -23251,7 +23251,7 @@ Mongolia,Spain,visa required
 Mongolia,Sri Lanka,eta
 Mongolia,Saint Vincent and the Grenadines,90
 Mongolia,Sudan,visa required
-Mongolia,Suriname,eta
+Mongolia,Suriname,90
 Mongolia,Sweden,visa required
 Mongolia,Switzerland,visa required
 Mongolia,Syria,e-visa
@@ -23436,7 +23436,7 @@ Montenegro,Sao Tome and Principe,e-visa
 Montenegro,Saudi Arabia,visa on arrival
 Montenegro,Senegal,visa required
 Montenegro,Serbia,90
-Montenegro,Seychelles,90
+Montenegro,Seychelles,eta
 Montenegro,Sierra Leone,e-visa
 Montenegro,Singapore,30
 Montenegro,Slovakia,90
@@ -23450,7 +23450,7 @@ Montenegro,Spain,90
 Montenegro,Sri Lanka,visa required
 Montenegro,Saint Vincent and the Grenadines,90
 Montenegro,Sudan,visa required
-Montenegro,Suriname,eta
+Montenegro,Suriname,90
 Montenegro,Sweden,90
 Montenegro,Switzerland,90
 Montenegro,Syria,e-visa
@@ -23635,7 +23635,7 @@ Morocco,Sao Tome and Principe,15
 Morocco,Saudi Arabia,e-visa
 Morocco,Senegal,90
 Morocco,Serbia,e-visa
-Morocco,Seychelles,90
+Morocco,Seychelles,eta
 Morocco,Sierra Leone,visa on arrival
 Morocco,Singapore,e-visa
 Morocco,Slovakia,visa required
@@ -23649,7 +23649,7 @@ Morocco,Spain,visa required
 Morocco,Sri Lanka,eta
 Morocco,Saint Vincent and the Grenadines,90
 Morocco,Sudan,visa required
-Morocco,Suriname,eta
+Morocco,Suriname,90
 Morocco,Sweden,visa required
 Morocco,Switzerland,visa required
 Morocco,Syria,visa free
@@ -23834,7 +23834,7 @@ Mozambique,Sao Tome and Principe,visa free
 Mozambique,Saudi Arabia,e-visa
 Mozambique,Senegal,visa required
 Mozambique,Serbia,e-visa
-Mozambique,Seychelles,90
+Mozambique,Seychelles,eta
 Mozambique,Sierra Leone,visa on arrival
 Mozambique,Singapore,30
 Mozambique,Slovakia,visa required
@@ -23848,7 +23848,7 @@ Mozambique,Spain,visa required
 Mozambique,Sri Lanka,eta
 Mozambique,Saint Vincent and the Grenadines,90
 Mozambique,Sudan,visa required
-Mozambique,Suriname,eta
+Mozambique,Suriname,90
 Mozambique,Sweden,visa required
 Mozambique,Switzerland,visa required
 Mozambique,Syria,e-visa
@@ -24033,7 +24033,7 @@ Myanmar,Sao Tome and Principe,e-visa
 Myanmar,Saudi Arabia,e-visa
 Myanmar,Senegal,visa required
 Myanmar,Serbia,e-visa
-Myanmar,Seychelles,90
+Myanmar,Seychelles,eta
 Myanmar,Sierra Leone,e-visa
 Myanmar,Singapore,30
 Myanmar,Slovakia,visa required
@@ -24047,7 +24047,7 @@ Myanmar,Spain,visa required
 Myanmar,Sri Lanka,visa required
 Myanmar,Saint Vincent and the Grenadines,90
 Myanmar,Sudan,visa required
-Myanmar,Suriname,eta
+Myanmar,Suriname,90
 Myanmar,Sweden,visa required
 Myanmar,Switzerland,visa required
 Myanmar,Syria,e-visa
@@ -24232,7 +24232,7 @@ Namibia,Sao Tome and Principe,e-visa
 Namibia,Saudi Arabia,e-visa
 Namibia,Senegal,visa on arrival
 Namibia,Serbia,e-visa
-Namibia,Seychelles,90
+Namibia,Seychelles,eta
 Namibia,Sierra Leone,visa on arrival
 Namibia,Singapore,30
 Namibia,Slovakia,visa required
@@ -24246,7 +24246,7 @@ Namibia,Spain,visa required
 Namibia,Sri Lanka,eta
 Namibia,Saint Vincent and the Grenadines,90
 Namibia,Sudan,visa required
-Namibia,Suriname,eta
+Namibia,Suriname,90
 Namibia,Sweden,visa required
 Namibia,Switzerland,visa required
 Namibia,Syria,e-visa
@@ -24431,7 +24431,7 @@ Nauru,Sao Tome and Principe,e-visa
 Nauru,Saudi Arabia,e-visa
 Nauru,Senegal,visa required
 Nauru,Serbia,e-visa
-Nauru,Seychelles,90
+Nauru,Seychelles,eta
 Nauru,Sierra Leone,visa on arrival
 Nauru,Singapore,30
 Nauru,Slovakia,visa required
@@ -24445,7 +24445,7 @@ Nauru,Spain,visa required
 Nauru,Sri Lanka,eta
 Nauru,Saint Vincent and the Grenadines,90
 Nauru,Sudan,visa required
-Nauru,Suriname,eta
+Nauru,Suriname,90
 Nauru,Sweden,visa required
 Nauru,Switzerland,visa required
 Nauru,Syria,e-visa
@@ -24630,7 +24630,7 @@ Nepal,Sao Tome and Principe,e-visa
 Nepal,Saudi Arabia,e-visa
 Nepal,Senegal,visa on arrival
 Nepal,Serbia,e-visa
-Nepal,Seychelles,90
+Nepal,Seychelles,eta
 Nepal,Sierra Leone,e-visa
 Nepal,Singapore,30
 Nepal,Slovakia,visa required
@@ -24829,7 +24829,7 @@ Netherlands,Sao Tome and Principe,15
 Netherlands,Saudi Arabia,visa on arrival
 Netherlands,Senegal,90
 Netherlands,Serbia,90
-Netherlands,Seychelles,90
+Netherlands,Seychelles,eta
 Netherlands,Sierra Leone,visa on arrival
 Netherlands,Singapore,90
 Netherlands,Slovakia,visa free
@@ -24843,7 +24843,7 @@ Netherlands,Spain,visa free
 Netherlands,Sri Lanka,eta
 Netherlands,Saint Vincent and the Grenadines,90
 Netherlands,Sudan,visa required
-Netherlands,Suriname,eta
+Netherlands,Suriname,90
 Netherlands,Sweden,visa free
 Netherlands,Switzerland,visa free
 Netherlands,Syria,visa on arrival
@@ -25028,7 +25028,7 @@ New Zealand,Sao Tome and Principe,e-visa
 New Zealand,Saudi Arabia,visa on arrival
 New Zealand,Senegal,visa on arrival
 New Zealand,Serbia,90
-New Zealand,Seychelles,90
+New Zealand,Seychelles,eta
 New Zealand,Sierra Leone,visa on arrival
 New Zealand,Singapore,90
 New Zealand,Slovakia,90
@@ -25042,7 +25042,7 @@ New Zealand,Spain,90
 New Zealand,Sri Lanka,eta
 New Zealand,Saint Vincent and the Grenadines,90
 New Zealand,Sudan,visa required
-New Zealand,Suriname,eta
+New Zealand,Suriname,90
 New Zealand,Sweden,90
 New Zealand,Switzerland,90
 New Zealand,Syria,e-visa
@@ -25227,7 +25227,7 @@ Nicaragua,Sao Tome and Principe,e-visa
 Nicaragua,Saudi Arabia,e-visa
 Nicaragua,Senegal,visa required
 Nicaragua,Serbia,e-visa
-Nicaragua,Seychelles,90
+Nicaragua,Seychelles,eta
 Nicaragua,Sierra Leone,e-visa
 Nicaragua,Singapore,30
 Nicaragua,Slovakia,90
@@ -25241,7 +25241,7 @@ Nicaragua,Spain,90
 Nicaragua,Sri Lanka,eta
 Nicaragua,Saint Vincent and the Grenadines,90
 Nicaragua,Sudan,visa required
-Nicaragua,Suriname,eta
+Nicaragua,Suriname,90
 Nicaragua,Sweden,90
 Nicaragua,Switzerland,90
 Nicaragua,Syria,e-visa
@@ -25426,7 +25426,7 @@ Niger,Sao Tome and Principe,e-visa
 Niger,Saudi Arabia,visa required
 Niger,Senegal,90
 Niger,Serbia,e-visa
-Niger,Seychelles,90
+Niger,Seychelles,eta
 Niger,Sierra Leone,visa free
 Niger,Singapore,30
 Niger,Slovakia,visa required
@@ -25440,7 +25440,7 @@ Niger,Spain,visa required
 Niger,Sri Lanka,eta
 Niger,Saint Vincent and the Grenadines,90
 Niger,Sudan,visa required
-Niger,Suriname,eta
+Niger,Suriname,90
 Niger,Sweden,visa required
 Niger,Switzerland,visa required
 Niger,Syria,e-visa
@@ -25625,7 +25625,7 @@ Nigeria,Sao Tome and Principe,e-visa
 Nigeria,Saudi Arabia,visa required
 Nigeria,Senegal,90
 Nigeria,Serbia,e-visa
-Nigeria,Seychelles,90
+Nigeria,Seychelles,eta
 Nigeria,Sierra Leone,visa free
 Nigeria,Singapore,e-visa
 Nigeria,Slovakia,visa required
@@ -25824,7 +25824,7 @@ North Korea,Sao Tome and Principe,e-visa
 North Korea,Saudi Arabia,visa required
 North Korea,Senegal,visa required
 North Korea,Serbia,e-visa
-North Korea,Seychelles,90
+North Korea,Seychelles,eta
 North Korea,Sierra Leone,e-visa
 North Korea,Singapore,e-visa
 North Korea,Slovakia,visa required
@@ -25838,7 +25838,7 @@ North Korea,Spain,visa required
 North Korea,Sri Lanka,no admission
 North Korea,Saint Vincent and the Grenadines,90
 North Korea,Sudan,visa required
-North Korea,Suriname,eta
+North Korea,Suriname,90
 North Korea,Sweden,visa required
 North Korea,Switzerland,visa required
 North Korea,Syria,e-visa
@@ -26023,7 +26023,7 @@ North Macedonia,Sao Tome and Principe,e-visa
 North Macedonia,Saudi Arabia,visa on arrival
 North Macedonia,Senegal,visa required
 North Macedonia,Serbia,90
-North Macedonia,Seychelles,90
+North Macedonia,Seychelles,eta
 North Macedonia,Sierra Leone,e-visa
 North Macedonia,Singapore,30
 North Macedonia,Slovakia,90
@@ -26037,7 +26037,7 @@ North Macedonia,Spain,90
 North Macedonia,Sri Lanka,eta
 North Macedonia,Saint Vincent and the Grenadines,90
 North Macedonia,Sudan,visa required
-North Macedonia,Suriname,eta
+North Macedonia,Suriname,90
 North Macedonia,Sweden,90
 North Macedonia,Switzerland,90
 North Macedonia,Syria,e-visa
@@ -26222,7 +26222,7 @@ Norway,Sao Tome and Principe,15
 Norway,Saudi Arabia,visa on arrival
 Norway,Senegal,visa on arrival
 Norway,Serbia,90
-Norway,Seychelles,90
+Norway,Seychelles,eta
 Norway,Sierra Leone,visa on arrival
 Norway,Singapore,90
 Norway,Slovakia,visa free
@@ -26236,7 +26236,7 @@ Norway,Spain,visa free
 Norway,Sri Lanka,eta
 Norway,Saint Vincent and the Grenadines,90
 Norway,Sudan,visa required
-Norway,Suriname,eta
+Norway,Suriname,90
 Norway,Sweden,visa free
 Norway,Switzerland,visa free
 Norway,Syria,visa on arrival
@@ -26421,7 +26421,7 @@ Oman,Sao Tome and Principe,e-visa
 Oman,Saudi Arabia,visa free
 Oman,Senegal,visa on arrival
 Oman,Serbia,e-visa
-Oman,Seychelles,90
+Oman,Seychelles,eta
 Oman,Sierra Leone,visa on arrival
 Oman,Singapore,30
 Oman,Slovakia,visa required
@@ -26435,7 +26435,7 @@ Oman,Spain,visa required
 Oman,Sri Lanka,eta
 Oman,Saint Vincent and the Grenadines,90
 Oman,Sudan,visa required
-Oman,Suriname,eta
+Oman,Suriname,90
 Oman,Sweden,visa required
 Oman,Switzerland,visa required
 Oman,Syria,visa on arrival
@@ -26620,7 +26620,7 @@ Pakistan,Sao Tome and Principe,e-visa
 Pakistan,Saudi Arabia,e-visa
 Pakistan,Senegal,visa on arrival
 Pakistan,Serbia,e-visa
-Pakistan,Seychelles,90
+Pakistan,Seychelles,eta
 Pakistan,Sierra Leone,visa on arrival
 Pakistan,Singapore,e-visa
 Pakistan,Slovakia,visa required
@@ -26819,7 +26819,7 @@ Palau,Sao Tome and Principe,e-visa
 Palau,Saudi Arabia,e-visa
 Palau,Senegal,visa on arrival
 Palau,Serbia,90
-Palau,Seychelles,90
+Palau,Seychelles,eta
 Palau,Sierra Leone,e-visa
 Palau,Singapore,30
 Palau,Slovakia,90
@@ -26833,7 +26833,7 @@ Palau,Spain,90
 Palau,Sri Lanka,eta
 Palau,Saint Vincent and the Grenadines,90
 Palau,Sudan,visa required
-Palau,Suriname,eta
+Palau,Suriname,90
 Palau,Sweden,90
 Palau,Switzerland,90
 Palau,Syria,e-visa
@@ -27018,7 +27018,7 @@ Palestine,Sao Tome and Principe,e-visa
 Palestine,Saudi Arabia,visa required
 Palestine,Senegal,visa on arrival
 Palestine,Serbia,e-visa
-Palestine,Seychelles,90
+Palestine,Seychelles,eta
 Palestine,Sierra Leone,e-visa
 Palestine,Singapore,e-visa
 Palestine,Slovakia,visa required
@@ -27032,7 +27032,7 @@ Palestine,Spain,visa required
 Palestine,Sri Lanka,eta
 Palestine,Saint Vincent and the Grenadines,visa required
 Palestine,Sudan,visa required
-Palestine,Suriname,eta
+Palestine,Suriname,90
 Palestine,Sweden,visa required
 Palestine,Switzerland,visa required
 Palestine,Syria,e-visa
@@ -27217,7 +27217,7 @@ Panama,Sao Tome and Principe,e-visa
 Panama,Saudi Arabia,visa on arrival
 Panama,Senegal,visa required
 Panama,Serbia,90
-Panama,Seychelles,90
+Panama,Seychelles,eta
 Panama,Sierra Leone,e-visa
 Panama,Singapore,30
 Panama,Slovakia,90
@@ -27231,7 +27231,7 @@ Panama,Spain,90
 Panama,Sri Lanka,eta
 Panama,Saint Vincent and the Grenadines,90
 Panama,Sudan,visa required
-Panama,Suriname,eta
+Panama,Suriname,90
 Panama,Sweden,90
 Panama,Switzerland,90
 Panama,Syria,e-visa
@@ -27416,7 +27416,7 @@ Papua New Guinea,Sao Tome and Principe,e-visa
 Papua New Guinea,Saudi Arabia,e-visa
 Papua New Guinea,Senegal,visa on arrival
 Papua New Guinea,Serbia,e-visa
-Papua New Guinea,Seychelles,90
+Papua New Guinea,Seychelles,eta
 Papua New Guinea,Sierra Leone,visa on arrival
 Papua New Guinea,Singapore,30
 Papua New Guinea,Slovakia,visa required
@@ -27430,7 +27430,7 @@ Papua New Guinea,Spain,visa required
 Papua New Guinea,Sri Lanka,eta
 Papua New Guinea,Saint Vincent and the Grenadines,90
 Papua New Guinea,Sudan,visa required
-Papua New Guinea,Suriname,eta
+Papua New Guinea,Suriname,90
 Papua New Guinea,Sweden,visa required
 Papua New Guinea,Switzerland,visa required
 Papua New Guinea,Syria,e-visa
@@ -27615,7 +27615,7 @@ Paraguay,Sao Tome and Principe,e-visa
 Paraguay,Saudi Arabia,e-visa
 Paraguay,Senegal,visa required
 Paraguay,Serbia,30
-Paraguay,Seychelles,90
+Paraguay,Seychelles,eta
 Paraguay,Sierra Leone,e-visa
 Paraguay,Singapore,30
 Paraguay,Slovakia,90
@@ -27629,7 +27629,7 @@ Paraguay,Spain,90
 Paraguay,Sri Lanka,eta
 Paraguay,Saint Vincent and the Grenadines,90
 Paraguay,Sudan,visa required
-Paraguay,Suriname,eta
+Paraguay,Suriname,90
 Paraguay,Sweden,90
 Paraguay,Switzerland,90
 Paraguay,Syria,e-visa
@@ -27814,7 +27814,7 @@ Peru,Sao Tome and Principe,e-visa
 Peru,Saudi Arabia,e-visa
 Peru,Senegal,visa required
 Peru,Serbia,90
-Peru,Seychelles,90
+Peru,Seychelles,eta
 Peru,Sierra Leone,e-visa
 Peru,Singapore,30
 Peru,Slovakia,90
@@ -27828,7 +27828,7 @@ Peru,Spain,90
 Peru,Sri Lanka,eta
 Peru,Saint Vincent and the Grenadines,90
 Peru,Sudan,visa required
-Peru,Suriname,eta
+Peru,Suriname,90
 Peru,Sweden,90
 Peru,Switzerland,90
 Peru,Syria,e-visa
@@ -28013,7 +28013,7 @@ Philippines,Sao Tome and Principe,e-visa
 Philippines,Saudi Arabia,e-visa
 Philippines,Senegal,visa on arrival
 Philippines,Serbia,e-visa
-Philippines,Seychelles,90
+Philippines,Seychelles,eta
 Philippines,Sierra Leone,e-visa
 Philippines,Singapore,30
 Philippines,Slovakia,visa required
@@ -28212,7 +28212,7 @@ Poland,Sao Tome and Principe,15
 Poland,Saudi Arabia,visa on arrival
 Poland,Senegal,90
 Poland,Serbia,90
-Poland,Seychelles,90
+Poland,Seychelles,eta
 Poland,Sierra Leone,visa on arrival
 Poland,Singapore,90
 Poland,Slovakia,visa free
@@ -28226,7 +28226,7 @@ Poland,Spain,visa free
 Poland,Sri Lanka,eta
 Poland,Saint Vincent and the Grenadines,90
 Poland,Sudan,visa required
-Poland,Suriname,eta
+Poland,Suriname,90
 Poland,Sweden,visa free
 Poland,Switzerland,visa free
 Poland,Syria,visa on arrival
@@ -28411,7 +28411,7 @@ Portugal,Sao Tome and Principe,15
 Portugal,Saudi Arabia,visa on arrival
 Portugal,Senegal,90
 Portugal,Serbia,90
-Portugal,Seychelles,90
+Portugal,Seychelles,eta
 Portugal,Sierra Leone,visa on arrival
 Portugal,Singapore,90
 Portugal,Slovakia,visa free
@@ -28425,7 +28425,7 @@ Portugal,Spain,visa free
 Portugal,Sri Lanka,eta
 Portugal,Saint Vincent and the Grenadines,90
 Portugal,Sudan,visa required
-Portugal,Suriname,eta
+Portugal,Suriname,90
 Portugal,Sweden,visa free
 Portugal,Switzerland,visa free
 Portugal,Syria,visa on arrival
@@ -28610,7 +28610,7 @@ Qatar,Sao Tome and Principe,15
 Qatar,Saudi Arabia,visa free
 Qatar,Senegal,visa required
 Qatar,Serbia,e-visa
-Qatar,Seychelles,90
+Qatar,Seychelles,eta
 Qatar,Sierra Leone,visa on arrival
 Qatar,Singapore,30
 Qatar,Slovakia,visa required
@@ -28624,7 +28624,7 @@ Qatar,Spain,visa required
 Qatar,Sri Lanka,eta
 Qatar,Saint Vincent and the Grenadines,90
 Qatar,Sudan,30
-Qatar,Suriname,eta
+Qatar,Suriname,90
 Qatar,Sweden,visa required
 Qatar,Switzerland,visa required
 Qatar,Syria,visa on arrival
@@ -28809,7 +28809,7 @@ Romania,Sao Tome and Principe,15
 Romania,Saudi Arabia,visa on arrival
 Romania,Senegal,90
 Romania,Serbia,90
-Romania,Seychelles,90
+Romania,Seychelles,eta
 Romania,Sierra Leone,visa on arrival
 Romania,Singapore,90
 Romania,Slovakia,visa free
@@ -28823,7 +28823,7 @@ Romania,Spain,visa free
 Romania,Sri Lanka,eta
 Romania,Saint Vincent and the Grenadines,90
 Romania,Sudan,visa required
-Romania,Suriname,eta
+Romania,Suriname,90
 Romania,Sweden,visa free
 Romania,Switzerland,visa free
 Romania,Syria,visa on arrival
@@ -29008,7 +29008,7 @@ Russia,Sao Tome and Principe,15
 Russia,Saudi Arabia,90
 Russia,Senegal,visa on arrival
 Russia,Serbia,30
-Russia,Seychelles,90
+Russia,Seychelles,eta
 Russia,Sierra Leone,visa on arrival
 Russia,Singapore,e-visa
 Russia,Slovakia,visa required
@@ -29022,7 +29022,7 @@ Russia,Spain,visa required
 Russia,Sri Lanka,eta
 Russia,Saint Vincent and the Grenadines,90
 Russia,Sudan,visa required
-Russia,Suriname,eta
+Russia,Suriname,90
 Russia,Sweden,visa required
 Russia,Switzerland,visa required
 Russia,Syria,e-visa
@@ -29207,7 +29207,7 @@ Rwanda,Sao Tome and Principe,15
 Rwanda,Saudi Arabia,e-visa
 Rwanda,Senegal,90
 Rwanda,Serbia,e-visa
-Rwanda,Seychelles,90
+Rwanda,Seychelles,eta
 Rwanda,Sierra Leone,visa on arrival
 Rwanda,Singapore,30
 Rwanda,Slovakia,visa required
@@ -29221,7 +29221,7 @@ Rwanda,Spain,visa required
 Rwanda,Sri Lanka,eta
 Rwanda,Saint Vincent and the Grenadines,90
 Rwanda,Sudan,visa required
-Rwanda,Suriname,eta
+Rwanda,Suriname,90
 Rwanda,Sweden,visa required
 Rwanda,Switzerland,visa required
 Rwanda,Syria,e-visa
@@ -29406,7 +29406,7 @@ Saint Kitts and Nevis,Sao Tome and Principe,visa free
 Saint Kitts and Nevis,Saudi Arabia,visa on arrival
 Saint Kitts and Nevis,Senegal,visa on arrival
 Saint Kitts and Nevis,Serbia,90
-Saint Kitts and Nevis,Seychelles,90
+Saint Kitts and Nevis,Seychelles,eta
 Saint Kitts and Nevis,Sierra Leone,visa on arrival
 Saint Kitts and Nevis,Singapore,30
 Saint Kitts and Nevis,Slovakia,90
@@ -29605,7 +29605,7 @@ Saint Lucia,Sao Tome and Principe,e-visa
 Saint Lucia,Saudi Arabia,e-visa
 Saint Lucia,Senegal,visa on arrival
 Saint Lucia,Serbia,90
-Saint Lucia,Seychelles,90
+Saint Lucia,Seychelles,eta
 Saint Lucia,Sierra Leone,visa on arrival
 Saint Lucia,Singapore,30
 Saint Lucia,Slovakia,90
@@ -29804,7 +29804,7 @@ Samoa,Sao Tome and Principe,e-visa
 Samoa,Saudi Arabia,e-visa
 Samoa,Senegal,visa on arrival
 Samoa,Serbia,e-visa
-Samoa,Seychelles,90
+Samoa,Seychelles,eta
 Samoa,Sierra Leone,visa on arrival
 Samoa,Singapore,30
 Samoa,Slovakia,90
@@ -29818,7 +29818,7 @@ Samoa,Spain,90
 Samoa,Sri Lanka,eta
 Samoa,Saint Vincent and the Grenadines,90
 Samoa,Sudan,visa required
-Samoa,Suriname,eta
+Samoa,Suriname,90
 Samoa,Sweden,90
 Samoa,Switzerland,90
 Samoa,Syria,e-visa
@@ -30003,7 +30003,7 @@ San Marino,Sao Tome and Principe,15
 San Marino,Saudi Arabia,visa on arrival
 San Marino,Senegal,visa on arrival
 San Marino,Serbia,90
-San Marino,Seychelles,90
+San Marino,Seychelles,eta
 San Marino,Sierra Leone,e-visa
 San Marino,Singapore,30
 San Marino,Slovakia,90
@@ -30017,7 +30017,7 @@ San Marino,Spain,90
 San Marino,Sri Lanka,eta
 San Marino,Saint Vincent and the Grenadines,90
 San Marino,Sudan,visa required
-San Marino,Suriname,eta
+San Marino,Suriname,90
 San Marino,Sweden,90
 San Marino,Switzerland,90
 San Marino,Syria,e-visa
@@ -30202,7 +30202,7 @@ Sao Tome and Principe,Sao Tome and Principe,-1
 Sao Tome and Principe,Saudi Arabia,e-visa
 Sao Tome and Principe,Senegal,visa required
 Sao Tome and Principe,Serbia,e-visa
-Sao Tome and Principe,Seychelles,90
+Sao Tome and Principe,Seychelles,eta
 Sao Tome and Principe,Sierra Leone,visa on arrival
 Sao Tome and Principe,Singapore,30
 Sao Tome and Principe,Slovakia,visa required
@@ -30216,7 +30216,7 @@ Sao Tome and Principe,Spain,visa required
 Sao Tome and Principe,Sri Lanka,eta
 Sao Tome and Principe,Saint Vincent and the Grenadines,90
 Sao Tome and Principe,Sudan,visa required
-Sao Tome and Principe,Suriname,eta
+Sao Tome and Principe,Suriname,90
 Sao Tome and Principe,Sweden,visa required
 Sao Tome and Principe,Switzerland,visa required
 Sao Tome and Principe,Syria,e-visa
@@ -30401,7 +30401,7 @@ Saudi Arabia,Sao Tome and Principe,e-visa
 Saudi Arabia,Saudi Arabia,-1
 Saudi Arabia,Senegal,visa required
 Saudi Arabia,Serbia,e-visa
-Saudi Arabia,Seychelles,90
+Saudi Arabia,Seychelles,eta
 Saudi Arabia,Sierra Leone,visa on arrival
 Saudi Arabia,Singapore,visa free
 Saudi Arabia,Slovakia,visa required
@@ -30415,7 +30415,7 @@ Saudi Arabia,Spain,visa required
 Saudi Arabia,Sri Lanka,eta
 Saudi Arabia,Saint Vincent and the Grenadines,90
 Saudi Arabia,Sudan,visa required
-Saudi Arabia,Suriname,eta
+Saudi Arabia,Suriname,90
 Saudi Arabia,Sweden,visa required
 Saudi Arabia,Switzerland,visa required
 Saudi Arabia,Syria,visa on arrival
@@ -30600,7 +30600,7 @@ Senegal,Sao Tome and Principe,e-visa
 Senegal,Saudi Arabia,e-visa
 Senegal,Senegal,-1
 Senegal,Serbia,e-visa
-Senegal,Seychelles,90
+Senegal,Seychelles,eta
 Senegal,Sierra Leone,visa free
 Senegal,Singapore,30
 Senegal,Slovakia,visa required
@@ -30614,7 +30614,7 @@ Senegal,Spain,visa required
 Senegal,Sri Lanka,eta
 Senegal,Saint Vincent and the Grenadines,90
 Senegal,Sudan,visa required
-Senegal,Suriname,eta
+Senegal,Suriname,90
 Senegal,Sweden,visa required
 Senegal,Switzerland,visa required
 Senegal,Syria,e-visa
@@ -30799,7 +30799,7 @@ Serbia,Sao Tome and Principe,e-visa
 Serbia,Saudi Arabia,visa on arrival
 Serbia,Senegal,visa required
 Serbia,Serbia,-1
-Serbia,Seychelles,90
+Serbia,Seychelles,eta
 Serbia,Sierra Leone,e-visa
 Serbia,Singapore,30
 Serbia,Slovakia,90
@@ -31012,7 +31012,7 @@ Seychelles,Spain,90
 Seychelles,Sri Lanka,eta
 Seychelles,Saint Vincent and the Grenadines,90
 Seychelles,Sudan,visa required
-Seychelles,Suriname,eta
+Seychelles,Suriname,90
 Seychelles,Sweden,90
 Seychelles,Switzerland,90
 Seychelles,Syria,e-visa
@@ -31197,7 +31197,7 @@ Sierra Leone,Sao Tome and Principe,e-visa
 Sierra Leone,Saudi Arabia,e-visa
 Sierra Leone,Senegal,90
 Sierra Leone,Serbia,e-visa
-Sierra Leone,Seychelles,90
+Sierra Leone,Seychelles,eta
 Sierra Leone,Sierra Leone,-1
 Sierra Leone,Singapore,30
 Sierra Leone,Slovakia,visa required
@@ -31211,7 +31211,7 @@ Sierra Leone,Spain,visa required
 Sierra Leone,Sri Lanka,eta
 Sierra Leone,Saint Vincent and the Grenadines,90
 Sierra Leone,Sudan,visa required
-Sierra Leone,Suriname,eta
+Sierra Leone,Suriname,90
 Sierra Leone,Sweden,visa required
 Sierra Leone,Switzerland,visa required
 Sierra Leone,Syria,e-visa
@@ -31396,7 +31396,7 @@ Singapore,Sao Tome and Principe,e-visa
 Singapore,Saudi Arabia,visa on arrival
 Singapore,Senegal,90
 Singapore,Serbia,90
-Singapore,Seychelles,90
+Singapore,Seychelles,eta
 Singapore,Sierra Leone,visa on arrival
 Singapore,Singapore,-1
 Singapore,Slovakia,90
@@ -31410,7 +31410,7 @@ Singapore,Spain,90
 Singapore,Sri Lanka,eta
 Singapore,Saint Vincent and the Grenadines,90
 Singapore,Sudan,visa required
-Singapore,Suriname,eta
+Singapore,Suriname,90
 Singapore,Sweden,90
 Singapore,Switzerland,90
 Singapore,Syria,e-visa
@@ -31595,7 +31595,7 @@ Slovakia,Sao Tome and Principe,15
 Slovakia,Saudi Arabia,visa on arrival
 Slovakia,Senegal,90
 Slovakia,Serbia,90
-Slovakia,Seychelles,90
+Slovakia,Seychelles,eta
 Slovakia,Sierra Leone,visa on arrival
 Slovakia,Singapore,90
 Slovakia,Slovakia,-1
@@ -31609,7 +31609,7 @@ Slovakia,Spain,visa free
 Slovakia,Sri Lanka,eta
 Slovakia,Saint Vincent and the Grenadines,90
 Slovakia,Sudan,visa required
-Slovakia,Suriname,eta
+Slovakia,Suriname,90
 Slovakia,Sweden,visa free
 Slovakia,Switzerland,visa free
 Slovakia,Syria,visa on arrival
@@ -31794,7 +31794,7 @@ Slovenia,Sao Tome and Principe,15
 Slovenia,Saudi Arabia,visa on arrival
 Slovenia,Senegal,90
 Slovenia,Serbia,90
-Slovenia,Seychelles,90
+Slovenia,Seychelles,eta
 Slovenia,Sierra Leone,visa on arrival
 Slovenia,Singapore,90
 Slovenia,Slovakia,visa free
@@ -31808,7 +31808,7 @@ Slovenia,Spain,visa free
 Slovenia,Sri Lanka,eta
 Slovenia,Saint Vincent and the Grenadines,90
 Slovenia,Sudan,visa required
-Slovenia,Suriname,eta
+Slovenia,Suriname,90
 Slovenia,Sweden,visa free
 Slovenia,Switzerland,visa free
 Slovenia,Syria,visa on arrival
@@ -31993,7 +31993,7 @@ Solomon Islands,Sao Tome and Principe,e-visa
 Solomon Islands,Saudi Arabia,e-visa
 Solomon Islands,Senegal,visa on arrival
 Solomon Islands,Serbia,e-visa
-Solomon Islands,Seychelles,90
+Solomon Islands,Seychelles,eta
 Solomon Islands,Sierra Leone,visa on arrival
 Solomon Islands,Singapore,30
 Solomon Islands,Slovakia,90
@@ -32007,7 +32007,7 @@ Solomon Islands,Spain,90
 Solomon Islands,Sri Lanka,eta
 Solomon Islands,Saint Vincent and the Grenadines,90
 Solomon Islands,Sudan,visa required
-Solomon Islands,Suriname,eta
+Solomon Islands,Suriname,90
 Solomon Islands,Sweden,90
 Solomon Islands,Switzerland,90
 Solomon Islands,Syria,e-visa
@@ -32192,7 +32192,7 @@ Somalia,Sao Tome and Principe,e-visa
 Somalia,Saudi Arabia,visa required
 Somalia,Senegal,visa required
 Somalia,Serbia,e-visa
-Somalia,Seychelles,90
+Somalia,Seychelles,eta
 Somalia,Sierra Leone,visa on arrival
 Somalia,Singapore,e-visa
 Somalia,Slovakia,visa required
@@ -32391,7 +32391,7 @@ South Africa,Sao Tome and Principe,e-visa
 South Africa,Saudi Arabia,visa on arrival
 South Africa,Senegal,visa on arrival
 South Africa,Serbia,e-visa
-South Africa,Seychelles,90
+South Africa,Seychelles,eta
 South Africa,Sierra Leone,visa on arrival
 South Africa,Singapore,30
 South Africa,Slovakia,visa required
@@ -32590,7 +32590,7 @@ South Korea,Sao Tome and Principe,15
 South Korea,Saudi Arabia,visa on arrival
 South Korea,Senegal,90
 South Korea,Serbia,90
-South Korea,Seychelles,90
+South Korea,Seychelles,eta
 South Korea,Sierra Leone,visa on arrival
 South Korea,Singapore,90
 South Korea,Slovakia,90
@@ -32604,7 +32604,7 @@ South Korea,Spain,90
 South Korea,Sri Lanka,eta
 South Korea,Saint Vincent and the Grenadines,90
 South Korea,Sudan,visa required
-South Korea,Suriname,eta
+South Korea,Suriname,90
 South Korea,Sweden,90
 South Korea,Switzerland,90
 South Korea,Syria,e-visa
@@ -32789,7 +32789,7 @@ South Sudan,Sao Tome and Principe,e-visa
 South Sudan,Saudi Arabia,e-visa
 South Sudan,Senegal,visa required
 South Sudan,Serbia,e-visa
-South Sudan,Seychelles,90
+South Sudan,Seychelles,eta
 South Sudan,Sierra Leone,visa on arrival
 South Sudan,Singapore,e-visa
 South Sudan,Slovakia,visa required
@@ -32803,7 +32803,7 @@ South Sudan,Spain,visa required
 South Sudan,Sri Lanka,eta
 South Sudan,Saint Vincent and the Grenadines,90
 South Sudan,Sudan,visa required
-South Sudan,Suriname,eta
+South Sudan,Suriname,90
 South Sudan,Sweden,visa required
 South Sudan,Switzerland,visa required
 South Sudan,Syria,e-visa
@@ -32988,7 +32988,7 @@ Spain,Sao Tome and Principe,15
 Spain,Saudi Arabia,visa on arrival
 Spain,Senegal,90
 Spain,Serbia,90
-Spain,Seychelles,90
+Spain,Seychelles,eta
 Spain,Sierra Leone,visa on arrival
 Spain,Singapore,90
 Spain,Slovakia,visa free
@@ -33002,7 +33002,7 @@ Spain,Spain,-1
 Spain,Sri Lanka,eta
 Spain,Saint Vincent and the Grenadines,90
 Spain,Sudan,visa required
-Spain,Suriname,eta
+Spain,Suriname,90
 Spain,Sweden,visa free
 Spain,Switzerland,visa free
 Spain,Syria,visa on arrival
@@ -33187,7 +33187,7 @@ Sri Lanka,Sao Tome and Principe,e-visa
 Sri Lanka,Saudi Arabia,e-visa
 Sri Lanka,Senegal,visa required
 Sri Lanka,Serbia,e-visa
-Sri Lanka,Seychelles,90
+Sri Lanka,Seychelles,eta
 Sri Lanka,Sierra Leone,visa on arrival
 Sri Lanka,Singapore,30
 Sri Lanka,Slovakia,visa required
@@ -33386,7 +33386,7 @@ Saint Vincent and the Grenadines,Sao Tome and Principe,e-visa
 Saint Vincent and the Grenadines,Saudi Arabia,e-visa
 Saint Vincent and the Grenadines,Senegal,visa on arrival
 Saint Vincent and the Grenadines,Serbia,30
-Saint Vincent and the Grenadines,Seychelles,90
+Saint Vincent and the Grenadines,Seychelles,eta
 Saint Vincent and the Grenadines,Sierra Leone,visa on arrival
 Saint Vincent and the Grenadines,Singapore,30
 Saint Vincent and the Grenadines,Slovakia,90
@@ -33585,7 +33585,7 @@ Sudan,Sao Tome and Principe,e-visa
 Sudan,Saudi Arabia,visa required
 Sudan,Senegal,visa required
 Sudan,Serbia,e-visa
-Sudan,Seychelles,90
+Sudan,Seychelles,eta
 Sudan,Sierra Leone,visa on arrival
 Sudan,Singapore,e-visa
 Sudan,Slovakia,visa required
@@ -33599,7 +33599,7 @@ Sudan,Spain,visa required
 Sudan,Sri Lanka,eta
 Sudan,Saint Vincent and the Grenadines,90
 Sudan,Sudan,-1
-Sudan,Suriname,eta
+Sudan,Suriname,90
 Sudan,Sweden,visa required
 Sudan,Switzerland,visa required
 Sudan,Syria,visa free
@@ -33784,7 +33784,7 @@ Suriname,Sao Tome and Principe,e-visa
 Suriname,Saudi Arabia,e-visa
 Suriname,Senegal,visa on arrival
 Suriname,Serbia,30
-Suriname,Seychelles,90
+Suriname,Seychelles,eta
 Suriname,Sierra Leone,e-visa
 Suriname,Singapore,30
 Suriname,Slovakia,visa required
@@ -33983,7 +33983,7 @@ Sweden,Sao Tome and Principe,15
 Sweden,Saudi Arabia,visa on arrival
 Sweden,Senegal,90
 Sweden,Serbia,90
-Sweden,Seychelles,90
+Sweden,Seychelles,eta
 Sweden,Sierra Leone,visa on arrival
 Sweden,Singapore,90
 Sweden,Slovakia,visa free
@@ -33997,7 +33997,7 @@ Sweden,Spain,visa free
 Sweden,Sri Lanka,eta
 Sweden,Saint Vincent and the Grenadines,90
 Sweden,Sudan,visa required
-Sweden,Suriname,eta
+Sweden,Suriname,90
 Sweden,Sweden,-1
 Sweden,Switzerland,visa free
 Sweden,Syria,visa on arrival
@@ -34182,7 +34182,7 @@ Switzerland,Sao Tome and Principe,15
 Switzerland,Saudi Arabia,visa on arrival
 Switzerland,Senegal,90
 Switzerland,Serbia,90
-Switzerland,Seychelles,90
+Switzerland,Seychelles,eta
 Switzerland,Sierra Leone,visa on arrival
 Switzerland,Singapore,90
 Switzerland,Slovakia,visa free
@@ -34196,7 +34196,7 @@ Switzerland,Spain,visa free
 Switzerland,Sri Lanka,eta
 Switzerland,Saint Vincent and the Grenadines,90
 Switzerland,Sudan,visa required
-Switzerland,Suriname,eta
+Switzerland,Suriname,90
 Switzerland,Sweden,visa free
 Switzerland,Switzerland,-1
 Switzerland,Syria,visa on arrival
@@ -34381,7 +34381,7 @@ Syria,Sao Tome and Principe,e-visa
 Syria,Saudi Arabia,visa required
 Syria,Senegal,visa required
 Syria,Serbia,e-visa
-Syria,Seychelles,90
+Syria,Seychelles,eta
 Syria,Sierra Leone,e-visa
 Syria,Singapore,e-visa
 Syria,Slovakia,visa required
@@ -34580,7 +34580,7 @@ Taiwan,Sao Tome and Principe,visa free
 Taiwan,Saudi Arabia,visa on arrival
 Taiwan,Senegal,visa required
 Taiwan,Serbia,visa required
-Taiwan,Seychelles,90
+Taiwan,Seychelles,eta
 Taiwan,Sierra Leone,e-visa
 Taiwan,Singapore,30
 Taiwan,Slovakia,90
@@ -34594,7 +34594,7 @@ Taiwan,Spain,90
 Taiwan,Sri Lanka,eta
 Taiwan,Saint Vincent and the Grenadines,90
 Taiwan,Sudan,visa required
-Taiwan,Suriname,eta
+Taiwan,Suriname,90
 Taiwan,Sweden,90
 Taiwan,Switzerland,90
 Taiwan,Syria,e-visa
@@ -34779,7 +34779,7 @@ Tajikistan,Sao Tome and Principe,e-visa
 Tajikistan,Saudi Arabia,visa on arrival
 Tajikistan,Senegal,visa required
 Tajikistan,Serbia,e-visa
-Tajikistan,Seychelles,90
+Tajikistan,Seychelles,eta
 Tajikistan,Sierra Leone,e-visa
 Tajikistan,Singapore,e-visa
 Tajikistan,Slovakia,visa required
@@ -34793,7 +34793,7 @@ Tajikistan,Spain,visa required
 Tajikistan,Sri Lanka,eta
 Tajikistan,Saint Vincent and the Grenadines,90
 Tajikistan,Sudan,visa required
-Tajikistan,Suriname,eta
+Tajikistan,Suriname,90
 Tajikistan,Sweden,visa required
 Tajikistan,Switzerland,visa required
 Tajikistan,Syria,visa on arrival
@@ -34978,7 +34978,7 @@ Tanzania,Sao Tome and Principe,e-visa
 Tanzania,Saudi Arabia,e-visa
 Tanzania,Senegal,visa on arrival
 Tanzania,Serbia,e-visa
-Tanzania,Seychelles,90
+Tanzania,Seychelles,eta
 Tanzania,Sierra Leone,visa on arrival
 Tanzania,Singapore,30
 Tanzania,Slovakia,visa required
@@ -34992,7 +34992,7 @@ Tanzania,Spain,visa required
 Tanzania,Sri Lanka,visa required
 Tanzania,Saint Vincent and the Grenadines,90
 Tanzania,Sudan,visa required
-Tanzania,Suriname,eta
+Tanzania,Suriname,90
 Tanzania,Sweden,visa required
 Tanzania,Switzerland,visa required
 Tanzania,Syria,e-visa
@@ -35177,7 +35177,7 @@ Thailand,Sao Tome and Principe,e-visa
 Thailand,Saudi Arabia,visa on arrival
 Thailand,Senegal,visa on arrival
 Thailand,Serbia,e-visa
-Thailand,Seychelles,90
+Thailand,Seychelles,eta
 Thailand,Sierra Leone,visa on arrival
 Thailand,Singapore,30
 Thailand,Slovakia,visa required
@@ -35191,7 +35191,7 @@ Thailand,Spain,visa required
 Thailand,Sri Lanka,eta
 Thailand,Saint Vincent and the Grenadines,90
 Thailand,Sudan,visa required
-Thailand,Suriname,eta
+Thailand,Suriname,90
 Thailand,Sweden,visa required
 Thailand,Switzerland,visa required
 Thailand,Syria,e-visa
@@ -35376,7 +35376,7 @@ Timor-Leste,Sao Tome and Principe,visa free
 Timor-Leste,Saudi Arabia,visa required
 Timor-Leste,Senegal,visa required
 Timor-Leste,Serbia,e-visa
-Timor-Leste,Seychelles,90
+Timor-Leste,Seychelles,eta
 Timor-Leste,Sierra Leone,visa on arrival
 Timor-Leste,Singapore,30
 Timor-Leste,Slovakia,90
@@ -35390,7 +35390,7 @@ Timor-Leste,Spain,90
 Timor-Leste,Sri Lanka,eta
 Timor-Leste,Saint Vincent and the Grenadines,90
 Timor-Leste,Sudan,visa required
-Timor-Leste,Suriname,eta
+Timor-Leste,Suriname,90
 Timor-Leste,Sweden,90
 Timor-Leste,Switzerland,90
 Timor-Leste,Syria,e-visa
@@ -35575,7 +35575,7 @@ Togo,Sao Tome and Principe,90
 Togo,Saudi Arabia,e-visa
 Togo,Senegal,90
 Togo,Serbia,e-visa
-Togo,Seychelles,90
+Togo,Seychelles,eta
 Togo,Sierra Leone,visa free
 Togo,Singapore,30
 Togo,Slovakia,visa required
@@ -35589,7 +35589,7 @@ Togo,Spain,visa required
 Togo,Sri Lanka,eta
 Togo,Saint Vincent and the Grenadines,90
 Togo,Sudan,visa required
-Togo,Suriname,eta
+Togo,Suriname,90
 Togo,Sweden,visa required
 Togo,Switzerland,visa required
 Togo,Syria,e-visa
@@ -35774,7 +35774,7 @@ Tonga,Sao Tome and Principe,e-visa
 Tonga,Saudi Arabia,e-visa
 Tonga,Senegal,visa required
 Tonga,Serbia,e-visa
-Tonga,Seychelles,90
+Tonga,Seychelles,eta
 Tonga,Sierra Leone,visa on arrival
 Tonga,Singapore,30
 Tonga,Slovakia,90
@@ -35788,7 +35788,7 @@ Tonga,Spain,90
 Tonga,Sri Lanka,visa required
 Tonga,Saint Vincent and the Grenadines,90
 Tonga,Sudan,visa required
-Tonga,Suriname,eta
+Tonga,Suriname,90
 Tonga,Sweden,90
 Tonga,Switzerland,90
 Tonga,Syria,e-visa
@@ -35973,7 +35973,7 @@ Trinidad and Tobago,Sao Tome and Principe,e-visa
 Trinidad and Tobago,Saudi Arabia,e-visa
 Trinidad and Tobago,Senegal,visa on arrival
 Trinidad and Tobago,Serbia,90
-Trinidad and Tobago,Seychelles,90
+Trinidad and Tobago,Seychelles,eta
 Trinidad and Tobago,Sierra Leone,visa on arrival
 Trinidad and Tobago,Singapore,30
 Trinidad and Tobago,Slovakia,90
@@ -36172,7 +36172,7 @@ Tunisia,Sao Tome and Principe,e-visa
 Tunisia,Saudi Arabia,visa required
 Tunisia,Senegal,90
 Tunisia,Serbia,e-visa
-Tunisia,Seychelles,90
+Tunisia,Seychelles,eta
 Tunisia,Sierra Leone,visa on arrival
 Tunisia,Singapore,e-visa
 Tunisia,Slovakia,visa required
@@ -36371,7 +36371,7 @@ Turkey,Sao Tome and Principe,15
 Turkey,Saudi Arabia,visa on arrival
 Turkey,Senegal,visa on arrival
 Turkey,Serbia,90
-Turkey,Seychelles,90
+Turkey,Seychelles,eta
 Turkey,Sierra Leone,visa on arrival
 Turkey,Singapore,30
 Turkey,Slovakia,visa required
@@ -36385,7 +36385,7 @@ Turkey,Spain,visa required
 Turkey,Sri Lanka,eta
 Turkey,Saint Vincent and the Grenadines,90
 Turkey,Sudan,visa on arrival
-Turkey,Suriname,eta
+Turkey,Suriname,90
 Turkey,Sweden,visa required
 Turkey,Switzerland,visa required
 Turkey,Syria,90
@@ -36570,7 +36570,7 @@ Turkmenistan,Sao Tome and Principe,e-visa
 Turkmenistan,Saudi Arabia,e-visa
 Turkmenistan,Senegal,visa required
 Turkmenistan,Serbia,e-visa
-Turkmenistan,Seychelles,90
+Turkmenistan,Seychelles,eta
 Turkmenistan,Sierra Leone,e-visa
 Turkmenistan,Singapore,e-visa
 Turkmenistan,Slovakia,visa required
@@ -36584,7 +36584,7 @@ Turkmenistan,Spain,visa required
 Turkmenistan,Sri Lanka,eta
 Turkmenistan,Saint Vincent and the Grenadines,90
 Turkmenistan,Sudan,visa required
-Turkmenistan,Suriname,eta
+Turkmenistan,Suriname,90
 Turkmenistan,Sweden,visa required
 Turkmenistan,Switzerland,visa required
 Turkmenistan,Syria,visa on arrival
@@ -36769,7 +36769,7 @@ Tuvalu,Sao Tome and Principe,e-visa
 Tuvalu,Saudi Arabia,e-visa
 Tuvalu,Senegal,visa on arrival
 Tuvalu,Serbia,90
-Tuvalu,Seychelles,90
+Tuvalu,Seychelles,eta
 Tuvalu,Sierra Leone,visa on arrival
 Tuvalu,Singapore,30
 Tuvalu,Slovakia,90
@@ -36783,7 +36783,7 @@ Tuvalu,Spain,90
 Tuvalu,Sri Lanka,eta
 Tuvalu,Saint Vincent and the Grenadines,90
 Tuvalu,Sudan,visa required
-Tuvalu,Suriname,eta
+Tuvalu,Suriname,90
 Tuvalu,Sweden,90
 Tuvalu,Switzerland,90
 Tuvalu,Syria,e-visa
@@ -36968,7 +36968,7 @@ Uganda,Sao Tome and Principe,e-visa
 Uganda,Saudi Arabia,e-visa
 Uganda,Senegal,visa on arrival
 Uganda,Serbia,e-visa
-Uganda,Seychelles,90
+Uganda,Seychelles,eta
 Uganda,Sierra Leone,visa on arrival
 Uganda,Singapore,30
 Uganda,Slovakia,visa required
@@ -36982,7 +36982,7 @@ Uganda,Spain,visa required
 Uganda,Sri Lanka,eta
 Uganda,Saint Vincent and the Grenadines,90
 Uganda,Sudan,visa required
-Uganda,Suriname,eta
+Uganda,Suriname,90
 Uganda,Sweden,visa required
 Uganda,Switzerland,visa required
 Uganda,Syria,e-visa
@@ -37167,7 +37167,7 @@ Ukraine,Sao Tome and Principe,e-visa
 Ukraine,Saudi Arabia,visa on arrival
 Ukraine,Senegal,visa on arrival
 Ukraine,Serbia,90
-Ukraine,Seychelles,90
+Ukraine,Seychelles,eta
 Ukraine,Sierra Leone,visa on arrival
 Ukraine,Singapore,e-visa
 Ukraine,Slovakia,90
@@ -37181,7 +37181,7 @@ Ukraine,Spain,90
 Ukraine,Sri Lanka,eta
 Ukraine,Saint Vincent and the Grenadines,90
 Ukraine,Sudan,visa required
-Ukraine,Suriname,eta
+Ukraine,Suriname,90
 Ukraine,Sweden,90
 Ukraine,Switzerland,90
 Ukraine,Syria,e-visa
@@ -37366,7 +37366,7 @@ United Arab Emirates,Sao Tome and Principe,15
 United Arab Emirates,Saudi Arabia,visa free
 United Arab Emirates,Senegal,90
 United Arab Emirates,Serbia,90
-United Arab Emirates,Seychelles,90
+United Arab Emirates,Seychelles,eta
 United Arab Emirates,Sierra Leone,visa on arrival
 United Arab Emirates,Singapore,30
 United Arab Emirates,Slovakia,90
@@ -37380,7 +37380,7 @@ United Arab Emirates,Spain,90
 United Arab Emirates,Sri Lanka,eta
 United Arab Emirates,Saint Vincent and the Grenadines,90
 United Arab Emirates,Sudan,visa free
-United Arab Emirates,Suriname,eta
+United Arab Emirates,Suriname,90
 United Arab Emirates,Sweden,90
 United Arab Emirates,Switzerland,90
 United Arab Emirates,Syria,visa on arrival
@@ -37565,7 +37565,7 @@ United Kingdom,Sao Tome and Principe,15
 United Kingdom,Saudi Arabia,eta
 United Kingdom,Senegal,90
 United Kingdom,Serbia,90
-United Kingdom,Seychelles,90
+United Kingdom,Seychelles,eta
 United Kingdom,Sierra Leone,visa on arrival
 United Kingdom,Singapore,30
 United Kingdom,Slovakia,90
@@ -37579,7 +37579,7 @@ United Kingdom,Spain,90
 United Kingdom,Sri Lanka,eta
 United Kingdom,Saint Vincent and the Grenadines,180
 United Kingdom,Sudan,visa required
-United Kingdom,Suriname,eta
+United Kingdom,Suriname,90
 United Kingdom,Sweden,90
 United Kingdom,Switzerland,90
 United Kingdom,Syria,visa on arrival
@@ -37764,7 +37764,7 @@ United States,Sao Tome and Principe,15
 United States,Saudi Arabia,visa on arrival
 United States,Senegal,90
 United States,Serbia,90
-United States,Seychelles,90
+United States,Seychelles,eta
 United States,Sierra Leone,visa on arrival
 United States,Singapore,30
 United States,Slovakia,90
@@ -37778,7 +37778,7 @@ United States,Spain,90
 United States,Sri Lanka,eta
 United States,Saint Vincent and the Grenadines,180
 United States,Sudan,visa required
-United States,Suriname,eta
+United States,Suriname,90
 United States,Sweden,90
 United States,Switzerland,90
 United States,Syria,visa on arrival
@@ -37963,7 +37963,7 @@ Uruguay,Sao Tome and Principe,e-visa
 Uruguay,Saudi Arabia,e-visa
 Uruguay,Senegal,visa required
 Uruguay,Serbia,90
-Uruguay,Seychelles,90
+Uruguay,Seychelles,eta
 Uruguay,Sierra Leone,e-visa
 Uruguay,Singapore,30
 Uruguay,Slovakia,90
@@ -37977,7 +37977,7 @@ Uruguay,Spain,90
 Uruguay,Sri Lanka,eta
 Uruguay,Saint Vincent and the Grenadines,90
 Uruguay,Sudan,visa required
-Uruguay,Suriname,eta
+Uruguay,Suriname,90
 Uruguay,Sweden,90
 Uruguay,Switzerland,90
 Uruguay,Syria,e-visa
@@ -38162,7 +38162,7 @@ Uzbekistan,Sao Tome and Principe,e-visa
 Uzbekistan,Saudi Arabia,visa on arrival
 Uzbekistan,Senegal,visa required
 Uzbekistan,Serbia,e-visa
-Uzbekistan,Seychelles,90
+Uzbekistan,Seychelles,eta
 Uzbekistan,Sierra Leone,e-visa
 Uzbekistan,Singapore,e-visa
 Uzbekistan,Slovakia,visa required
@@ -38176,7 +38176,7 @@ Uzbekistan,Spain,visa required
 Uzbekistan,Sri Lanka,visa required
 Uzbekistan,Saint Vincent and the Grenadines,90
 Uzbekistan,Sudan,visa required
-Uzbekistan,Suriname,eta
+Uzbekistan,Suriname,90
 Uzbekistan,Sweden,visa required
 Uzbekistan,Switzerland,visa required
 Uzbekistan,Syria,visa on arrival
@@ -38361,7 +38361,7 @@ Vanuatu,Sao Tome and Principe,e-visa
 Vanuatu,Saudi Arabia,e-visa
 Vanuatu,Senegal,visa on arrival
 Vanuatu,Serbia,e-visa
-Vanuatu,Seychelles,90
+Vanuatu,Seychelles,eta
 Vanuatu,Sierra Leone,visa on arrival
 Vanuatu,Singapore,30
 Vanuatu,Slovakia,visa required
@@ -38375,7 +38375,7 @@ Vanuatu,Spain,visa required
 Vanuatu,Sri Lanka,eta
 Vanuatu,Saint Vincent and the Grenadines,90
 Vanuatu,Sudan,visa required
-Vanuatu,Suriname,eta
+Vanuatu,Suriname,90
 Vanuatu,Sweden,visa required
 Vanuatu,Switzerland,visa required
 Vanuatu,Syria,e-visa
@@ -38560,7 +38560,7 @@ Vatican,Sao Tome and Principe,15
 Vatican,Saudi Arabia,visa required
 Vatican,Senegal,visa on arrival
 Vatican,Serbia,90
-Vatican,Seychelles,90
+Vatican,Seychelles,eta
 Vatican,Sierra Leone,e-visa
 Vatican,Singapore,30
 Vatican,Slovakia,90
@@ -38574,7 +38574,7 @@ Vatican,Spain,90
 Vatican,Sri Lanka,eta
 Vatican,Saint Vincent and the Grenadines,90
 Vatican,Sudan,visa required
-Vatican,Suriname,eta
+Vatican,Suriname,90
 Vatican,Sweden,90
 Vatican,Switzerland,90
 Vatican,Syria,e-visa
@@ -38759,7 +38759,7 @@ Venezuela,Sao Tome and Principe,e-visa
 Venezuela,Saudi Arabia,e-visa
 Venezuela,Senegal,visa required
 Venezuela,Serbia,90
-Venezuela,Seychelles,90
+Venezuela,Seychelles,eta
 Venezuela,Sierra Leone,e-visa
 Venezuela,Singapore,30
 Venezuela,Slovakia,90
@@ -38958,7 +38958,7 @@ Vietnam,Sao Tome and Principe,e-visa
 Vietnam,Saudi Arabia,e-visa
 Vietnam,Senegal,visa required
 Vietnam,Serbia,e-visa
-Vietnam,Seychelles,90
+Vietnam,Seychelles,eta
 Vietnam,Sierra Leone,visa on arrival
 Vietnam,Singapore,30
 Vietnam,Slovakia,visa required
@@ -38972,7 +38972,7 @@ Vietnam,Spain,visa required
 Vietnam,Sri Lanka,eta
 Vietnam,Saint Vincent and the Grenadines,90
 Vietnam,Sudan,visa required
-Vietnam,Suriname,eta
+Vietnam,Suriname,90
 Vietnam,Sweden,visa required
 Vietnam,Switzerland,visa required
 Vietnam,Syria,e-visa
@@ -39157,7 +39157,7 @@ Yemen,Sao Tome and Principe,e-visa
 Yemen,Saudi Arabia,visa required
 Yemen,Senegal,visa required
 Yemen,Serbia,e-visa
-Yemen,Seychelles,90
+Yemen,Seychelles,eta
 Yemen,Sierra Leone,e-visa
 Yemen,Singapore,e-visa
 Yemen,Slovakia,visa required
@@ -39171,7 +39171,7 @@ Yemen,Spain,visa required
 Yemen,Sri Lanka,visa required
 Yemen,Saint Vincent and the Grenadines,90
 Yemen,Sudan,30
-Yemen,Suriname,eta
+Yemen,Suriname,90
 Yemen,Sweden,visa required
 Yemen,Switzerland,visa required
 Yemen,Syria,visa free
@@ -39356,7 +39356,7 @@ Zambia,Sao Tome and Principe,e-visa
 Zambia,Saudi Arabia,e-visa
 Zambia,Senegal,visa on arrival
 Zambia,Serbia,e-visa
-Zambia,Seychelles,90
+Zambia,Seychelles,eta
 Zambia,Sierra Leone,visa on arrival
 Zambia,Singapore,30
 Zambia,Slovakia,visa required
@@ -39555,7 +39555,7 @@ Zimbabwe,Sao Tome and Principe,e-visa
 Zimbabwe,Saudi Arabia,e-visa
 Zimbabwe,Senegal,visa on arrival
 Zimbabwe,Serbia,e-visa
-Zimbabwe,Seychelles,90
+Zimbabwe,Seychelles,eta
 Zimbabwe,Sierra Leone,e-visa
 Zimbabwe,Singapore,30
 Zimbabwe,Slovakia,visa required
@@ -39569,7 +39569,7 @@ Zimbabwe,Spain,visa required
 Zimbabwe,Sri Lanka,eta
 Zimbabwe,Saint Vincent and the Grenadines,90
 Zimbabwe,Sudan,visa required
-Zimbabwe,Suriname,eta
+Zimbabwe,Suriname,90
 Zimbabwe,Sweden,visa required
 Zimbabwe,Switzerland,visa required
 Zimbabwe,Syria,e-visa
