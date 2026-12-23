@@ -81,12 +81,28 @@ func TestPassportPagePreservesStatusAndDays(t *testing.T) {
 	}
 }
 
+func TestPassportCanonicalWithDoubleSlash(t *testing.T) {
+	const slug = "bosnia-and-herzegovina"
+	known := map[string]struct{}{"BA": {}, "FR": {}}
+	page := fixturePage(slug, fixtureRule("fr", "visa-free", "90"))
+	source := testSource(func(*http.Request) (*http.Response, error) {
+		return reply(http.StatusOK, strings.Replace(page, "/passport/", "//passport/", 1)), nil
+	})
+	row, err := source.passport(t.Context(), "BA", slug, known, quietLog)
+	if err != nil || row["FR"] != (visaInfo{"visa free", 90}) {
+		t.Fatalf("BA → FR = %v, %v", row["FR"], err)
+	}
+}
+
 func TestPassportRejectsBrokenPages(t *testing.T) {
 	const slug = "united-kingdom"
 	known := map[string]struct{}{"GB": {}, "FR": {}, "CN": {}}
 	row := fixtureRule("fr", "visa-free", "90")
 	for _, tc := range []struct{ name, body, problem string }{
 		{"wrong passport", fixturePage("france", row), "canonical URL"},
+		{"wrong passport with double slash", strings.Replace(fixturePage("france", row), "/passport/", "//passport/", 1), "canonical URL"},
+		{"wrong host with double slash", strings.Replace(fixturePage(slug, row), "www.passportindex.org/", "example.org//", 1), "canonical URL"},
+		{"extra path separator", strings.Replace(fixturePage(slug, row), "/passport/", "/passport//", 1), "canonical URL"},
 		{"missing table", `<link rel="canonical" href="https://www.passportindex.org/passport/united-kingdom/">`, "no visa requirements table"},
 		{"incomplete", fixturePage(slug, row), "found 1 of 2"},
 		{"duplicate", fixturePage(slug, row+row), "duplicate destination FR"},

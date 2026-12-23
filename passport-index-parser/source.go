@@ -185,7 +185,9 @@ func parsePassport(doc *html.Node, path, from string, known map[string]struct{},
 		}
 	}
 	u, err := url.Parse(canonical)
-	if err != nil || u.Scheme != "https" || u.Host != siteHost || u.Path != path {
+	// Some pages publish //passport/... in the canonical link.
+	if err != nil || u.Scheme != "https" || u.Host != siteHost ||
+		(u.Path != path && strings.TrimPrefix(u.Path, "/") != path) {
 		return nil, fmt.Errorf("unexpected canonical URL %q", canonical)
 	}
 	table := elementByID(doc, "table", "psprt-dashboard-table")
