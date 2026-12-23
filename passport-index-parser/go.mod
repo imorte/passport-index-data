@@ -2,7 +2,10 @@ module github.com/imorte/passport-index-data/passport-index-parser
 
 go 1.26
 
-require github.com/schollz/progressbar/v3 v3.19.0
+require (
+	github.com/schollz/progressbar/v3 v3.19.0
+	golang.org/x/net v0.50.0
+)
 
 require (
 	github.com/mitchellh/colorstring v0.0.0-20190213212951-d06e56a500db // indirect

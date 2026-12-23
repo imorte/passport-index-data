@@ -1,28 +1,22 @@
 package main
 
 import (
+	"context"
 	"encoding/csv"
 	"encoding/json"
 	"fmt"
 	"io"
 	"log"
 	"net/http"
-	"net/url"
 	"os"
+	"os/signal"
 	"sort"
 	"strconv"
 	"strings"
-	"sync"
-	"sync/atomic"
+	"syscall"
 	"time"
 
 	"github.com/schollz/progressbar/v3"
-)
-
-const (
-	apiURL  = "https://www.passportindex.org/core/visachecker.php"
-	workers = 6
-	delay   = 50 * time.Millisecond
 )
 
 // visaInfo holds the normalized visa requirement for a country pair.
@@ -33,7 +27,7 @@ type visaInfo struct {
 
 // --- Status normalization ---------------------------------------------------
 
-// statusSuffixes are stripped from API status values (applied after lowercase).
+// statusSuffixes are stripped from source status values after lowercasing.
 var statusSuffixes = []string{" (ease)", " (fast track)"}
 
 // statusReplace maps normalized lowercase statuses to unified values.
@@ -44,7 +38,9 @@ var statusReplace = map[string]string{
 	"tourist registration":     "visa free",
 	"digital arrival card":     "visa free",
 	"arrival card":             "visa free",
+	"free visa on arrival":     "visa on arrival",
 	"evisa":                    "e-visa",
+	"evisa on arrival":         "e-visa", // Online approval is required before travel.
 	"pre-enrollment":           "eta",
 	"evisitors":                "eta",
 	"tourist card":             "eta",
@@ -53,27 +49,27 @@ var statusReplace = map[string]string{
 	"trump ban":                "no admission",
 }
 
-// parseText splits "visa-free / 90 days" into status and days,
-// normalizing the status to lowercase with unified naming.
-func parseText(text string) (status string, days int) {
-	parts := strings.SplitN(text, " / ", 2)
-	status = strings.TrimSpace(parts[0])
+func normalizeStatus(status string) string {
 	// "eVisa · visa on arrival" → take only the last part.
-	if i := strings.LastIndex(status, " \u00b7 "); i >= 0 {
-		status = status[i+len(" \u00b7 "):]
+	if i := strings.LastIndex(status, "·"); i >= 0 {
+		status = status[i+len("·"):]
 	}
-	status = strings.ToLower(status)
+	status = strings.ToLower(strings.TrimSpace(status))
 	for _, suffix := range statusSuffixes {
 		status = strings.TrimSuffix(status, suffix)
 	}
-	if r, ok := statusReplace[status]; ok {
-		status = r
+	if normalized, ok := statusReplace[status]; ok {
+		return normalized
 	}
-	if len(parts) == 2 {
-		daysStr := strings.TrimSuffix(strings.TrimSpace(parts[1]), " days")
-		fmt.Sscanf(daysStr, "%d", &days)
+	return status
+}
+
+func validStatus(status string) bool {
+	switch status {
+	case "visa free", "visa on arrival", "eta", "e-visa", "visa required", "no admission":
+		return true
 	}
-	return
+	return false
 }
 
 // --- Sorting ----------------------------------------------------------------
@@ -124,7 +120,6 @@ func writeMatrixCSV(filename string, data map[string]map[string]visaInfo, codeFu
 
 	w := csv.NewWriter(f)
 	w.UseCRLF = false
-	defer w.Flush()
 
 	header := make([]string, len(cols)+1)
 	header[0] = "Passport"
@@ -149,7 +144,8 @@ func writeMatrixCSV(filename string, data map[string]map[string]visaInfo, codeFu
 			return err
 		}
 	}
-	return nil
+	w.Flush()
+	return w.Error()
 }
 
 func writeTidyCSV(filename string, data map[string]map[string]visaInfo, codeFunc func(string) string) error {
@@ -164,7 +160,6 @@ func writeTidyCSV(filename string, data map[string]map[string]visaInfo, codeFunc
 
 	w := csv.NewWriter(f)
 	w.UseCRLF = false
-	defer w.Flush()
 
 	if err := w.Write([]string{"Passport", "Destination", "Requirement"}); err != nil {
 		return err
@@ -184,69 +179,32 @@ func writeTidyCSV(filename string, data map[string]map[string]visaInfo, codeFunc
 			}
 		}
 	}
-	return nil
-}
-
-// --- API --------------------------------------------------------------------
-
-type visaResponse struct {
-	Text string `json:"text"`
-	Col  string `json:"col"`
-	Link int    `json:"link"`
-	Dest string `json:"dest"`
-	Pass string `json:"pass"`
-}
-
-func checkVisa(client *http.Client, from, to string) (*visaResponse, error) {
-	form := url.Values{
-		"s": {from},
-		"d": {to},
-	}
-
-	req, err := http.NewRequest(http.MethodPost, apiURL, strings.NewReader(form.Encode()))
-	if err != nil {
-		return nil, fmt.Errorf("creating request: %w", err)
-	}
-
-	req.Header.Set("Content-Type", "application/x-www-form-urlencoded")
-	req.Header.Set("User-Agent", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36")
-	req.Header.Set("Referer", "https://www.passportindex.org/visa-checker/")
-	req.Header.Set("Origin", "https://www.passportindex.org")
-	req.Header.Set("Accept", "*/*")
-	req.Header.Set("X-Requested-With", "XMLHttpRequest")
-
-	resp, err := client.Do(req)
-	if err != nil {
-		return nil, fmt.Errorf("doing request: %w", err)
-	}
-	defer resp.Body.Close()
-
-	body, err := io.ReadAll(resp.Body)
-	if err != nil {
-		return nil, fmt.Errorf("reading body: %w", err)
-	}
-
-	if resp.StatusCode != http.StatusOK {
-		return nil, fmt.Errorf("status %d: %s", resp.StatusCode, string(body))
-	}
-
-	var vr visaResponse
-	if err := json.Unmarshal(body, &vr); err != nil {
-		return nil, fmt.Errorf("parsing JSON %q: %w", string(body), err)
-	}
-
-	return &vr, nil
+	w.Flush()
+	return w.Error()
 }
 
 // --- Main -------------------------------------------------------------------
 
-type pair struct{ from, to string }
+type freshnessCheck struct {
+	from, to string
+	want     visaInfo
+}
 
-func truncateLog(s string, max int) string {
-	if len(s) <= max {
-		return s
+// Verified against the public passport tables on 23 December 2026.
+// A mismatch requires review: it can be a stale feed or a legitimate policy change.
+var freshnessChecks = []freshnessCheck{
+	{"GB", "CN", visaInfo{Status: "visa free", Days: 30}},
+	{"GB", "TH", visaInfo{Status: "visa free", Days: 30}},
+	{"JO", "AZ", visaInfo{Status: "visa free", Days: 90}},
+	{"SA", "RU", visaInfo{Status: "visa free", Days: 90}},
+}
+
+func passportCodes() map[string]struct{} {
+	codes := make(map[string]struct{}, len(countryCodes))
+	for _, code := range countryCodes {
+		codes[strings.ToUpper(code)] = struct{}{}
 	}
-	return s[:max] + "... (truncated)"
+	return codes
 }
 
 func main() {
@@ -260,30 +218,81 @@ func main() {
 	parseLog := log.New(logFile, "", log.LstdFlags)
 	log.Printf("Parsing log: %s", logFileName)
 
-	// Test mode: single request.
-	if len(os.Args) >= 3 {
-		client := &http.Client{Timeout: 10 * time.Second}
-		vr, err := checkVisa(client, os.Args[1], os.Args[2])
-		if err != nil {
-			log.Fatalf("from=%s to=%s error=%q", os.Args[1], os.Args[2], truncateLog(err.Error(), 1000))
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
+	source := &passportSource{client: &http.Client{Timeout: 15 * time.Second}}
+	if len(os.Args) != 1 {
+		if len(os.Args) != 3 {
+			log.Fatal("usage: passport-index-parser [FROM TO]")
 		}
-		status, days := parseText(vr.Text)
-		parseLog.Printf("from=%s to=%s text=%q status=%q days=%d col=%q link=%d dest=%q pass=%q", os.Args[1], os.Args[2], vr.Text, status, days, vr.Col, vr.Link, vr.Dest, vr.Pass)
-		fmt.Printf("From=%s To=%s Status=%q Days=%d\n", os.Args[1], os.Args[2], status, days)
+		codes := passportCodes()
+		from, to := strings.ToUpper(os.Args[1]), strings.ToUpper(os.Args[2])
+		if _, ok := codes[from]; !ok {
+			log.Fatalf("unknown passport code %q", from)
+		}
+		if _, ok := codes[to]; !ok || from == to {
+			log.Fatalf("invalid destination %q for passport %s", to, from)
+		}
+		slugs, err := source.catalog(ctx, codes)
+		if err != nil {
+			log.Fatal(err)
+		}
+		row, err := source.passport(ctx, from, slugs[from], codes, parseLog)
+		if err != nil {
+			log.Fatal(err)
+		}
+		vi := row[to]
+		fmt.Printf("From=%s To=%s Status=%q Days=%d\n", os.Args[1], os.Args[2], vi.Status, vi.Days)
 		return
 	}
 
-	// Full scrape mode.
-	total := int64(len(countryCodes) * (len(countryCodes) - 1))
-	log.Printf("Starting full scrape: %d countries, %d pairs, %d workers",
-		len(countryCodes), total, workers)
+	if err := scrape(ctx, source, parseLog, freshnessChecks); err != nil {
+		log.Fatal(err)
+	}
+}
 
-	bar := progressbar.NewOptions64(total,
+func scrape(ctx context.Context, source *passportSource, parseLog *log.Logger, checks []freshnessCheck) error {
+	codes := passportCodes()
+	data := make(map[string]map[string]visaInfo, len(codes))
+	f, err := os.OpenFile(progressPath, os.O_CREATE|os.O_RDWR|os.O_APPEND, 0o644)
+	if err != nil {
+		return err
+	}
+	defer f.Close()
+	if err := restore(f, data, codes); err != nil {
+		return err
+	}
+	log.Printf("Starting HTML scrape: %d passports, %d restored", len(codes), len(data))
+
+	slugs, err := source.catalog(ctx, codes)
+	if err != nil {
+		return err
+	}
+	// Always reload the control pages, even on resume. They are not journaled.
+	controls := make(map[string]map[string]visaInfo)
+	for _, check := range checks {
+		row := controls[check.from]
+		if row == nil {
+			row, err = source.passport(ctx, check.from, slugs[check.from], codes, parseLog)
+			if err != nil {
+				return fmt.Errorf("freshness check failed: %w", err)
+			}
+			controls[check.from] = row
+		}
+		if got := row[check.to]; got != check.want {
+			return fmt.Errorf("freshness check failed for %s → %s: got %+v, expected %+v; verify the source and current policy before updating", check.from, check.to, got, check.want)
+		}
+	}
+	for from, row := range controls {
+		data[from] = row
+	}
+
+	bar := progressbar.NewOptions64(int64(len(codes)),
 		progressbar.OptionSetDescription("Scraping"),
 		progressbar.OptionSetWriter(os.Stderr),
 		progressbar.OptionShowCount(),
 		progressbar.OptionShowIts(),
-		progressbar.OptionSetItsString("pairs"),
+		progressbar.OptionSetItsString("passports"),
 		progressbar.OptionThrottle(200*time.Millisecond),
 		progressbar.OptionShowElapsedTimeOnFinish(),
 		progressbar.OptionSetPredictTime(true),
@@ -296,78 +305,44 @@ func main() {
 			BarEnd:        "",
 		}),
 	)
+	bar.Add(len(data))
+	defer fmt.Fprintln(os.Stderr)
 
-	pairs := make(chan pair, 100)
-	go func() {
-		for _, from := range countryCodes {
-			for _, to := range countryCodes {
-				if from != to {
-					pairs <- pair{from, to}
-				}
-			}
+	encoder := json.NewEncoder(f)
+	for _, code := range countryCodes {
+		from := strings.ToUpper(code)
+		if _, done := data[from]; done {
+			continue
 		}
-		close(pairs)
-	}()
-
-	type result struct {
-		from, to string
-		status   string
-		days     int
-	}
-	results := make(chan result, 100)
-	var errCount atomic.Int64
-
-	var wg sync.WaitGroup
-	for i := 0; i < workers; i++ {
-		wg.Add(1)
-		go func() {
-			defer wg.Done()
-			client := &http.Client{Timeout: 15 * time.Second}
-			for p := range pairs {
-				vr, err := checkVisa(client, p.from, p.to)
-				bar.Add(1)
-				if err != nil {
-					errCount.Add(1)
-					parseLog.Printf("from=%s to=%s error=%q", p.from, p.to, truncateLog(err.Error(), 1000))
-					bar.Describe(fmt.Sprintf("Scraping (errors: %d)", errCount.Load()))
-					if errCount.Load() > 50 {
-						log.Printf("Too many errors, worker stopping")
-						return
-					}
-					time.Sleep(2 * time.Second)
-					continue
-				}
-				status, days := parseText(vr.Text)
-				parseLog.Printf("from=%s to=%s text=%q status=%q days=%d col=%q link=%d dest=%q pass=%q", p.from, p.to, vr.Text, status, days, vr.Col, vr.Link, vr.Dest, vr.Pass)
-				results <- result{
-					from:   strings.ToUpper(p.from),
-					to:     strings.ToUpper(p.to),
-					status: status,
-					days:   days,
-				}
-				time.Sleep(delay)
-			}
-		}()
-	}
-	go func() {
-		wg.Wait()
-		close(results)
-	}()
-
-	data := make(map[string]map[string]visaInfo)
-	var written int
-	for r := range results {
-		if data[r.from] == nil {
-			data[r.from] = make(map[string]visaInfo)
+		row, err := source.passport(ctx, from, slugs[from], codes, parseLog)
+		if err != nil {
+			return fmt.Errorf("scrape stopped at %d/%d passports; rerun to resume from %s: %w", len(data), len(codes), f.Name(), err)
 		}
-		data[r.from][r.to] = visaInfo{Status: r.status, Days: r.days}
-		written++
+		if err := encoder.Encode(checkpoint{From: from, Requirements: row}); err != nil {
+			return fmt.Errorf("saving progress: %w", err)
+		}
+		data[from] = row
+		bar.Add(1)
+	}
+	if err := ctx.Err(); err != nil {
+		return err
 	}
 	bar.Finish()
-	fmt.Fprintln(os.Stderr)
-	log.Printf("Scrape finished: %d of %d pairs collected, %d errors", written, total, errCount.Load())
+	if err := f.Sync(); err != nil {
+		return err
+	}
+	if err := writeOutputs(data); err != nil {
+		return err
+	}
+	if err := os.Remove(progressPath); err != nil {
+		return err
+	}
+	log.Printf("Done! %d passports, %d pairs written", len(data), len(data)*(len(data)-1))
+	return nil
+}
 
-	// Archive existing output files to ../history/<date> if history dir exists.
+func writeOutputs(data map[string]map[string]visaInfo) error {
+	// Archive existing output files to history/<date> if history dir exists.
 	outputFiles := []string{
 		"passport-index.json",
 		"passport-index-matrix.csv",
@@ -381,7 +356,7 @@ func main() {
 	if info, err := os.Stat(historyBase); err == nil && info.IsDir() {
 		dateDir := fmt.Sprintf("%s/%s", historyBase, time.Now().Format("2006-01-02"))
 		if err := os.MkdirAll(dateDir, 0o755); err != nil {
-			log.Fatalf("Creating history dir: %v", err)
+			return fmt.Errorf("creating history dir: %w", err)
 		}
 		for _, src := range outputFiles {
 			if _, err := os.Stat(src); err != nil {
@@ -389,7 +364,7 @@ func main() {
 			}
 			dst := fmt.Sprintf("%s/%s", dateDir, src)
 			if err := os.Rename(src, dst); err != nil {
-				log.Fatalf("Moving %s to %s: %v", src, dst, err)
+				return fmt.Errorf("moving %s to %s: %w", src, dst, err)
 			}
 			log.Printf("Moved %s → %s", src, dst)
 		}
@@ -398,16 +373,17 @@ func main() {
 	// Write JSON.
 	jf, err := os.Create("passport-index.json")
 	if err != nil {
-		log.Fatalf("Creating JSON file: %v", err)
+		return fmt.Errorf("creating JSON file: %w", err)
 	}
 	enc := json.NewEncoder(jf)
 	enc.SetIndent("", "  ")
 	if err := enc.Encode(data); err != nil {
 		jf.Close()
-		log.Fatalf("Writing JSON: %v", err)
+		return fmt.Errorf("writing JSON: %w", err)
 	}
-	jf.Close()
-	log.Printf("Done! %d pairs written, %d errors", written, errCount.Load())
+	if err := jf.Close(); err != nil {
+		return fmt.Errorf("closing JSON: %w", err)
+	}
 
 	// Write CSVs.
 	toName := func(iso2 string) string { return iso2ToName[iso2] }
@@ -428,8 +404,9 @@ func main() {
 	}
 	for _, spec := range csvFiles {
 		if err := spec.writeFn(spec.file, data, spec.fn); err != nil {
-			log.Fatalf("Writing %s: %v", spec.file, err)
+			return fmt.Errorf("writing %s: %w", spec.file, err)
 		}
 		log.Printf("Written %s", spec.file)
 	}
+	return nil
 }
